@@ -485,46 +485,91 @@
                 setPageOffset(YEAR_CONFIGS[selectedYear]?.defaultOffset ?? 6);
             }, [selectedYear]);
 
-            // 1. 自動從 Vercel `/data/2027/` 載入結構化 JSON 資料庫
+            // 1. 自動多路徑偵測載入結構化 JSON 資料庫 (支援 ./data, ./data/2027, manifest.json)
             const fetchJsonDbFromServer = useCallback(async (yearStr) => {
                 if (yearStr !== '2027') return;
                 setDbLoading(true);
                 try {
-                    // 支援 ./data/2027/ 或同層 ./fortune-book-2027-full/ 兩種部署路徑
-                    let base = './data/2027';
-                    let probe = await fetch(`${base}/book.json`);
-                    if (!probe.ok) {
-                        base = './fortune-book-2027-full';
-                        probe = await fetch(`${base}/book.json`);
-                    }
-                    if (!probe.ok) throw new Error('尚未部署靜態 JSON 目錄');
+                    // 先嘗試讀取 manifest.json 取得自訂路徑
+                    const candidateBases = [];
+                    try {
+                        const mfRes = await fetch('./data/manifest.json');
+                        if (mfRes.ok) {
+                            const mf = await mfRes.json();
+                            const ed = (mf.editions || []).find(x => String(x.year) === String(yearStr));
+                            if (ed?.basePath) candidateBases.push(ed.basePath.replace(/\/$/, ''));
+                        }
+                    } catch {}
 
-                    const book = await probe.json();
+                    // 加入常見部署路徑（包含您目前的 ./data 結構）
+                    ['./data/2027', './data', './fortune-book-2027-full', '.'].forEach(p => {
+                        if (!candidateBases.includes(p)) candidateBases.push(p);
+                    });
+
+                    let base = null;
+                    let book = null;
+                    for (const candidate of candidateBases) {
+                        try {
+                            const res = await fetch(`${candidate}/book.json`);
+                            if (res.ok) {
+                                const json = await res.json();
+                                if (String(json?.meta?.year || '2027') === String(yearStr)) {
+                                    base = candidate;
+                                    book = json;
+                                    break;
+                                }
+                            }
+                        } catch {}
+                    }
+
+                    if (!base || !book) throw new Error('找不到 book.json');
+
+                    // 安全讀取輔助函式（單一檔案缺失不會拖垮整體系統）
+                    const safeJson = async (url, fallback = null) => {
+                        try {
+                            const r = await fetch(url);
+                            return r.ok ? await r.json() : fallback;
+                        } catch {
+                            return fallback;
+                        }
+                    };
+
                     const [macro, taiSui, zodiacStrategies, dayPillars, fengShui, customs, auspiciousDates] = await Promise.all([
-                        fetch(`${base}/macro.json`).then(r => r.json()),
-                        fetch(`${base}/tai-sui.json`).then(r => r.json()),
-                        fetch(`${base}/zodiac-strategies.json`).then(r => r.json()),
-                        fetch(`${base}/day-pillars.json`).then(r => r.json()),
-                        fetch(`${base}/feng-shui.json`).then(r => r.json()),
-                        fetch(`${base}/customs.json`).then(r => r.json()),
-                        fetch(`${base}/auspicious-dates.json`).then(r => r.json())
+                        safeJson(`${base}/macro.json`, {}),
+                        safeJson(`${base}/tai-sui.json`, {}),
+                        safeJson(`${base}/zodiac-strategies.json`, {}),
+                        safeJson(`${base}/day-pillars.json`, { pillars: [] }),
+                        safeJson(`${base}/feng-shui.json`, {}),
+                        safeJson(`${base}/customs.json`, { items: [] }),
+                        safeJson(`${base}/auspicious-dates.json`, { items: [] })
                     ]);
 
+                    // 讀取 12 生肖（同時相容 NFC 與 Mac NFD 中文檔名編碼）
                     const zodiacEntries = await Promise.all(
-                        ZODIAC_LIST_2027.map(async z => [z, await fetch(`${base}/zodiacs/${encodeURIComponent(z)}.json`).then(r => r.json())])
+                        ZODIAC_LIST_2027.map(async z => {
+                            let data = await safeJson(`${base}/zodiacs/${encodeURIComponent(z.normalize('NFC'))}.json`);
+                            if (!data) data = await safeJson(`${base}/zodiacs/${encodeURIComponent(z.normalize('NFD'))}.json`);
+                            return [z, data];
+                        })
                     );
+
+                    // 讀取 12 個月通勝（單月缺失自動跳過不報錯）
                     const tsEntries = await Promise.all(
-                        TONGSHENG_MONTHS_2027.map(async m => [m, await fetch(`${base}/tongsheng/${m}.json`).then(r => r.json())])
+                        TONGSHENG_MONTHS_2027.map(async m => {
+                            const data = await safeJson(`${base}/tongsheng/${m}.json`, { month: m, entries: [] });
+                            return [m, data || { month: m, entries: [] }];
+                        })
                     );
 
                     setJsonDb({
                         book, macro, taiSui, zodiacStrategies, dayPillars, fengShui, customs, auspiciousDates,
-                        zodiacs: Object.fromEntries(zodiacEntries),
+                        zodiacs: Object.fromEntries(zodiacEntries.filter(([, v]) => v)),
                         tongsheng: Object.fromEntries(tsEntries)
                     });
                     setDbSourceLabel(`雲端已連線 (${base})`);
                 } catch (e) {
-                    console.info('提示：未偵測到伺服器端 /data/2027 目錄，可使用左側「載入本地 JSON 資料夾」按鈕直接讀取。');
+                    console.warn('自動載入 JSON 失敗:', e);
+                    setDbSourceLabel('未偵測到雲端數據');
                 } finally {
                     setDbLoading(false);
                 }
