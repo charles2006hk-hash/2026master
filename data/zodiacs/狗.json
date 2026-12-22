@@ -1,0 +1,301 @@
+{
+  "zodiac": "狗",
+  "ganZhiOfYear": "丁未",
+  "slogan": "刑破夾擊先難後易，調整身心審慎理財",
+  "luckyStars": [
+    "太陰",
+    "地解"
+  ],
+  "unluckyStars": [
+    "貫索",
+    "勾神",
+    "黃幡"
+  ],
+  "birthTimeRanges": [
+    {
+      "birthYear": 1934,
+      "ganZhi": "甲戌",
+      "start": "1934-02-04T20:04",
+      "end": "1935-02-05T01:49",
+      "printed_page": 76,
+      "pdf_page": 82
+    },
+    {
+      "birthYear": 1946,
+      "ganZhi": "丙戌",
+      "start": "1946-02-04T18:05",
+      "end": "1947-02-04T23:51",
+      "printed_page": 76,
+      "pdf_page": 82
+    },
+    {
+      "birthYear": 1958,
+      "ganZhi": "戊戌",
+      "start": "1958-02-04T15:50",
+      "end": "1959-02-04T21:43",
+      "printed_page": 76,
+      "pdf_page": 82
+    },
+    {
+      "birthYear": 1970,
+      "ganZhi": "庚戌",
+      "start": "1970-02-04T13:46",
+      "end": "1971-02-04T19:26",
+      "printed_page": 76,
+      "pdf_page": 82
+    },
+    {
+      "birthYear": 1982,
+      "ganZhi": "壬戌",
+      "start": "1982-02-04T11:45",
+      "end": "1983-02-04T17:41",
+      "printed_page": 76,
+      "pdf_page": 82
+    },
+    {
+      "birthYear": 1994,
+      "ganZhi": "甲戌",
+      "start": "1994-02-04T09:33",
+      "end": "1995-02-04T15:14",
+      "printed_page": 76,
+      "pdf_page": 82
+    },
+    {
+      "birthYear": 2006,
+      "ganZhi": "丙戌",
+      "start": "2006-02-04T07:28",
+      "end": "2007-02-04T13:19",
+      "printed_page": 76,
+      "pdf_page": 82
+    },
+    {
+      "birthYear": 2018,
+      "ganZhi": "戊戌",
+      "start": "2018-02-04T05:30",
+      "end": "2019-02-04T11:16",
+      "printed_page": 76,
+      "pdf_page": 82
+    }
+  ],
+  "strategy": [
+    {
+      "title": "宜動不宜靜",
+      "summary": "犯太歲宜多走動，置業、搬遷或裝修家居有助帶動氣運。",
+      "printed_page": 76,
+      "pdf_page": 82
+    },
+    {
+      "title": "兩手準備與沖喜",
+      "summary": "凡事預備後備方案，以結婚、添丁、置業等喜事或主動安排緩和負面影響，並貼身佩戴兔形飾物。",
+      "printed_page": 76,
+      "pdf_page": 82
+    },
+    {
+      "title": "女性貴人助力",
+      "summary": "女性貴人助力較強，從事以女性為主要客群的業務，財運有望緩慢向上。",
+      "printed_page": 76,
+      "pdf_page": 82
+    },
+    {
+      "title": "防小人與是非方位",
+      "summary": "人際關係較緊張，慎防小人惡意中傷，並留意化解流年三碧是非星飛臨的方位。",
+      "printed_page": 76,
+      "pdf_page": 82
+    },
+    {
+      "title": "避免合作投資",
+      "summary": "易有金錢糾紛，避免與人合作投資，可佩戴黃水晶飾物穩定財運。",
+      "printed_page": 76,
+      "pdf_page": 82
+    }
+  ],
+  "overview_summary": "肖狗與流年太歲相刑又相破，衝擊雖不及本命年或沖太歲，但阻礙、人際破敗與小人作梗較多，屬先難後易。幸有太陰、地解吉星，女性貴人與置業搬遷可帶來助力；同時須防貫索、勾神、黃幡帶來的金錢糾紛、家宅長輩健康衝擊，宜沖喜、破歡喜財並調整心態。",
+  "aspects_summary": {
+    "wealth": "財星太陰屬緩慢型，進帳較慢，宜以中長線、穩健規劃累積，避免短炒投機；女性客群業務及地產變動較有利，但須防合作投資與金錢糾紛、賬目不清。",
+    "career": "女性上司或長輩有提拔助力，職銜薪酬有望調整，女性客群業務較受青睞；但刑破令人際是非與競爭加劇，轉職宜三思，宜低調包容、多走動或進修。",
+    "love": "單身男士桃花較佳，對象可能較年長，單身女性可請女性長輩牽線；但刑破令新戀情多波折，宜低調溝通。已婚者關係大致平穩，防金錢與家宅瑣事爭執，添丁計劃可落實。",
+    "health": "刑太歲易有牙痛、神經痛、關節等小毛病，身心疲累，敏感體質防皮膚氣管加劇；宜作息定時、家居翻新、保健養生、捐血洗牙及接觸大自然減壓。"
+  },
+  "byBirthYear": {
+    "1934": {
+      "ganZhi": "甲戌",
+      "nominalAge": 94,
+      "theme": "情緒負面、腸胃腎臟泌尿、聚會散步與小注怡情",
+      "printed_page": 80,
+      "pdf_page": 86
+    },
+    "1946": {
+      "ganZhi": "丙戌",
+      "nominalAge": 82,
+      "theme": "防受騙破財、借貸量力、脾氣與家居翻新",
+      "printed_page": 80,
+      "pdf_page": 86
+    },
+    "1958": {
+      "ganZhi": "戊戌",
+      "nominalAge": 70,
+      "theme": "關口年、關節跌傷家居陷阱、貴人與小額投資",
+      "printed_page": 80,
+      "pdf_page": 86
+    },
+    "1970": {
+      "ganZhi": "庚戌",
+      "nominalAge": 58,
+      "theme": "財運順遂、人際誤會、旅遊安全與呼吸敏感",
+      "printed_page": 81,
+      "pdf_page": 87
+    },
+    "1982": {
+      "ganZhi": "壬戌",
+      "nominalAge": 46,
+      "theme": "情緒失眠、寢室環境、長輩健康與家居翻新",
+      "printed_page": 81,
+      "pdf_page": 87
+    },
+    "1994": {
+      "ganZhi": "甲戌",
+      "nominalAge": 34,
+      "theme": "事業穩步、猶豫不決、變動待下半年、是非口舌",
+      "printed_page": 81,
+      "pdf_page": 87
+    },
+    "2006": {
+      "ganZhi": "丙戌",
+      "nominalAge": 22,
+      "theme": "學習專注進步、人際複雜、財務管理與駕駛安全",
+      "printed_page": 82,
+      "pdf_page": 88
+    },
+    "2018": {
+      "ganZhi": "戊戌",
+      "nominalAge": 10,
+      "theme": "聰明受疼錫、課外活動適可而止、情緒溝通",
+      "printed_page": 82,
+      "pdf_page": 88
+    }
+  },
+  "monthly": [
+    {
+      "lunarMonth": 1,
+      "solarRange": "2027-02-04 ~ 2027-03-05",
+      "theme": "輕微財運進帳、文件合約細則、防官非與家人爭執",
+      "printed_page": 83,
+      "pdf_page": 89
+    },
+    {
+      "lunarMonth": 2,
+      "solarRange": "2027-03-06 ~ 2027-04-04",
+      "theme": "吉中藏凶、瑣事複雜、健康關注與借貸量力",
+      "printed_page": 83,
+      "pdf_page": 89
+    },
+    {
+      "lunarMonth": 3,
+      "solarRange": "2027-04-05 ~ 2027-05-05",
+      "theme": "相沖月宜動、借地運、長輩健康與休息",
+      "printed_page": 83,
+      "pdf_page": 89
+    },
+    {
+      "lunarMonth": 4,
+      "solarRange": "2027-05-06 ~ 2027-06-05",
+      "theme": "事業突破、壓力負面情緒、失眠與投資謹慎",
+      "printed_page": 83,
+      "pdf_page": 89
+    },
+    {
+      "lunarMonth": 5,
+      "solarRange": "2027-06-06 ~ 2027-07-06",
+      "theme": "新合作小試、家居噪音漏水、脾氣摩擦",
+      "printed_page": 84,
+      "pdf_page": 90
+    },
+    {
+      "lunarMonth": 6,
+      "solarRange": "2027-07-07 ~ 2027-08-07",
+      "theme": "雙重犯太歲、運勢波濤、延後決定與長者健康",
+      "printed_page": 84,
+      "pdf_page": 90
+    },
+    {
+      "lunarMonth": 7,
+      "solarRange": "2027-08-08 ~ 2027-09-07",
+      "theme": "運勢回軌、事業發展、口舌僵局與偏財見好即收",
+      "printed_page": 84,
+      "pdf_page": 90
+    },
+    {
+      "lunarMonth": 8,
+      "solarRange": "2027-09-08 ~ 2027-10-07",
+      "theme": "工作稱心、是非口舌、手部扭傷與兒童學習",
+      "printed_page": 84,
+      "pdf_page": 90
+    },
+    {
+      "lunarMonth": 9,
+      "solarRange": "2027-10-08 ~ 2027-11-06",
+      "theme": "雄心策劃、表現受賞識、家居陷阱與防受騙投資",
+      "printed_page": 85,
+      "pdf_page": 91
+    },
+    {
+      "lunarMonth": 10,
+      "solarRange": "2027-11-07 ~ 2027-12-06",
+      "theme": "財運回升、收回呆壞賬、瓶頸情緒與呼吸敏感",
+      "printed_page": 85,
+      "pdf_page": 91
+    },
+    {
+      "lunarMonth": 11,
+      "solarRange": "2027-12-07 ~ 2028-01-05",
+      "theme": "工作如魚得水、財運上揚、皮膚腸胃與家居意外",
+      "printed_page": 85,
+      "pdf_page": 91
+    },
+    {
+      "lunarMonth": 12,
+      "solarRange": "2028-01-06 ~ 2028-02-03",
+      "theme": "犯太歲收尾、運勢漸平穩、思想負面與兒童健康",
+      "printed_page": 85,
+      "pdf_page": 91
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "zodiac_dog_2027",
+      "printed_page": 76,
+      "pdf_page": 82,
+      "description": "肖狗卡通主圖",
+      "bbox_normalized_approx": [
+        0.52,
+        0.7,
+        0.87,
+        0.9
+      ],
+      "render_type": "image",
+      "status": "needs_crop_qa"
+    },
+    {
+      "asset_id": "zodiac_dog_slogan_plaque_2027",
+      "printed_page": 76,
+      "pdf_page": 82,
+      "description": "肖狗年度標語牌",
+      "bbox_normalized_approx": [
+        0.65,
+        0.35,
+        0.85,
+        0.65
+      ],
+      "render_type": "image",
+      "status": "needs_crop_qa"
+    }
+  ],
+  "printed_pages": [
+    76,
+    85
+  ],
+  "pdf_pages": [
+    82,
+    91
+  ]
+}

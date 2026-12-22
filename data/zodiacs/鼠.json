@@ -1,0 +1,301 @@
+{
+  "zodiac": "鼠",
+  "ganZhiOfYear": "丁未",
+  "slogan": "重整旗鼓桃花臨門，小人作梗謹慎應對",
+  "luckyStars": [
+    "月德",
+    "咸池桃花"
+  ],
+  "unluckyStars": [
+    "小耗",
+    "六害",
+    "死符"
+  ],
+  "birthTimeRanges": [
+    {
+      "birthYear": 1936,
+      "ganZhi": "丙子",
+      "start": "1936-02-05T07:30",
+      "end": "1937-02-04T13:26",
+      "printed_page": 96,
+      "pdf_page": 102
+    },
+    {
+      "birthYear": 1948,
+      "ganZhi": "戊子",
+      "start": "1948-02-05T05:43",
+      "end": "1949-02-04T11:23",
+      "printed_page": 96,
+      "pdf_page": 102
+    },
+    {
+      "birthYear": 1960,
+      "ganZhi": "庚子",
+      "start": "1960-02-05T03:23",
+      "end": "1961-02-04T09:23",
+      "printed_page": 96,
+      "pdf_page": 102
+    },
+    {
+      "birthYear": 1972,
+      "ganZhi": "壬子",
+      "start": "1972-02-05T01:20",
+      "end": "1973-02-04T07:04",
+      "printed_page": 96,
+      "pdf_page": 102
+    },
+    {
+      "birthYear": 1984,
+      "ganZhi": "甲子",
+      "start": "1984-02-04T23:20",
+      "end": "1985-02-04T05:13",
+      "printed_page": 96,
+      "pdf_page": 102
+    },
+    {
+      "birthYear": 1996,
+      "ganZhi": "丙子",
+      "start": "1996-02-04T21:09",
+      "end": "1997-02-04T03:04",
+      "printed_page": 96,
+      "pdf_page": 102
+    },
+    {
+      "birthYear": 2008,
+      "ganZhi": "戊子",
+      "start": "2008-02-04T19:02",
+      "end": "2009-02-04T00:52",
+      "printed_page": 96,
+      "pdf_page": 102
+    },
+    {
+      "birthYear": 2020,
+      "ganZhi": "庚子",
+      "start": "2020-02-04T17:04",
+      "end": "2021-02-03T22:59",
+      "printed_page": 96,
+      "pdf_page": 102
+    }
+  ],
+  "strategy": [
+    {
+      "title": "佩戴三合飾物",
+      "summary": "沖太歲後又逢害太歲，運勢仍有暗湧，宜貼身佩戴猴形及龍形生肖飾物化解衝擊。",
+      "printed_page": 96,
+      "pdf_page": 102
+    },
+    {
+      "title": "聚寶盆守財",
+      "summary": "流年有輕微破財風險，可於八白財星飛臨位置擺放黃玉聚寶盆鞏固守財能力。",
+      "printed_page": 96,
+      "pdf_page": 102
+    },
+    {
+      "title": "人際低調",
+      "summary": "人際關係錯綜複雜，雖有貴人支持亦有流言蜚語，行事宜保持低調。",
+      "printed_page": 96,
+      "pdf_page": 102
+    },
+    {
+      "title": "桃花觀察",
+      "summary": "單身者桃花運佳，但新感情有鏡花水月之象，宜多花時間觀察始落實關係。",
+      "printed_page": 96,
+      "pdf_page": 102
+    },
+    {
+      "title": "捐血洗牙鎮壓病星",
+      "summary": "立春後宜捐血及洗牙，並於家中五黃及二黑流年病星方位擺放銅器重物鎮壓。",
+      "printed_page": 96,
+      "pdf_page": 102
+    }
+  ],
+  "overview_summary": "馬年沖太歲後，羊年子未相害，整體較平穩但仍有挑戰，人際不利、小人背後作梗。月德貴人星帶來逢凶化吉，事業感情財運均有助力，咸池桃花亦臨門；但小耗、六害、死符提示破財、家宅健康與小毛病，宜樂觀謹慎、沖喜及多作部署。",
+  "aspects_summary": {
+    "wealth": "財運走向視乎馬年大局：馬年曾破財者羊年可望止蝕回穩，馬年順遂者則須審慎理財。月德有貴人互補，惟小耗主輕微破財，投資宜中長線、避免陌生高風險投機，宜主動破歡喜財。",
+    "career": "沖太歲後工作困擾稍緩，發展方向較清晰，月德貴人帶來上司老闆眷顧；但害太歲令人際協調不足、易捲入辦公室政治，宜低調溝通、蓄勢待發、進修增值，佩戴猴龍飾物。",
+    "love": "已婚者關係趨平穩，有添丁計劃可落實，惟瑣事易有輕微爭執；單身者咸池桃花臨門、月德助緣，但屬短暫不實在的鏡花水月，宜多相處觀察，不宜太早公開融入對方圈子。",
+    "health": "整體健康較馬年改善，但仍承接變化，防扭傷摔傷、牙痛神經痛、皮膚腸胃氣管敏感及舊患復發；小耗提示隱憂，宜破財消災、保健保險、家居翻新、捐血洗牙，避免高危戶外活動。"
+  },
+  "byBirthYear": {
+    "1936": {
+      "ganZhi": "丙子",
+      "nominalAge": 92,
+      "theme": "財運波動保守、借貸三思、心臟血壓定期檢查",
+      "printed_page": 100,
+      "pdf_page": 106
+    },
+    "1948": {
+      "ganZhi": "戊子",
+      "nominalAge": 80,
+      "theme": "精力學習新興趣、思想負面焦慮、偏財小賭",
+      "printed_page": 100,
+      "pdf_page": 106
+    },
+    "1960": {
+      "ganZhi": "庚子",
+      "nominalAge": 68,
+      "theme": "呼吸系統久咳敏感、意外受傷家居陷阱、正財穩定",
+      "printed_page": 100,
+      "pdf_page": 106
+    },
+    "1972": {
+      "ganZhi": "壬子",
+      "nominalAge": 56,
+      "theme": "運勢漸穩定、情緒失眠、家宅喜事與新合作謹慎",
+      "printed_page": 101,
+      "pdf_page": 107
+    },
+    "1984": {
+      "ganZhi": "甲子",
+      "nominalAge": 44,
+      "theme": "轉角運後穩定、學習進修、財運進步與人際暗湧",
+      "printed_page": 101,
+      "pdf_page": 107
+    },
+    "1996": {
+      "ganZhi": "丙子",
+      "nominalAge": 32,
+      "theme": "賺錢機會開支增、劫財規劃、事業突破貴人",
+      "printed_page": 102,
+      "pdf_page": 108
+    },
+    "2008": {
+      "ganZhi": "戊子",
+      "nominalAge": 20,
+      "theme": "學習態度積極成績進步、貴人助力、同輩爭執",
+      "printed_page": 102,
+      "pdf_page": 108
+    },
+    "2020": {
+      "ganZhi": "庚子",
+      "nominalAge": 8,
+      "theme": "主動好奇多元興趣、健康疲弱敏感、飲食節制運動",
+      "printed_page": 102,
+      "pdf_page": 108
+    }
+  },
+  "monthly": [
+    {
+      "lunarMonth": 1,
+      "solarRange": "2027-02-04 ~ 2027-03-05",
+      "theme": "財運不濟投資謹慎、受傷機會、道路安全與人事糾纏",
+      "printed_page": 103,
+      "pdf_page": 109
+    },
+    {
+      "lunarMonth": 2,
+      "solarRange": "2027-03-06 ~ 2027-04-04",
+      "theme": "刑剋月人際倒退、學習運強、情緒鬱悶與家人緊張",
+      "printed_page": 103,
+      "pdf_page": 109
+    },
+    {
+      "lunarMonth": 3,
+      "solarRange": "2027-04-05 ~ 2027-05-05",
+      "theme": "新合作機會、小博大推行、人事不和與手部扭傷",
+      "printed_page": 103,
+      "pdf_page": 109
+    },
+    {
+      "lunarMonth": 4,
+      "solarRange": "2027-05-06 ~ 2027-06-05",
+      "theme": "財運回升開拓財源、擴充循序漸進、防騙局失眠",
+      "printed_page": 103,
+      "pdf_page": 109
+    },
+    {
+      "lunarMonth": 5,
+      "solarRange": "2027-06-06 ~ 2027-07-06",
+      "theme": "相沖月宜走動借地運、意外血光、家宅長輩健康",
+      "printed_page": 104,
+      "pdf_page": 110
+    },
+    {
+      "lunarMonth": 6,
+      "solarRange": "2027-07-07 ~ 2027-08-07",
+      "theme": "雙重犯太歲、家宅衝擊、長輩健康與借貸擔保",
+      "printed_page": 104,
+      "pdf_page": 110
+    },
+    {
+      "lunarMonth": 7,
+      "solarRange": "2027-08-08 ~ 2027-09-07",
+      "theme": "運勢回升貴人助力、官非文件、理財規劃",
+      "printed_page": 104,
+      "pdf_page": 110
+    },
+    {
+      "lunarMonth": 8,
+      "solarRange": "2027-09-08 ~ 2027-10-07",
+      "theme": "桃花燦爛結識對象、工作壓力手傷與兒童家居陷阱",
+      "printed_page": 104,
+      "pdf_page": 110
+    },
+    {
+      "lunarMonth": 9,
+      "solarRange": "2027-10-08 ~ 2027-11-06",
+      "theme": "財運事業穩步、口舌是非、借貸三思與關節扭傷",
+      "printed_page": 105,
+      "pdf_page": 111
+    },
+    {
+      "lunarMonth": 10,
+      "solarRange": "2027-11-07 ~ 2027-12-06",
+      "theme": "表面順遂暗藏危機、投資理性、呼吸敏感",
+      "printed_page": 105,
+      "pdf_page": 111
+    },
+    {
+      "lunarMonth": 11,
+      "solarRange": "2027-12-07 ~ 2028-01-05",
+      "theme": "動中生財拓展海外、財物人身安全與人際倒退",
+      "printed_page": 105,
+      "pdf_page": 111
+    },
+    {
+      "lunarMonth": 12,
+      "solarRange": "2028-01-06 ~ 2028-02-03",
+      "theme": "犯太歲收尾漸向上、家宅瑣事、腸胃飲食與失眠",
+      "printed_page": 105,
+      "pdf_page": 111
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "zodiac_rat_2027",
+      "printed_page": 96,
+      "pdf_page": 102,
+      "description": "肖鼠卡通主圖",
+      "bbox_normalized_approx": [
+        0.54,
+        0.7,
+        0.86,
+        0.93
+      ],
+      "render_type": "image",
+      "status": "needs_crop_qa"
+    },
+    {
+      "asset_id": "zodiac_rat_slogan_plaque_2027",
+      "printed_page": 96,
+      "pdf_page": 102,
+      "description": "肖鼠年度標語牌",
+      "bbox_normalized_approx": [
+        0.65,
+        0.35,
+        0.85,
+        0.65
+      ],
+      "render_type": "image",
+      "status": "needs_crop_qa"
+    }
+  ],
+  "printed_pages": [
+    96,
+    105
+  ],
+  "pdf_pages": [
+    102,
+    111
+  ]
+}

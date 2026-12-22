@@ -1,0 +1,316 @@
+{
+  "zodiac": "馬",
+  "ganZhiOfYear": "丁未",
+  "slogan": "運勢回穩重上軌道，太歲相合慎防變數",
+  "luckyStars": [
+    "祿勛",
+    "歲合"
+  ],
+  "unluckyStars": [
+    "陌越",
+    "病符"
+  ],
+  "birthTimeRanges": [
+    {
+      "birthYear": 1930,
+      "ganZhi": "庚午",
+      "start": "1930-02-04T20:52",
+      "end": "1931-02-05T02:41",
+      "printed_page": 156,
+      "pdf_page": 162
+    },
+    {
+      "birthYear": 1942,
+      "ganZhi": "壬午",
+      "start": "1942-02-04T18:49",
+      "end": "1943-02-05T00:41",
+      "printed_page": 156,
+      "pdf_page": 162
+    },
+    {
+      "birthYear": 1954,
+      "ganZhi": "甲午",
+      "start": "1954-02-04T16:31",
+      "end": "1955-02-04T22:18",
+      "printed_page": 156,
+      "pdf_page": 162
+    },
+    {
+      "birthYear": 1966,
+      "ganZhi": "丙午",
+      "start": "1966-02-04T14:38",
+      "end": "1967-02-04T20:31",
+      "printed_page": 156,
+      "pdf_page": 162
+    },
+    {
+      "birthYear": 1978,
+      "ganZhi": "戊午",
+      "start": "1978-02-04T12:27",
+      "end": "1979-02-04T18:13",
+      "printed_page": 156,
+      "pdf_page": 162
+    },
+    {
+      "birthYear": 1990,
+      "ganZhi": "庚午",
+      "start": "1990-02-04T10:15",
+      "end": "1991-02-04T16:09",
+      "printed_page": 156,
+      "pdf_page": 162
+    },
+    {
+      "birthYear": 2002,
+      "ganZhi": "壬午",
+      "start": "2002-02-04T08:25",
+      "end": "2003-02-04T14:06",
+      "printed_page": 156,
+      "pdf_page": 162
+    },
+    {
+      "birthYear": 2014,
+      "ganZhi": "甲午",
+      "start": "2014-02-04T06:04",
+      "end": "2015-02-04T12:00",
+      "printed_page": 156,
+      "pdf_page": 162
+    },
+    {
+      "birthYear": 2026,
+      "ganZhi": "丙午",
+      "start": "2026-02-04T04:03",
+      "end": "2027-02-04T09:47",
+      "printed_page": 156,
+      "pdf_page": 162
+    }
+  ],
+  "strategy": [
+    {
+      "title": "謹慎保守應變",
+      "summary": "脫離本命年衝擊，運勢漸趨平穩，但羊年仍有暗湧變數，凡事需要謹慎保守。",
+      "printed_page": 156,
+      "pdf_page": 162
+    },
+    {
+      "title": "歲合旺人緣桃花",
+      "summary": "歲合臨門，單身者利好人緣桃花，但已婚者則有桃花重疊之象，需提防情海翻波。",
+      "printed_page": 156,
+      "pdf_page": 162
+    },
+    {
+      "title": "催旺文昌方位",
+      "summary": "上班族事業走勢強勁，有升職加薪之象，不妨再加以催旺流年四綠文昌星方位。",
+      "printed_page": 156,
+      "pdf_page": 162
+    },
+    {
+      "title": "穩定情緒減壓",
+      "summary": "面對陌生環境容易有精神壓力，建議多接觸大自然及佩戴白水晶飾物穩定情緒。",
+      "printed_page": 156,
+      "pdf_page": 162
+    },
+    {
+      "title": "主動保健運動",
+      "summary": "羊年易受小毛病困擾，宜主動參加體檢或養生保健，並多做運動提升健康。",
+      "printed_page": 156,
+      "pdf_page": 162
+    }
+  ],
+  "overview_summary": "肖馬剛經歷本命年，羊年與太歲六合，運勢原則上較為穩定，可望重新開始，祿勛與歲合有助事業、人緣及桃花。惟合太歲運勢容易走向兩極，約三成人會被合走命格重要元素，仍有暗湧變數，陌越與病符亦帶來適應壓力與小毛病，須步步為營。",
+  "aspects_summary": {
+    "wealth": "午未相合令人際融和，可藉人脈開拓財源及新合作，地產、中介等對外溝通行業尤佳，打工者薪酬可望滿意調整。惟合太歲仍有暗湧，創業或大筆投入要謹慎分析，慎防破財及因財失義。",
+    "career": "祿勛有利文職及管理層，事業有明顯進步，升職加薪機會不俗，歲合亦帶來前輩助力。惟轉職變數多，新工作表面條件或與預期有落差，行動前須深入了解及簽訂合約，切忌衝動裸辭。",
+    "love": "歲合屬半桃花星，人緣暢旺、魅力倍增，單身者易遇條件不俗對象，惟感情有不穩定因素，宜多花時間了解。已婚者有桃花重疊之象，須包容遷就、堅決抗拒外來誘惑，慎防三角關係。",
+    "health": "健康運有進步，惟病符入主令小毛病較多，如傷風感冒、皮膚敏感、牙痛或舊患復發，陌越亦帶來陌生環境壓力與焦慮失眠。宜作息定時、詳細體檢、多接觸大自然及留意五黃二黑方位。"
+  },
+  "byBirthYear": {
+    "1930": {
+      "ganZhi": "庚午",
+      "nominalAge": 98,
+      "theme": "頭部偏頭痛、家居安全、呼吸系統與受騙破財",
+      "printed_page": 160,
+      "pdf_page": 166
+    },
+    "1942": {
+      "ganZhi": "壬午",
+      "nominalAge": 86,
+      "theme": "天合地合、焦慮失眠、精神健康與家居變動",
+      "printed_page": 160,
+      "pdf_page": 166
+    },
+    "1954": {
+      "ganZhi": "甲午",
+      "nominalAge": 74,
+      "theme": "心態活躍應酬頻、家人誤會、幸運之財小博大",
+      "printed_page": 160,
+      "pdf_page": 166
+    },
+    "1966": {
+      "ganZhi": "丙午",
+      "nominalAge": 62,
+      "theme": "伏吟後運勢穩定、合太歲劫財、長輩健康與夥伴關係",
+      "printed_page": 161,
+      "pdf_page": 167
+    },
+    "1978": {
+      "ganZhi": "戊午",
+      "nominalAge": 50,
+      "theme": "轉角運、貴人運、事業財運反覆與學習運極佳",
+      "printed_page": 161,
+      "pdf_page": 167
+    },
+    "1990": {
+      "ganZhi": "庚午",
+      "nominalAge": 38,
+      "theme": "事業明顯進步、升遷壓力、文件合約官非與呼吸系統",
+      "printed_page": 161,
+      "pdf_page": 167
+    },
+    "2002": {
+      "ganZhi": "壬午",
+      "nominalAge": 26,
+      "theme": "丁壬合午未合、運勢波動、感情變化與意外受傷",
+      "printed_page": 162,
+      "pdf_page": 168
+    },
+    "2014": {
+      "ganZhi": "甲午",
+      "nominalAge": 14,
+      "theme": "獨立思想、親子溝通、學習運良好與人際情緒管理",
+      "printed_page": 162,
+      "pdf_page": 168
+    },
+    "2026": {
+      "ganZhi": "丙午",
+      "nominalAge": 2,
+      "theme": "體質過敏、腸胃皮膚敏感與家居致敏原",
+      "printed_page": 162,
+      "pdf_page": 168
+    }
+  },
+  "monthly": [
+    {
+      "lunarMonth": 1,
+      "solarRange": "2027-02-04 ~ 2027-03-05",
+      "theme": "貴人助力事業發展、自信不足焦慮與盲目投資破財",
+      "printed_page": 163,
+      "pdf_page": 169
+    },
+    {
+      "lunarMonth": 2,
+      "solarRange": "2027-03-06 ~ 2027-04-04",
+      "theme": "桃花破財、三角關係、長者財運耗損與情緒焦躁失眠",
+      "printed_page": 163,
+      "pdf_page": 169
+    },
+    {
+      "lunarMonth": 3,
+      "solarRange": "2027-04-05 ~ 2027-05-05",
+      "theme": "人際僵局、財運輕微進步幸運之財與家居陷阱",
+      "printed_page": 163,
+      "pdf_page": 169
+    },
+    {
+      "lunarMonth": 4,
+      "solarRange": "2027-05-06 ~ 2027-06-05",
+      "theme": "合作新項目、夥伴審視、財運疲弱與焦慮失眠",
+      "printed_page": 163,
+      "pdf_page": 169
+    },
+    {
+      "lunarMonth": 5,
+      "solarRange": "2027-06-06 ~ 2027-07-06",
+      "theme": "刑剋月健康衝擊、借地運、意外受傷與血光之災",
+      "printed_page": 164,
+      "pdf_page": 170
+    },
+    {
+      "lunarMonth": 6,
+      "solarRange": "2027-07-07 ~ 2027-08-07",
+      "theme": "運勢反覆暗藏危機、長輩貴人助力與家宅噪音漏水",
+      "printed_page": 164,
+      "pdf_page": 170
+    },
+    {
+      "lunarMonth": 7,
+      "solarRange": "2027-08-08 ~ 2027-09-07",
+      "theme": "好運加持、財運事業上升、輕微橫財與借貸審視",
+      "printed_page": 164,
+      "pdf_page": 170
+    },
+    {
+      "lunarMonth": 8,
+      "solarRange": "2027-09-08 ~ 2027-10-07",
+      "theme": "桃花破財、金錢交疊、財運起伏受騙與手部關節扭傷",
+      "printed_page": 164,
+      "pdf_page": 170
+    },
+    {
+      "lunarMonth": 9,
+      "solarRange": "2027-10-08 ~ 2027-11-06",
+      "theme": "運勢輕微進步、學習運順、家宅運一般與社交誤會",
+      "printed_page": 165,
+      "pdf_page": 171
+    },
+    {
+      "lunarMonth": 10,
+      "solarRange": "2027-11-07 ~ 2027-12-06",
+      "theme": "財運暢旺幸運之財、見好即收、借貸與兒童呼吸系統",
+      "printed_page": 165,
+      "pdf_page": 171
+    },
+    {
+      "lunarMonth": 11,
+      "solarRange": "2027-12-07 ~ 2028-01-05",
+      "theme": "相沖月人際緊張、脾氣暴躁、借地運與意外受傷破財",
+      "printed_page": 165,
+      "pdf_page": 171
+    },
+    {
+      "lunarMonth": 12,
+      "solarRange": "2028-01-06 ~ 2028-02-03",
+      "theme": "合太歲年收尾、猴年較穩定、輕微破財與焦慮失眠",
+      "printed_page": 165,
+      "pdf_page": 171
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "zodiac_horse_2027",
+      "printed_page": 156,
+      "pdf_page": 162,
+      "description": "肖馬卡通主圖",
+      "bbox_normalized_approx": [
+        0.41,
+        0.71,
+        0.87,
+        0.88
+      ],
+      "render_type": "image",
+      "status": "needs_crop_qa"
+    },
+    {
+      "asset_id": "zodiac_horse_slogan_plaque_2027",
+      "printed_page": 156,
+      "pdf_page": 162,
+      "description": "肖馬年度標語牌",
+      "bbox_normalized_approx": [
+        0.66,
+        0.36,
+        0.83,
+        0.65
+      ],
+      "render_type": "image",
+      "status": "needs_crop_qa"
+    }
+  ],
+  "printed_pages": [
+    156,
+    166
+  ],
+  "pdf_pages": [
+    162,
+    172
+  ],
+  "review_note": "協調者2026-12-22覆核：printed166/pdf172確為空白分隔頁，內容至printed165完結"
+}

@@ -1,0 +1,301 @@
+{
+  "zodiac": "雞",
+  "ganZhiOfYear": "丁未",
+  "slogan": "文思敏銳財星高照，家宅受沖行善積福",
+  "luckyStars": [
+    "文昌",
+    "玉堂"
+  ],
+  "unluckyStars": [
+    "喪門",
+    "披頭",
+    "災煞"
+  ],
+  "birthTimeRanges": [
+    {
+      "birthYear": 2017,
+      "ganZhi": "丁酉",
+      "start": "2017-02-03T23:35",
+      "end": "2018-02-04T05:30",
+      "printed_page": 66,
+      "pdf_page": 72
+    },
+    {
+      "birthYear": 2005,
+      "ganZhi": "乙酉",
+      "start": "2005-02-04T01:44",
+      "end": "2006-02-04T07:28",
+      "printed_page": 66,
+      "pdf_page": 72
+    },
+    {
+      "birthYear": 1993,
+      "ganZhi": "癸酉",
+      "start": "1993-02-04T03:38",
+      "end": "1994-02-04T09:33",
+      "printed_page": 66,
+      "pdf_page": 72
+    },
+    {
+      "birthYear": 1981,
+      "ganZhi": "辛酉",
+      "start": "1981-02-04T05:56",
+      "end": "1982-02-04T11:45",
+      "printed_page": 66,
+      "pdf_page": 72
+    },
+    {
+      "birthYear": 1969,
+      "ganZhi": "己酉",
+      "start": "1969-02-04T07:59",
+      "end": "1970-02-04T13:46",
+      "printed_page": 66,
+      "pdf_page": 72
+    },
+    {
+      "birthYear": 1957,
+      "ganZhi": "丁酉",
+      "start": "1957-02-04T09:55",
+      "end": "1958-02-04T15:50",
+      "printed_page": 66,
+      "pdf_page": 72
+    },
+    {
+      "birthYear": 1945,
+      "ganZhi": "乙酉",
+      "start": "1945-02-04T12:20",
+      "end": "1946-02-04T18:05",
+      "printed_page": 66,
+      "pdf_page": 72
+    },
+    {
+      "birthYear": 1933,
+      "ganZhi": "癸酉",
+      "start": "1933-02-04T14:10",
+      "end": "1934-02-04T20:44",
+      "printed_page": 66,
+      "pdf_page": 72
+    }
+  ],
+  "strategy": [
+    {
+      "title": "進修參加考核",
+      "summary": "流年大利文昌運，在職人士不妨進修或參加考核，有望升職加薪。",
+      "printed_page": 66,
+      "pdf_page": 72
+    },
+    {
+      "title": "文昌方位擺設",
+      "summary": "吉星帶動思維敏捷，宜於四綠文昌星方位擺放橄欖石文昌塔加強運勢。",
+      "printed_page": 66,
+      "pdf_page": 72
+    },
+    {
+      "title": "研究營商投資",
+      "summary": "財星入戶兼分析力強，營商及投資方面宜多作研究，有助提升獲利機會。",
+      "printed_page": 66,
+      "pdf_page": 72
+    },
+    {
+      "title": "家居風水與行善",
+      "summary": "家宅及長輩健康運受衝擊，宜加強家居風水佈局，並多做善事化解厄運。",
+      "printed_page": 66,
+      "pdf_page": 72
+    },
+    {
+      "title": "出席喜宴沾旺氣",
+      "summary": "新一年不妨多出席喜宴沾染旺氣，並避免探病問喪或到偏僻之地流連。",
+      "printed_page": 66,
+      "pdf_page": 72
+    }
+  ],
+  "overview_summary": "羊年無沖合，掌財運、事業與進修的吉星駕臨，運勢漸入佳境；文昌利讀書考試、進修考核與創意工種，玉堂利投資獲利。惟喪門、披頭、災煞不利家宅，須關注長輩健康、家居佈局，並行善化解。",
+  "aspects_summary": {
+    "wealth": "經濟前景未明，幸吉星眷顧財運穩健；玉堂主金玉滿堂，投資賺錢機遇不乏，守財能力進步，中長線項目迎來收成。惟無偏財星，投資須審慎，靠數據分析研究；預留應急錢應付家宅開銷。",
+    "career": "文昌大利讀書進修及升遷考核，編劇、文案、自媒體靈感如泉湧；玉堂令表現轉化為升職加薪。惟須靠實力裝備自己，前線銷售、中介、理財顧問宜親力親為；轉職宜三思，留守進修增值。",
+    "love": "吉星聚焦事業財運進修，加上家宅忙碌，感情相對空白；已有伴侶尚可維持，單身桃花淡薄宜隨緣，進修場所姻緣多短暫。情侶已婚者防過分投入工作冷落對方，須分配時間陪伴溝通包容。",
+    "health": "本身健康無大礙，惟凶星不利家宅，須關心長輩伴侶健康並安排詳細檢查；五黃二黑坐落正北正西，大門在此方位須防範，裝修動土宜暫搬離。宜小量翻新家居、行善積福、多沾喜慶旺氣。"
+  },
+  "byBirthYear": {
+    "1933": {
+      "ganZhi": "癸酉",
+      "nominalAge": 95,
+      "theme": "心臟血壓眼睛、家居安全、情緒與不宜投機",
+      "printed_page": 70,
+      "pdf_page": 76
+    },
+    "1945": {
+      "ganZhi": "乙酉",
+      "nominalAge": 83,
+      "theme": "情緒波動脾氣暴躁、慎言溝通與血壓膽固醇",
+      "printed_page": 70,
+      "pdf_page": 76
+    },
+    "1957": {
+      "ganZhi": "丁酉",
+      "nominalAge": 71,
+      "theme": "財運波動防騙破財、借貸量力與學習運順遂",
+      "printed_page": 70,
+      "pdf_page": 76
+    },
+    "1969": {
+      "ganZhi": "己酉",
+      "nominalAge": 59,
+      "theme": "虛齡五十九關口、焦慮胡思亂想與腸胃消化",
+      "printed_page": 71,
+      "pdf_page": 77
+    },
+    "1981": {
+      "ganZhi": "辛酉",
+      "nominalAge": 47,
+      "theme": "運勢趨平穩、事業突破、官非文件與客戶賬期",
+      "printed_page": 71,
+      "pdf_page": 77
+    },
+    "1993": {
+      "ganZhi": "癸酉",
+      "nominalAge": 35,
+      "theme": "家宅長輩健康、置業搬遷、心臟血壓眼睛",
+      "printed_page": 72,
+      "pdf_page": 78
+    },
+    "2005": {
+      "ganZhi": "乙酉",
+      "nominalAge": 23,
+      "theme": "學習運頂峰、進修深造、人際疏離與理財儲蓄",
+      "printed_page": 72,
+      "pdf_page": 78
+    },
+    "2017": {
+      "ganZhi": "丁酉",
+      "nominalAge": 11,
+      "theme": "頭腦靈活學習進步、專注力不足與過敏小毛病",
+      "printed_page": 72,
+      "pdf_page": 78
+    }
+  },
+  "monthly": [
+    {
+      "lunarMonth": 1,
+      "solarRange": "2027-02-04 ~ 2027-03-05",
+      "theme": "輕微財運進帳、關節扭傷摔傷、學習運順遂",
+      "printed_page": 73,
+      "pdf_page": 79
+    },
+    {
+      "lunarMonth": 2,
+      "solarRange": "2027-03-06 ~ 2027-04-04",
+      "theme": "相沖月份人事不和、家宅噪音漏水與借地運",
+      "printed_page": 73,
+      "pdf_page": 79
+    },
+    {
+      "lunarMonth": 3,
+      "solarRange": "2027-04-05 ~ 2027-05-05",
+      "theme": "吉中藏凶暗湧、處處碰壁、手部受傷與暗漏財",
+      "printed_page": 73,
+      "pdf_page": 79
+    },
+    {
+      "lunarMonth": 4,
+      "solarRange": "2027-05-06 ~ 2027-06-05",
+      "theme": "合作邀約、熟悉範疇可試、長者家居安全",
+      "printed_page": 73,
+      "pdf_page": 79
+    },
+    {
+      "lunarMonth": 5,
+      "solarRange": "2027-06-06 ~ 2027-07-06",
+      "theme": "事業扶搖直上、工作壓力、長輩健康與呼吸系統",
+      "printed_page": 74,
+      "pdf_page": 80
+    },
+    {
+      "lunarMonth": 6,
+      "solarRange": "2027-07-07 ~ 2027-08-07",
+      "theme": "運勢順遂事半功倍、自信心不足與劫財防盜",
+      "printed_page": 74,
+      "pdf_page": 80
+    },
+    {
+      "lunarMonth": 7,
+      "solarRange": "2027-08-08 ~ 2027-09-07",
+      "theme": "新合作小博大、大額投資破財與腳部受傷",
+      "printed_page": 74,
+      "pdf_page": 80
+    },
+    {
+      "lunarMonth": 8,
+      "solarRange": "2027-09-08 ~ 2027-10-07",
+      "theme": "刑剋月份宜動不宜靜、借地運外遊與官非文件",
+      "printed_page": 74,
+      "pdf_page": 80
+    },
+    {
+      "lunarMonth": 9,
+      "solarRange": "2027-10-08 ~ 2027-11-06",
+      "theme": "一得一失吉凶交織、長輩貴人扶持與新挑戰",
+      "printed_page": 75,
+      "pdf_page": 81
+    },
+    {
+      "lunarMonth": 10,
+      "solarRange": "2027-11-07 ~ 2027-12-06",
+      "theme": "金水相生、思路清晰、投資決策正確與升遷",
+      "printed_page": 75,
+      "pdf_page": 81
+    },
+    {
+      "lunarMonth": 11,
+      "solarRange": "2027-12-07 ~ 2028-01-05",
+      "theme": "單身桃花破財、合作投資忌諱與情緒低谷失眠",
+      "printed_page": 75,
+      "pdf_page": 81
+    },
+    {
+      "lunarMonth": 12,
+      "solarRange": "2028-01-06 ~ 2028-02-03",
+      "theme": "事業新發展機遇、小試牛刀投資與長者防騙",
+      "printed_page": 75,
+      "pdf_page": 81
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "zodiac_rooster_2027",
+      "printed_page": 66,
+      "pdf_page": 72,
+      "description": "肖雞卡通主圖",
+      "bbox_normalized_approx": [
+        0.52,
+        0.7,
+        0.84,
+        0.94
+      ],
+      "render_type": "image",
+      "status": "needs_crop_qa"
+    },
+    {
+      "asset_id": "zodiac_rooster_slogan_plaque_2027",
+      "printed_page": 66,
+      "pdf_page": 72,
+      "description": "肖雞年度標語牌",
+      "bbox_normalized_approx": [
+        0.64,
+        0.36,
+        0.83,
+        0.64
+      ],
+      "render_type": "image",
+      "status": "needs_crop_qa"
+    }
+  ],
+  "printed_pages": [
+    66,
+    75
+  ],
+  "pdf_pages": [
+    72,
+    81
+  ]
+}

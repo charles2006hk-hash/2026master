@@ -1,0 +1,309 @@
+{
+  "zodiac": "羊",
+  "ganZhiOfYear": "丁未",
+  "slogan": "本命年運勢添變數，凡事審慎沖喜應運",
+  "luckyStars": [
+    "歲駕",
+    "華蓋"
+  ],
+  "unluckyStars": [
+    "太歲",
+    "劍鋒",
+    "伏屍"
+  ],
+  "birthTimeRanges": [
+    {
+      "birthYear": 2027,
+      "ganZhi": "丁未",
+      "start": "2027-02-04T09:47",
+      "end": "2028-02-04T15:32",
+      "printed_page": 46,
+      "pdf_page": 52
+    },
+    {
+      "birthYear": 2015,
+      "ganZhi": "乙未",
+      "start": "2015-02-04T12:00",
+      "end": "2016-02-04T17:47",
+      "printed_page": 46,
+      "pdf_page": 52
+    },
+    {
+      "birthYear": 2003,
+      "ganZhi": "癸未",
+      "start": "2003-02-04T14:06",
+      "end": "2004-02-04T19:57",
+      "printed_page": 46,
+      "pdf_page": 52
+    },
+    {
+      "birthYear": 1991,
+      "ganZhi": "辛未",
+      "start": "1991-02-04T16:09",
+      "end": "1992-02-04T21:49",
+      "printed_page": 46,
+      "pdf_page": 52
+    },
+    {
+      "birthYear": 1979,
+      "ganZhi": "己未",
+      "start": "1979-02-04T18:13",
+      "end": "1980-02-05T00:10",
+      "printed_page": 46,
+      "pdf_page": 52
+    },
+    {
+      "birthYear": 1967,
+      "ganZhi": "丁未",
+      "start": "1967-02-04T20:31",
+      "end": "1968-02-05T02:08",
+      "printed_page": 46,
+      "pdf_page": 52
+    },
+    {
+      "birthYear": 1955,
+      "ganZhi": "乙未",
+      "start": "1955-02-04T22:18",
+      "end": "1956-02-05T04:13",
+      "printed_page": 46,
+      "pdf_page": 52
+    },
+    {
+      "birthYear": 1943,
+      "ganZhi": "癸未",
+      "start": "1943-02-05T00:41",
+      "end": "1944-02-05T06:23",
+      "printed_page": 46,
+      "pdf_page": 52
+    },
+    {
+      "birthYear": 1931,
+      "ganZhi": "辛未",
+      "start": "1931-02-05T02:41",
+      "end": "1932-02-05T08:30",
+      "printed_page": 46,
+      "pdf_page": 52
+    }
+  ],
+  "strategy": [
+    {
+      "title": "佩戴馬形飾物",
+      "summary": "本命年波動較多，宜貼身佩戴馬形飾物，藉六合力量強化自身。",
+      "printed_page": 46,
+      "pdf_page": 52
+    },
+    {
+      "title": "主動沖喜",
+      "summary": "結婚、添丁、置業或搬遷等喜事有助減輕犯太歲的負面衝擊。",
+      "printed_page": 46,
+      "pdf_page": 52
+    },
+    {
+      "title": "檢查身體與拜太歲",
+      "summary": "健康運較弱，宜於馬年年底檢查身體，羊年立春後捐血、洗牙及拜太歲保平安。",
+      "printed_page": 46,
+      "pdf_page": 52
+    },
+    {
+      "title": "事業低調",
+      "summary": "事業表現出色，惟人際關係欠佳，宜保持低調，以免樹敵。",
+      "printed_page": 46,
+      "pdf_page": 52
+    },
+    {
+      "title": "接觸大自然與喜慶氣氛",
+      "summary": "情緒易受困擾，不妨多接觸大自然或主動沾染喜慶氣氛，有助保持正念。",
+      "printed_page": 46,
+      "pdf_page": 52
+    }
+  ],
+  "overview_summary": "本命年犯太歲，運勢未必一面倒，約三成人突破、七成人面對挑戰，視乎五行利火土與否；有結婚、添丁、置業等喜事沖喜可減輕衝擊。歲駕、華蓋利事業與創作，惟須防口舌、孤獨感、金屬損傷與情緒低落，凡事穩健主動應驗。",
+  "aspects_summary": {
+    "wealth": "財運起伏大且無直接財星，宜守原有生意、不投機開拓；投資審慎保守，選三至五年中長線，避免高風險短炒。偏財一般，正財有合理回報，創意工種收入可升；宜主動花費於保健、保險及善舉擋災。",
+    "career": "歲駕、華蓋加持，表現亮眼易獲上級認同，廣告、編劇、推廣、自媒體等創意工種靈感不絕；惟易獨行獨斷衝擊人際，須防是非口舌。轉職宜三思，留守者宜爭取出差、內部調職及進修增值。",
+    "love": "感情關口年，有沖喜可應驗變化，否則防不進則退；有結婚計劃宜落實，未談婚論嫁者易因阻力分手。已婚者適宜添丁，懷孕滿三個月才公布；單身桃花不燦爛，宜先以朋友方式交往。",
+    "health": "劍鋒、伏屍主扭傷摔傷及金屬利器損傷，慎防道路、機械與家居陷阱；情緒易緊張失眠，宜接觸大自然、高能量場所及靜心運動。馬年年底檢查身體，羊年捐血洗牙、佩戴馬形飾物及行善。"
+  },
+  "byBirthYear": {
+    "1931": {
+      "ganZhi": "辛未",
+      "nominalAge": 97,
+      "theme": "肺部呼吸較弱、家居防滑、腸胃飲食與情緒",
+      "printed_page": 50,
+      "pdf_page": 56
+    },
+    "1943": {
+      "ganZhi": "癸未",
+      "nominalAge": 85,
+      "theme": "心臟血壓、眼睛視力、偏財小賭與情緒傾訴",
+      "printed_page": 50,
+      "pdf_page": 56
+    },
+    "1955": {
+      "ganZhi": "乙未",
+      "nominalAge": 73,
+      "theme": "交遊廣闊、是非口舌忍讓、防騙與學習運",
+      "printed_page": 50,
+      "pdf_page": 56
+    },
+    "1967": {
+      "ganZhi": "丁未",
+      "nominalAge": 61,
+      "theme": "伏吟轉角運、健康沖喜、保守理財與家居裝修",
+      "printed_page": 51,
+      "pdf_page": 57
+    },
+    "1979": {
+      "ganZhi": "己未",
+      "nominalAge": 49,
+      "theme": "情緒壓力、貴人人脈、穩守不宜重大轉變",
+      "printed_page": 51,
+      "pdf_page": 57
+    },
+    "1991": {
+      "ganZhi": "辛未",
+      "nominalAge": 37,
+      "theme": "運勢相對平穩、事業突破與在職進修",
+      "printed_page": 51,
+      "pdf_page": 57
+    },
+    "2003": {
+      "ganZhi": "癸未",
+      "nominalAge": 25,
+      "theme": "家宅衝擊、長輩健康、心臟眼睛與謹慎理財",
+      "printed_page": 52,
+      "pdf_page": 58
+    },
+    "2015": {
+      "ganZhi": "乙未",
+      "nominalAge": 13,
+      "theme": "專注力提升、學業進步與同儕溝通包容",
+      "printed_page": 52,
+      "pdf_page": 58
+    }
+  },
+  "monthly": [
+    {
+      "lunarMonth": 1,
+      "solarRange": "2027-02-04 ~ 2027-03-05",
+      "theme": "事業拓展、壓力龐大、投資見好即收與情緒低落",
+      "printed_page": 53,
+      "pdf_page": 59
+    },
+    {
+      "lunarMonth": 2,
+      "solarRange": "2027-03-06 ~ 2027-04-04",
+      "theme": "吉中藏凶、新合作、小博大利與不宜擔保借貸",
+      "printed_page": 53,
+      "pdf_page": 59
+    },
+    {
+      "lunarMonth": 3,
+      "solarRange": "2027-04-05 ~ 2027-05-05",
+      "theme": "文件合約出錯、客戶賬期、借貸請求與手部受傷",
+      "printed_page": 53,
+      "pdf_page": 59
+    },
+    {
+      "lunarMonth": 4,
+      "solarRange": "2027-05-06 ~ 2027-06-05",
+      "theme": "工作突破、多勞少得、長者扭傷與人事爭執",
+      "printed_page": 53,
+      "pdf_page": 59
+    },
+    {
+      "lunarMonth": 5,
+      "solarRange": "2027-06-06 ~ 2027-07-06",
+      "theme": "全年運勢最低迷、重要決定延後與借地運外遊",
+      "printed_page": 54,
+      "pdf_page": 60
+    },
+    {
+      "lunarMonth": 6,
+      "solarRange": "2027-07-07 ~ 2027-08-07",
+      "theme": "脾氣急進、事業財運停滯、眼睛過敏與焦慮失眠",
+      "printed_page": 54,
+      "pdf_page": 60
+    },
+    {
+      "lunarMonth": 7,
+      "solarRange": "2027-08-08 ~ 2027-09-07",
+      "theme": "運勢回升、工作突破、是非口舌與輕微幸運之財",
+      "printed_page": 54,
+      "pdf_page": 60
+    },
+    {
+      "lunarMonth": 8,
+      "solarRange": "2027-09-08 ~ 2027-10-07",
+      "theme": "頭腦清晰、學習運順遂、子女管教與意外受傷",
+      "printed_page": 54,
+      "pdf_page": 60
+    },
+    {
+      "lunarMonth": 9,
+      "solarRange": "2027-10-08 ~ 2027-11-06",
+      "theme": "心情煩躁、決策易錯、出差旅遊與人際倒退",
+      "printed_page": 55,
+      "pdf_page": 61
+    },
+    {
+      "lunarMonth": 10,
+      "solarRange": "2027-11-07 ~ 2027-12-06",
+      "theme": "否極泰來、財運漸入佳境、貴人扶持與傷風敏感",
+      "printed_page": 55,
+      "pdf_page": 61
+    },
+    {
+      "lunarMonth": 11,
+      "solarRange": "2027-12-07 ~ 2028-01-05",
+      "theme": "財運穩步上揚、意外之財、人際受敵與防騙",
+      "printed_page": 55,
+      "pdf_page": 61
+    },
+    {
+      "lunarMonth": 12,
+      "solarRange": "2028-01-06 ~ 2028-02-03",
+      "theme": "本命年收尾、運勢趨平穩、長者健康與小試投資",
+      "printed_page": 55,
+      "pdf_page": 61
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "zodiac_goat_2027",
+      "printed_page": 46,
+      "pdf_page": 52,
+      "description": "肖羊卡通主圖",
+      "bbox_normalized_approx": [
+        0.52,
+        0.7,
+        0.84,
+        0.94
+      ],
+      "render_type": "image",
+      "status": "needs_crop_qa"
+    },
+    {
+      "asset_id": "zodiac_goat_slogan_plaque_2027",
+      "printed_page": 46,
+      "pdf_page": 52,
+      "description": "肖羊年度標語牌",
+      "bbox_normalized_approx": [
+        0.64,
+        0.36,
+        0.83,
+        0.64
+      ],
+      "render_type": "image",
+      "status": "needs_crop_qa"
+    }
+  ],
+  "printed_pages": [
+    46,
+    55
+  ],
+  "pdf_pages": [
+    52,
+    61
+  ]
+}

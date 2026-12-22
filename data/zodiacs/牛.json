@@ -1,0 +1,301 @@
+{
+  "zodiac": "牛",
+  "ganZhiOfYear": "丁未",
+  "slogan": "太歲刑沖備受考驗，凡事謹慎主動沖喜",
+  "luckyStars": [
+    "唐符"
+  ],
+  "unluckyStars": [
+    "歲破",
+    "大耗",
+    "欄杆",
+    "月煞"
+  ],
+  "birthTimeRanges": [
+    {
+      "birthYear": 1937,
+      "end": "1938-02-04T19:15",
+      "ganZhi": "丁丑",
+      "pdf_page": 112,
+      "printed_page": 106,
+      "start": "1937-02-04T13:26"
+    },
+    {
+      "birthYear": 1949,
+      "end": "1950-02-04T17:21",
+      "ganZhi": "己丑",
+      "pdf_page": 112,
+      "printed_page": 106,
+      "start": "1949-02-04T11:23"
+    },
+    {
+      "birthYear": 1961,
+      "end": "1962-02-04T15:18",
+      "ganZhi": "辛丑",
+      "pdf_page": 112,
+      "printed_page": 106,
+      "start": "1961-02-04T09:23"
+    },
+    {
+      "birthYear": 1973,
+      "end": "1974-02-04T13:00",
+      "ganZhi": "癸丑",
+      "pdf_page": 112,
+      "printed_page": 106,
+      "start": "1973-02-04T07:04"
+    },
+    {
+      "birthYear": 1985,
+      "end": "1986-02-04T11:09",
+      "ganZhi": "乙丑",
+      "pdf_page": 112,
+      "printed_page": 106,
+      "start": "1985-02-04T05:13"
+    },
+    {
+      "birthYear": 1997,
+      "end": "1998-02-04T08:58",
+      "ganZhi": "丁丑",
+      "pdf_page": 112,
+      "printed_page": 106,
+      "start": "1997-02-04T03:04"
+    },
+    {
+      "birthYear": 2009,
+      "end": "2010-02-04T06:49",
+      "ganZhi": "己丑",
+      "pdf_page": 112,
+      "printed_page": 106,
+      "start": "2009-02-04T00:52"
+    },
+    {
+      "birthYear": 2021,
+      "end": "2022-02-04T04:52",
+      "ganZhi": "辛丑",
+      "pdf_page": 112,
+      "printed_page": 106,
+      "start": "2021-02-03T22:59"
+    }
+  ],
+  "strategy": [
+    {
+      "pdf_page": 112,
+      "printed_page": 106,
+      "summary": "以蛇形及雞形飾物作三合助力，緩和相沖相刑的影響。",
+      "title": "佩戴生肖飾物"
+    },
+    {
+      "pdf_page": 112,
+      "printed_page": 106,
+      "summary": "領導及管理能力較突出，宜加強團隊與紀律，並以合適擺設輔助事業。",
+      "title": "發揮管理與紀律優勢"
+    },
+    {
+      "pdf_page": 112,
+      "printed_page": 106,
+      "summary": "留意大額支出與財務風險，以主動消費或喜事安排化解。",
+      "title": "主動處理破財風險"
+    },
+    {
+      "pdf_page": 112,
+      "printed_page": 106,
+      "summary": "外遊及出門活動有助轉換氣場，但要預先安排保險與安全。",
+      "title": "相沖年份多走動"
+    },
+    {
+      "pdf_page": 112,
+      "printed_page": 106,
+      "summary": "流年容易牽涉口舌是非，宜保持情緒穩定並留意相關方位。",
+      "title": "調節情緒與是非方位"
+    }
+  ],
+  "overview_summary": "2027 年肖牛同時面對刑、沖太歲，變化與考驗較多；不宜假設運勢必然轉差，實際結果仍受個人命格、行業性質與應對方式影響。主動沖喜、增加走動、謹慎理財及關注健康，是全章主軸。",
+  "aspects_summary": {
+    "career": "權力與管理角色有助力，紀律部隊及大型機構管理層較受惠；同時要提防人事是非，凡事低調忍讓。",
+    "health": "留意腰背、膝部、腳部關節、跌傷與交通安全；宜檢查身體、捐血洗牙及避免高風險活動。",
+    "love": "關係容易出現變化，宜以溝通、聚少離多及沖喜方式處理；單身者有桃花機會，但不宜急進。",
+    "wealth": "收入與支出波動較大，宜保守理財、避免投機及過多現金積存，並提防合作投資與賬期風險。"
+  },
+  "byBirthYear": {
+    "1937": {
+      "ganZhi": "丁丑",
+      "nominalAge": 91,
+      "pdf_page": 116,
+      "printed_page": 110,
+      "theme": "放鬆心情、家居安全、睡眠與跌傷"
+    },
+    "1949": {
+      "ganZhi": "己丑",
+      "nominalAge": 79,
+      "pdf_page": 116,
+      "printed_page": 110,
+      "theme": "貴人資訊、保守投資、心血管與定期檢查"
+    },
+    "1961": {
+      "ganZhi": "辛丑",
+      "nominalAge": 67,
+      "pdf_page": 116,
+      "printed_page": 110,
+      "theme": "健康改善、呼吸系統、文件合約與交通安全"
+    },
+    "1973": {
+      "ganZhi": "癸丑",
+      "nominalAge": 55,
+      "pdf_page": 117,
+      "printed_page": 111,
+      "theme": "衝擊較大、家居變化、心臟血管與眼睛"
+    },
+    "1985": {
+      "ganZhi": "乙丑",
+      "nominalAge": 43,
+      "pdf_page": 117,
+      "printed_page": 111,
+      "theme": "先難後易、進修、保本投資與消化系統"
+    },
+    "1997": {
+      "ganZhi": "丁丑",
+      "nominalAge": 31,
+      "pdf_page": 117,
+      "printed_page": 111,
+      "theme": "理財壓力、客戶財務、轉職不宜與感情磨合"
+    },
+    "2009": {
+      "ganZhi": "己丑",
+      "nominalAge": 19,
+      "pdf_page": 118,
+      "printed_page": 112,
+      "theme": "長輩指導、學業事業瓶頸與理財學習"
+    },
+    "2021": {
+      "ganZhi": "辛丑",
+      "nominalAge": 7,
+      "pdf_page": 118,
+      "printed_page": 112,
+      "theme": "專注力與自律提升、家居陷阱及運動安全"
+    }
+  },
+  "monthly": [
+    {
+      "lunarMonth": 1,
+      "pdf_page": 119,
+      "printed_page": 113,
+      "solarRange": "2027-02-04 ~ 2027-03-05",
+      "theme": "財運不穩、官非文件、壓力與失眠"
+    },
+    {
+      "lunarMonth": 2,
+      "pdf_page": 119,
+      "printed_page": 113,
+      "solarRange": "2027-03-06 ~ 2027-04-04",
+      "theme": "職場表現、口舌是非、長者健康與焦慮"
+    },
+    {
+      "lunarMonth": 3,
+      "pdf_page": 119,
+      "printed_page": 113,
+      "solarRange": "2027-04-05 ~ 2027-05-05",
+      "theme": "情緒困擾、借地運、投資進帳與家人關係"
+    },
+    {
+      "lunarMonth": 4,
+      "pdf_page": 119,
+      "printed_page": 113,
+      "solarRange": "2027-05-06 ~ 2027-06-05",
+      "theme": "事業突破、工作壓力、扭傷與家居安全"
+    },
+    {
+      "lunarMonth": 5,
+      "pdf_page": 120,
+      "printed_page": 114,
+      "solarRange": "2027-06-06 ~ 2027-07-06",
+      "theme": "貴人助力、家宅煩心與呼吸敏感"
+    },
+    {
+      "lunarMonth": 6,
+      "pdf_page": 120,
+      "printed_page": 114,
+      "solarRange": "2027-07-07 ~ 2027-08-07",
+      "theme": "人事糾紛、重要決定延後、眼睛與脾氣"
+    },
+    {
+      "lunarMonth": 7,
+      "pdf_page": 120,
+      "printed_page": 114,
+      "solarRange": "2027-08-08 ~ 2027-09-07",
+      "theme": "財運回升、新合作、噪音失眠與財務規劃"
+    },
+    {
+      "lunarMonth": 8,
+      "pdf_page": 120,
+      "printed_page": 114,
+      "solarRange": "2027-09-08 ~ 2027-10-07",
+      "theme": "新合作、小額投入、長者腳部與年輕人財運"
+    },
+    {
+      "lunarMonth": 9,
+      "pdf_page": 121,
+      "printed_page": 115,
+      "solarRange": "2027-10-08 ~ 2027-11-06",
+      "theme": "負面情緒、自然高能量場所與偏財機會"
+    },
+    {
+      "lunarMonth": 10,
+      "pdf_page": 121,
+      "printed_page": 115,
+      "solarRange": "2027-11-07 ~ 2027-12-06",
+      "theme": "負面影響完結、事業財運上揚與口舌是非"
+    },
+    {
+      "lunarMonth": 11,
+      "pdf_page": 121,
+      "printed_page": 115,
+      "solarRange": "2027-12-07 ~ 2028-01-05",
+      "theme": "家宅維修、親友借貸與決策錯誤"
+    },
+    {
+      "lunarMonth": 12,
+      "pdf_page": 121,
+      "printed_page": 115,
+      "solarRange": "2028-01-06 ~ 2028-02-03",
+      "theme": "相沖年收尾、思想偏執、家宅長輩與文件合約"
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "zodiac_ox_2027",
+      "bbox_normalized_approx": [
+        0.48,
+        0.69,
+        0.84,
+        0.94
+      ],
+      "description": "肖牛卡通主圖",
+      "pdf_page": 112,
+      "printed_page": 106,
+      "render_type": "image",
+      "status": "needs_crop_qa"
+    },
+    {
+      "asset_id": "zodiac_ox_slogan_plaque_2027",
+      "bbox_normalized_approx": [
+        0.65,
+        0.35,
+        0.85,
+        0.65
+      ],
+      "description": "肖牛年度標語牌",
+      "pdf_page": 112,
+      "printed_page": 106,
+      "render_type": "image",
+      "status": "needs_crop_qa"
+    }
+  ],
+  "printed_pages": [
+    106,
+    115
+  ],
+  "pdf_pages": [
+    112,
+    121
+  ]
+}

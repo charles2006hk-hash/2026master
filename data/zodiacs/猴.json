@@ -1,0 +1,301 @@
+{
+  "zodiac": "猴",
+  "ganZhiOfYear": "丁未",
+  "slogan": "人脈暢旺有利外闖，未雨綢繆迎接挑戰",
+  "luckyStars": [
+    "太陽",
+    "紅鸞",
+    "天空"
+  ],
+  "unluckyStars": [
+    "晦氣",
+    "孤辰"
+  ],
+  "birthTimeRanges": [
+    {
+      "birthYear": 2016,
+      "ganZhi": "丙申",
+      "start": "2016-02-04T17:47",
+      "end": "2017-02-03T23:35",
+      "printed_page": 56,
+      "pdf_page": 62
+    },
+    {
+      "birthYear": 2004,
+      "ganZhi": "甲申",
+      "start": "2004-02-04T19:57",
+      "end": "2005-02-04T01:44",
+      "printed_page": 56,
+      "pdf_page": 62
+    },
+    {
+      "birthYear": 1992,
+      "ganZhi": "壬申",
+      "start": "1992-02-04T21:49",
+      "end": "1993-02-04T03:38",
+      "printed_page": 56,
+      "pdf_page": 62
+    },
+    {
+      "birthYear": 1980,
+      "ganZhi": "庚申",
+      "start": "1980-02-05T00:10",
+      "end": "1981-02-04T05:56",
+      "printed_page": 56,
+      "pdf_page": 62
+    },
+    {
+      "birthYear": 1968,
+      "ganZhi": "戊申",
+      "start": "1968-02-05T02:08",
+      "end": "1969-02-04T07:59",
+      "printed_page": 56,
+      "pdf_page": 62
+    },
+    {
+      "birthYear": 1956,
+      "ganZhi": "丙申",
+      "start": "1956-02-05T04:13",
+      "end": "1957-02-04T09:55",
+      "printed_page": 56,
+      "pdf_page": 62
+    },
+    {
+      "birthYear": 1944,
+      "ganZhi": "甲申",
+      "start": "1944-02-05T06:23",
+      "end": "1945-02-04T12:20",
+      "printed_page": 56,
+      "pdf_page": 62
+    },
+    {
+      "birthYear": 1932,
+      "ganZhi": "壬申",
+      "start": "1932-02-05T08:30",
+      "end": "1933-02-04T14:10",
+      "printed_page": 56,
+      "pdf_page": 62
+    }
+  ],
+  "strategy": [
+    {
+      "title": "善用人緣與男性貴人",
+      "summary": "人緣運及男性貴人助力充足，尤其有利銷售或倚賴人際關係的工作。",
+      "printed_page": 56,
+      "pdf_page": 62
+    },
+    {
+      "title": "出差拓展海外市場",
+      "summary": "新一年有利出差或拓展海外市場，可望動中生財，不妨佩戴太陽石水晶手串加強力量。",
+      "printed_page": 56,
+      "pdf_page": 62
+    },
+    {
+      "title": "把握桃花運",
+      "summary": "桃花運旺盛，單身一族宜把握機會，已婚者則要慎防三角關係。",
+      "printed_page": 56,
+      "pdf_page": 62
+    },
+    {
+      "title": "敞開心扉溝通",
+      "summary": "羊年易生孤獨感，無論與伴侶及同事均有溝通不足問題，需要敞開心扉。",
+      "printed_page": 56,
+      "pdf_page": 62
+    },
+    {
+      "title": "提前部署本命年",
+      "summary": "羊年過後的猴年為本命年，宜於第四季及早部署，應對未知變化。",
+      "printed_page": 56,
+      "pdf_page": 62
+    }
+  ],
+  "overview_summary": "羊年無沖合，吉星進駐運勢穩步前進；惟其後猴年為本命年，須於第四季提早部署。太陽利貴人、海外拓展與動中生財，紅鸞桃花燦爛，天空利創意；晦氣、孤辰主溝通不足與孤獨感，宜低調坦誠、理財保守。",
+  "aspects_summary": {
+    "wealth": "無直接財星，幸吉星大利人際，財運受帶動穩步上揚；宜離開原居地拓展海外市場、出差外派動中生財，男性貴人及男性客源生意尤旺，可考慮海外置業。跨年投資須周詳，第四季提早結算。",
+    "career": "太陽、紅鸞加持，人緣暢旺貴人充足，前線銷售、地產、保險等倚賴人脈行業受青睞，男性上司易提拔；宜出差駐外、開拓海外市場，天空利創意工種。惟防溝通不足惹誤會，轉職轉跑道須三思。",
+    "love": "紅鸞大桃花加太陽魅力，屬十二生肖桃花最燦爛；女生易遇條件出眾的男性貴人，長輩牽線及異地姻緣亦旺，惟本命年將至須認清對方。已婚者慎防牆外桃花，夫妻須坦誠溝通防孤獨感。",
+    "health": "健康無大礙，惟應酬頻繁易作息不均、飲食過量致腸胃、膽固醇、血壓問題，宜體重管理；出差外遊防延誤遺失、水土不服，購旅遊醫療保險。情緒易低落，宜靜心運動；第四季詳細檢查身體。"
+  },
+  "byBirthYear": {
+    "1932": {
+      "ganZhi": "壬申",
+      "nominalAge": 96,
+      "theme": "焦慮失眠、臥室環境、病星方位與家人陪伴",
+      "printed_page": 60,
+      "pdf_page": 66
+    },
+    "1944": {
+      "ganZhi": "甲申",
+      "nominalAge": 84,
+      "theme": "社交活躍、慎言防誤會、幸運之財與腸胃飲食",
+      "printed_page": 60,
+      "pdf_page": 66
+    },
+    "1956": {
+      "ganZhi": "丙申",
+      "nominalAge": 72,
+      "theme": "財運起伏、保守投資、借貸量力與學習探索",
+      "printed_page": 60,
+      "pdf_page": 66
+    },
+    "1968": {
+      "ganZhi": "戊申",
+      "nominalAge": 60,
+      "theme": "虛齡六十關口、貴人運、守熟悉範疇防投機",
+      "printed_page": 61,
+      "pdf_page": 67
+    },
+    "1980": {
+      "ganZhi": "庚申",
+      "nominalAge": 48,
+      "theme": "適應新環境、長輩提拔、考核進修與文件合約",
+      "printed_page": 61,
+      "pdf_page": 67
+    },
+    "1992": {
+      "ganZhi": "壬申",
+      "nominalAge": 36,
+      "theme": "人生轉變、情緒困局、事業新目標與提前部署",
+      "printed_page": 61,
+      "pdf_page": 67
+    },
+    "2004": {
+      "ganZhi": "甲申",
+      "nominalAge": 24,
+      "theme": "發展機遇、目標清晰、人際被動與學習深造",
+      "printed_page": 62,
+      "pdf_page": 68
+    },
+    "2016": {
+      "ganZhi": "丙申",
+      "nominalAge": 12,
+      "theme": "學習能力進步、興趣專注與反叛期溝通",
+      "printed_page": 62,
+      "pdf_page": 68
+    }
+  },
+  "monthly": [
+    {
+      "lunarMonth": 1,
+      "solarRange": "2027-02-04 ~ 2027-03-05",
+      "theme": "貴人提攜、事業順遂、財運耗損與客戶賬期",
+      "printed_page": 63,
+      "pdf_page": 69
+    },
+    {
+      "lunarMonth": 2,
+      "solarRange": "2027-03-06 ~ 2027-04-04",
+      "theme": "生財有道、財運回升、工作壓力與失眠噪音",
+      "printed_page": 63,
+      "pdf_page": 69
+    },
+    {
+      "lunarMonth": 3,
+      "solarRange": "2027-04-05 ~ 2027-05-05",
+      "theme": "職場表現亮眼、輕微偏財、見好即收與手部受傷",
+      "printed_page": 63,
+      "pdf_page": 69
+    },
+    {
+      "lunarMonth": 4,
+      "solarRange": "2027-05-06 ~ 2027-06-05",
+      "theme": "相合月份吉中藏凶、家宅漏水噪音與小毛病",
+      "printed_page": 63,
+      "pdf_page": 69
+    },
+    {
+      "lunarMonth": 5,
+      "solarRange": "2027-06-06 ~ 2027-07-06",
+      "theme": "事業新突破、文件合約謹慎、長者扭傷摔傷",
+      "printed_page": 64,
+      "pdf_page": 70
+    },
+    {
+      "lunarMonth": 6,
+      "solarRange": "2027-07-07 ~ 2027-08-07",
+      "theme": "情緒低谷、貴人助力、腸胃敏感與工作失眠",
+      "printed_page": 64,
+      "pdf_page": 70
+    },
+    {
+      "lunarMonth": 7,
+      "solarRange": "2027-08-08 ~ 2027-09-07",
+      "theme": "健康受衝擊、關節受傷、道路安全與破財防騙",
+      "printed_page": 64,
+      "pdf_page": 70
+    },
+    {
+      "lunarMonth": 8,
+      "solarRange": "2027-09-08 ~ 2027-10-07",
+      "theme": "新合作機會、過程波折、小額投資與借貸量力",
+      "printed_page": 64,
+      "pdf_page": 70
+    },
+    {
+      "lunarMonth": 9,
+      "solarRange": "2027-10-08 ~ 2027-11-06",
+      "theme": "否極泰來、事業財運進步、關節扭傷與是非",
+      "printed_page": 65,
+      "pdf_page": 71
+    },
+    {
+      "lunarMonth": 10,
+      "solarRange": "2027-11-07 ~ 2027-12-06",
+      "theme": "自信十足、沖動決策、事業新契機與呼吸敏感",
+      "printed_page": 65,
+      "pdf_page": 71
+    },
+    {
+      "lunarMonth": 11,
+      "solarRange": "2027-12-07 ~ 2028-01-05",
+      "theme": "頭腦清晰、學習運強勁、管理監督與心臟健康",
+      "printed_page": 65,
+      "pdf_page": 71
+    },
+    {
+      "lunarMonth": 12,
+      "solarRange": "2028-01-06 ~ 2028-02-03",
+      "theme": "本命年將臨、運勢起伏、身體檢查與家居翻新",
+      "printed_page": 65,
+      "pdf_page": 71
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "zodiac_monkey_2027",
+      "printed_page": 56,
+      "pdf_page": 62,
+      "description": "肖猴卡通主圖",
+      "bbox_normalized_approx": [
+        0.52,
+        0.7,
+        0.84,
+        0.94
+      ],
+      "render_type": "image",
+      "status": "needs_crop_qa"
+    },
+    {
+      "asset_id": "zodiac_monkey_slogan_plaque_2027",
+      "printed_page": 56,
+      "pdf_page": 62,
+      "description": "肖猴年度標語牌",
+      "bbox_normalized_approx": [
+        0.64,
+        0.36,
+        0.83,
+        0.64
+      ],
+      "render_type": "image",
+      "status": "needs_crop_qa"
+    }
+  ],
+  "printed_pages": [
+    56,
+    65
+  ],
+  "pdf_pages": [
+    62,
+    71
+  ]
+}

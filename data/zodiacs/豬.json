@@ -1,0 +1,302 @@
+{
+  "zodiac": "豬",
+  "ganZhiOfYear": "丁未",
+  "slogan": "貴人駕臨做事稱心，蓄勢待發慎防官非",
+  "luckyStars": [
+    "三台",
+    "天乙"
+  ],
+  "unluckyStars": [
+    "五鬼",
+    "官符",
+    "指背",
+    "天哭"
+  ],
+  "birthTimeRanges": [
+    {
+      "birthYear": 1935,
+      "ganZhi": "乙亥",
+      "start": "1935-02-05T01:49",
+      "end": "1936-02-05T07:30",
+      "printed_page": 86,
+      "pdf_page": 92
+    },
+    {
+      "birthYear": 1947,
+      "ganZhi": "丁亥",
+      "start": "1947-02-04T23:51",
+      "end": "1948-02-05T05:43",
+      "printed_page": 86,
+      "pdf_page": 92
+    },
+    {
+      "birthYear": 1959,
+      "ganZhi": "己亥",
+      "start": "1959-02-04T21:43",
+      "end": "1960-02-05T03:23",
+      "printed_page": 86,
+      "pdf_page": 92
+    },
+    {
+      "birthYear": 1971,
+      "ganZhi": "辛亥",
+      "start": "1971-02-04T19:26",
+      "end": "1972-02-05T01:20",
+      "printed_page": 86,
+      "pdf_page": 92
+    },
+    {
+      "birthYear": 1983,
+      "ganZhi": "癸亥",
+      "start": "1983-02-04T17:41",
+      "end": "1984-02-04T23:20",
+      "printed_page": 86,
+      "pdf_page": 92
+    },
+    {
+      "birthYear": 1995,
+      "ganZhi": "乙亥",
+      "start": "1995-02-04T15:14",
+      "end": "1996-02-04T21:09",
+      "printed_page": 86,
+      "pdf_page": 92
+    },
+    {
+      "birthYear": 2007,
+      "ganZhi": "丁亥",
+      "start": "2007-02-04T13:19",
+      "end": "2008-02-04T19:02",
+      "printed_page": 86,
+      "pdf_page": 92
+    },
+    {
+      "birthYear": 2019,
+      "ganZhi": "己亥",
+      "start": "2019-02-04T11:16",
+      "end": "2020-02-04T17:04",
+      "printed_page": 86,
+      "pdf_page": 92
+    }
+  ],
+  "strategy": [
+    {
+      "title": "把握升遷考核",
+      "summary": "運勢向上、工作得心應手，尤其任職大機構有利升遷，不妨主動參加內部考核。",
+      "printed_page": 86,
+      "pdf_page": 92
+    },
+    {
+      "title": "坦誠溝通",
+      "summary": "情緒較敏感多疑，宜與家人及伴侶坦誠相對，避免加深誤會。",
+      "printed_page": 86,
+      "pdf_page": 92
+    },
+    {
+      "title": "提升正能量",
+      "summary": "多出席喜宴及到高能量場所沾染旺氣，切忌探病問喪。",
+      "printed_page": 86,
+      "pdf_page": 92
+    },
+    {
+      "title": "防背後是非",
+      "summary": "貴人與小人角力，提防有人背後說三道四，宜佩戴黑曜石化解衝擊。",
+      "printed_page": 86,
+      "pdf_page": 92
+    },
+    {
+      "title": "文件合約守法",
+      "summary": "新一年易惹官非，簽署文件或合約前宜請教專業人士，凡事奉公守法。",
+      "printed_page": 86,
+      "pdf_page": 92
+    }
+  ],
+  "overview_summary": "肖豬與肖羊半會合，關係友好，做事較得心應手，運勢明顯進步。三台、天乙吉星帶來升遷、財源與強而有力貴人，人際融和；但五鬼、官符、指背、天哭亦帶來疑神疑鬼、官非訴訟、背後是非與情緒影響，簽約務必核對清楚，保持低調與樂觀。",
+  "aspects_summary": {
+    "wealth": "三台、天乙拱照，財運迎來新契機，合作與舊客戶支持有助拓展；投資宜熟悉範疇、穩健累積，避免短炒。官符、指背提示文件合約、稅務海關、客戶賴賬與競爭抹黑風險。",
+    "career": "升遷運明顯，大機構或政府部門任職者宜參加內部考核，長輩貴人提拔；轉職亦有邀約。惟五鬼、指背易招是非口舌與惡性競爭，宜低調、事以密成，合約細節小心核對。",
+    "love": "欠桃花星但天乙貴人可代牽紅線，單身者宜經長輩同事朋友介紹，感情屬緩慢累積型；指背、五鬼令關係易受人事與猜疑影響，新戀情不宜高調。已婚者默契牢固，防敏感多疑，宜坦誠溝通。",
+    "health": "身體無大礙，健康意識提高；但事業壓力影響睡眠，五鬼令精神緊繃疑神疑鬼，天哭令多愁善感。宜多出席喜慶、運動接觸大自然，避免低能量場所與高危戶外活動，外遊備保險。"
+  },
+  "byBirthYear": {
+    "1935": {
+      "ganZhi": "乙亥",
+      "nominalAge": 93,
+      "theme": "輕微幸運財、聚會愉快、言語誤會與飲食適可而止",
+      "printed_page": 90,
+      "pdf_page": 96
+    },
+    "1947": {
+      "ganZhi": "丁亥",
+      "nominalAge": 81,
+      "theme": "家宅衝擊噪音漏水、輕微破財與借貸三思",
+      "printed_page": 90,
+      "pdf_page": 96
+    },
+    "1959": {
+      "ganZhi": "己亥",
+      "nominalAge": 69,
+      "theme": "人脈貴人資訊、小試投資、財來財去與腸胃",
+      "printed_page": 90,
+      "pdf_page": 96
+    },
+    "1971": {
+      "ganZhi": "辛亥",
+      "nominalAge": 57,
+      "theme": "運勢進步、學習運佳、家庭工作壓力與睡眠",
+      "printed_page": 91,
+      "pdf_page": 97
+    },
+    "1983": {
+      "ganZhi": "癸亥",
+      "nominalAge": 45,
+      "theme": "變化較大、心臟血壓眼睛、長輩健康與家居翻新",
+      "printed_page": 91,
+      "pdf_page": 97
+    },
+    "1995": {
+      "ganZhi": "乙亥",
+      "nominalAge": 33,
+      "theme": "學習運佳進修突破、職場是非與防借貸擔保",
+      "printed_page": 91,
+      "pdf_page": 97
+    },
+    "2007": {
+      "ganZhi": "丁亥",
+      "nominalAge": 21,
+      "theme": "頭腦清晰規劃、學習運佳、理財勿憑消息",
+      "printed_page": 92,
+      "pdf_page": 98
+    },
+    "2019": {
+      "ganZhi": "己亥",
+      "nominalAge": 9,
+      "theme": "思維開闊學業進步、扭傷摔傷與運動安全",
+      "printed_page": 92,
+      "pdf_page": 98
+    }
+  },
+  "monthly": [
+    {
+      "lunarMonth": 1,
+      "solarRange": "2027-02-04 ~ 2027-03-05",
+      "theme": "人事紛擾流言、謹守崗位、學習運與家人關係",
+      "printed_page": 93,
+      "pdf_page": 99
+    },
+    {
+      "lunarMonth": 2,
+      "solarRange": "2027-03-06 ~ 2027-04-04",
+      "theme": "吉中藏凶、障礙後備方案、長者眼睛心臟血壓",
+      "printed_page": 93,
+      "pdf_page": 99
+    },
+    {
+      "lunarMonth": 3,
+      "solarRange": "2027-04-05 ~ 2027-05-05",
+      "theme": "事業強勁領導才能、升遷、失眠與劫財防消息投資",
+      "printed_page": 93,
+      "pdf_page": 99
+    },
+    {
+      "lunarMonth": 4,
+      "solarRange": "2027-05-06 ~ 2027-06-05",
+      "theme": "相沖月動盪、意外受傷、家宅長輩與輕微破財",
+      "printed_page": 93,
+      "pdf_page": 99
+    },
+    {
+      "lunarMonth": 5,
+      "solarRange": "2027-06-06 ~ 2027-07-06",
+      "theme": "財運一得一失、應急錢、家宅瑣事與借貸擔保",
+      "printed_page": 94,
+      "pdf_page": 100
+    },
+    {
+      "lunarMonth": 6,
+      "solarRange": "2027-07-07 ~ 2027-08-07",
+      "theme": "新合作加盟、諮詢前輩、長者心血管與眼疾",
+      "printed_page": 94,
+      "pdf_page": 100
+    },
+    {
+      "lunarMonth": 7,
+      "solarRange": "2027-08-08 ~ 2027-09-07",
+      "theme": "長輩貴人助力、壓力失眠、財運耗損防受騙",
+      "printed_page": 94,
+      "pdf_page": 100
+    },
+    {
+      "lunarMonth": 8,
+      "solarRange": "2027-09-08 ~ 2027-10-07",
+      "theme": "輕微官非訴訟、文件合約核對、桃花金錢糾葛",
+      "printed_page": 94,
+      "pdf_page": 100
+    },
+    {
+      "lunarMonth": 9,
+      "solarRange": "2027-10-08 ~ 2027-11-06",
+      "theme": "職場勢如破竹、壓力龐大、社交疲弱與失眠",
+      "printed_page": 95,
+      "pdf_page": 101
+    },
+    {
+      "lunarMonth": 10,
+      "solarRange": "2027-11-07 ~ 2027-12-06",
+      "theme": "宜動不宜靜、傷風感冒、氣管敏感與手部扭傷",
+      "printed_page": 95,
+      "pdf_page": 101
+    },
+    {
+      "lunarMonth": 11,
+      "solarRange": "2027-12-07 ~ 2028-01-05",
+      "theme": "劫財月防借貸擔保、見好即收、財物盜賊與人際衝突",
+      "printed_page": 95,
+      "pdf_page": 101
+    },
+    {
+      "lunarMonth": 12,
+      "solarRange": "2028-01-06 ~ 2028-02-03",
+      "theme": "事業發展空間、自信不足、偏財與視力保護",
+      "printed_page": 95,
+      "pdf_page": 101
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "zodiac_pig_2027",
+      "printed_page": 86,
+      "pdf_page": 92,
+      "description": "肖豬卡通主圖",
+      "bbox_normalized_approx": [
+        0.5,
+        0.7,
+        0.84,
+        0.91
+      ],
+      "render_type": "image",
+      "status": "needs_crop_qa"
+    },
+    {
+      "asset_id": "zodiac_pig_slogan_plaque_2027",
+      "printed_page": 86,
+      "pdf_page": 92,
+      "description": "肖豬年度標語牌",
+      "bbox_normalized_approx": [
+        0.65,
+        0.35,
+        0.85,
+        0.65
+      ],
+      "render_type": "image",
+      "status": "needs_crop_qa"
+    }
+  ],
+  "printed_pages": [
+    86,
+    95
+  ],
+  "pdf_pages": [
+    92,
+    101
+  ]
+}

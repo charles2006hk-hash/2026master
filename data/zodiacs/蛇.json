@@ -1,0 +1,315 @@
+{
+  "zodiac": "蛇",
+  "ganZhiOfYear": "丁未",
+  "slogan": "驛馬星動出門助運，親力親為關注家宅",
+  "luckyStars": [
+    "驛馬",
+    "天廚"
+  ],
+  "unluckyStars": [
+    "天狗",
+    "吊客"
+  ],
+  "birthTimeRanges": [
+    {
+      "birthYear": 1929,
+      "ganZhi": "己巳",
+      "start": "1929-02-04T15:09",
+      "end": "1930-02-04T20:52",
+      "printed_page": 146,
+      "pdf_page": 152
+    },
+    {
+      "birthYear": 1941,
+      "ganZhi": "辛巳",
+      "start": "1941-02-04T12:50",
+      "end": "1942-02-04T18:49",
+      "printed_page": 146,
+      "pdf_page": 152
+    },
+    {
+      "birthYear": 1953,
+      "ganZhi": "癸巳",
+      "start": "1953-02-04T10:46",
+      "end": "1954-02-04T16:31",
+      "printed_page": 146,
+      "pdf_page": 152
+    },
+    {
+      "birthYear": 1965,
+      "ganZhi": "乙巳",
+      "start": "1965-02-04T08:46",
+      "end": "1966-02-04T14:38",
+      "printed_page": 146,
+      "pdf_page": 152
+    },
+    {
+      "birthYear": 1977,
+      "ganZhi": "丁巳",
+      "start": "1977-02-05T06:34",
+      "end": "1978-02-04T12:27",
+      "printed_page": 146,
+      "pdf_page": 152
+    },
+    {
+      "birthYear": 1989,
+      "ganZhi": "己巳",
+      "start": "1989-02-04T04:28",
+      "end": "1990-02-04T10:15",
+      "printed_page": 146,
+      "pdf_page": 152
+    },
+    {
+      "birthYear": 2001,
+      "ganZhi": "辛巳",
+      "start": "2001-02-04T02:30",
+      "end": "2002-02-04T08:25",
+      "printed_page": 146,
+      "pdf_page": 152
+    },
+    {
+      "birthYear": 2013,
+      "ganZhi": "癸巳",
+      "start": "2013-02-04T00:14",
+      "end": "2014-02-04T06:04",
+      "printed_page": 146,
+      "pdf_page": 152
+    },
+    {
+      "birthYear": 2025,
+      "ganZhi": "乙巳",
+      "start": "2025-02-03T22:12",
+      "end": "2026-02-04T04:03",
+      "printed_page": 146,
+      "pdf_page": 152
+    }
+  ],
+  "strategy": [
+    {
+      "title": "主動外闖助運",
+      "summary": "驛馬星動，主動外闖能帶動事業及財運上升，宜拓展業務、多出差或外遊應運。",
+      "printed_page": 146,
+      "pdf_page": 152
+    },
+    {
+      "title": "分散投資置業",
+      "summary": "新一年適合分散投資，亦可考慮外地置業，單身者則有利異地情緣。",
+      "printed_page": 146,
+      "pdf_page": 152
+    },
+    {
+      "title": "出門慎防意外",
+      "summary": "羊年出門要慎防輕微意外事故，除購買旅遊保險，亦可佩戴黑瑪瑙金剛手繩保平安。",
+      "printed_page": 146,
+      "pdf_page": 152
+    },
+    {
+      "title": "關注家宅長輩",
+      "summary": "家宅運較受衝擊，需多關心長輩健康，宜主動翻新家居及為對方安排身體檢查。",
+      "printed_page": 146,
+      "pdf_page": 152
+    },
+    {
+      "title": "應酬適可而止",
+      "summary": "流年飯敘及應酬活動頻繁，凡事需要適可而止，以免擾亂作息節奏。",
+      "printed_page": 146,
+      "pdf_page": 152
+    }
+  ],
+  "overview_summary": "肖蛇羊年好運關鍵在於一個「動」字，驛馬吉星帶動外闖、出差與外遊，事業財運可望上升，天廚亦旺人緣應酬。惟驛馬並非幸運之財，須親力親為；天狗主旅程意外、吊客衝擊家宅，出門安全與長輩健康要加倍留意。",
+  "aspects_summary": {
+    "wealth": "無直接財星，收入靠親力親為與外地發展，多勞多得；投資宜分散至其他城市或外幣，選擇穩健中長線項目並以小博大試行，忌憑靈感高風險炒賣。應酬開銷增加，宜量入為出。",
+    "career": "驛馬有利前線銷售、流動性高及對外溝通行業，宜爭取出差、派駐或拓展海外市場；轉職轉跑道時機合適，惟升職加薪機會不高，宜視羊年為鋪墊，進修增值強化實力。",
+    "love": "天廚旺人緣，單身者可於飯敘結識志趣相投者，亦有利異地姻緣，惟無桃花星，感情宜循序漸進、勿操之過急。已婚者要平衡工作與家庭，慎防因應酬忙碌令伴侶受冷落。",
+    "health": "應酬頻繁要慎防飲食過量、消化不良與體重上升，宜清淡飲食、恆常運動及定期檢查。出門多要適應時差、防水土不服與旅程意外，高危活動須有專業教練及保險；吊客衝擊家宅，關注長輩。"
+  },
+  "byBirthYear": {
+    "1929": {
+      "ganZhi": "己巳",
+      "nominalAge": 99,
+      "theme": "思想負面焦慮、家人陪伴、心臟血壓與定期檢查",
+      "printed_page": 150,
+      "pdf_page": 156
+    },
+    "1941": {
+      "ganZhi": "辛巳",
+      "nominalAge": 87,
+      "theme": "受騙破財、投資陷阱電話詐騙、呼吸系統改善",
+      "printed_page": 150,
+      "pdf_page": 156
+    },
+    "1953": {
+      "ganZhi": "癸巳",
+      "nominalAge": 75,
+      "theme": "癸丁沖、眼睛毛病、心臟血壓與家宅人事糾紛",
+      "printed_page": 150,
+      "pdf_page": 156
+    },
+    "1965": {
+      "ganZhi": "乙巳",
+      "nominalAge": 63,
+      "theme": "人事紛擾口舌、學習運佳、穩健中長線投資",
+      "printed_page": 151,
+      "pdf_page": 157
+    },
+    "1977": {
+      "ganZhi": "丁巳",
+      "nominalAge": 51,
+      "theme": "轉角運變化、破財機會、借貸三思與進修增值",
+      "printed_page": 151,
+      "pdf_page": 157
+    },
+    "1989": {
+      "ganZhi": "己巳",
+      "nominalAge": 39,
+      "theme": "轉角運不穩、穩健理財、額外開支與貴人運",
+      "printed_page": 151,
+      "pdf_page": 157
+    },
+    "2001": {
+      "ganZhi": "辛巳",
+      "nominalAge": 27,
+      "theme": "走勢順遂、學習運、文件合約官非與呼吸系統",
+      "printed_page": 152,
+      "pdf_page": 158
+    },
+    "2013": {
+      "ganZhi": "癸巳",
+      "nominalAge": 15,
+      "theme": "癸丁沖、脾氣暴躁、學業進步與眼睛毛病",
+      "printed_page": 152,
+      "pdf_page": 158
+    },
+    "2025": {
+      "ganZhi": "乙巳",
+      "nominalAge": 3,
+      "theme": "聰明好奇、語言進步、跌撞扭傷與家居安全",
+      "printed_page": 152,
+      "pdf_page": 158
+    }
+  },
+  "monthly": [
+    {
+      "lunarMonth": 1,
+      "solarRange": "2027-02-04 ~ 2027-03-05",
+      "theme": "事業上揚、情緒負面、失眠與眼睛小毛病",
+      "printed_page": 153,
+      "pdf_page": 159
+    },
+    {
+      "lunarMonth": 2,
+      "solarRange": "2027-03-06 ~ 2027-04-04",
+      "theme": "財運輕微進帳、幸運之財、破財與借貸擔保慎重",
+      "printed_page": 153,
+      "pdf_page": 159
+    },
+    {
+      "lunarMonth": 3,
+      "solarRange": "2027-04-05 ~ 2027-05-05",
+      "theme": "財政不穩、理財規劃、長者健康與手頭部受傷",
+      "printed_page": 153,
+      "pdf_page": 159
+    },
+    {
+      "lunarMonth": 4,
+      "solarRange": "2027-05-06 ~ 2027-06-05",
+      "theme": "關節舊患、家居陷阱、借地運與人事紛爭",
+      "printed_page": 153,
+      "pdf_page": 159
+    },
+    {
+      "lunarMonth": 5,
+      "solarRange": "2027-06-06 ~ 2027-07-06",
+      "theme": "新合作困難重重、破財風險、借貸與呼吸道敏感",
+      "printed_page": 154,
+      "pdf_page": 160
+    },
+    {
+      "lunarMonth": 6,
+      "solarRange": "2027-07-07 ~ 2027-08-07",
+      "theme": "運勢漸入佳境、人際冰釋、心臟血壓眼睛與青少年情緒",
+      "printed_page": 154,
+      "pdf_page": 160
+    },
+    {
+      "lunarMonth": 7,
+      "solarRange": "2027-08-08 ~ 2027-09-07",
+      "theme": "吉中藏凶、外遊安全、破財運與同輩誤會",
+      "printed_page": 154,
+      "pdf_page": 160
+    },
+    {
+      "lunarMonth": 8,
+      "solarRange": "2027-09-08 ~ 2027-10-07",
+      "theme": "學習運佳、貴人助力、腳部扭傷與兒童摔傷",
+      "printed_page": 154,
+      "pdf_page": 160
+    },
+    {
+      "lunarMonth": 9,
+      "solarRange": "2027-10-08 ~ 2027-11-06",
+      "theme": "桃花破財、糾纏金錢、受騙破財與失眠",
+      "printed_page": 155,
+      "pdf_page": 161
+    },
+    {
+      "lunarMonth": 10,
+      "solarRange": "2027-11-07 ~ 2027-12-06",
+      "theme": "家居噪音漏水、人事複雜、健康疲弱與兒童頭手撞傷",
+      "printed_page": 155,
+      "pdf_page": 161
+    },
+    {
+      "lunarMonth": 11,
+      "solarRange": "2027-12-07 ~ 2028-01-05",
+      "theme": "財運穩步上揚、正偏財進帳、脾胃消化與焦慮失眠",
+      "printed_page": 155,
+      "pdf_page": 161
+    },
+    {
+      "lunarMonth": 12,
+      "solarRange": "2028-01-06 ~ 2028-02-03",
+      "theme": "羊年收尾波動、合太歲猴年、眼睛心臟血壓與理財學習",
+      "printed_page": 155,
+      "pdf_page": 161
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "zodiac_snake_2027",
+      "printed_page": 146,
+      "pdf_page": 152,
+      "description": "肖蛇卡通主圖",
+      "bbox_normalized_approx": [
+        0.54,
+        0.72,
+        0.88,
+        0.89
+      ],
+      "render_type": "image",
+      "status": "needs_crop_qa"
+    },
+    {
+      "asset_id": "zodiac_snake_slogan_plaque_2027",
+      "printed_page": 146,
+      "pdf_page": 152,
+      "description": "肖蛇年度標語牌",
+      "bbox_normalized_approx": [
+        0.66,
+        0.36,
+        0.83,
+        0.65
+      ],
+      "render_type": "image",
+      "status": "needs_crop_qa"
+    }
+  ],
+  "printed_pages": [
+    146,
+    155
+  ],
+  "pdf_pages": [
+    152,
+    161
+  ]
+}
