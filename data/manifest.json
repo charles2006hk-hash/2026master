@@ -1,0 +1,23 @@
+{
+  "defaultYear": "2027",
+  "editions": [
+    {
+      "year": "2027",
+      "ganZhi": "丁未",
+      "zodiac": "羊",
+      "title": "2027 丁未羊年運程",
+      "basePath": "./data/2027",
+      "hasJsonDb": true,
+      "defaultPageOffset": 6
+    },
+    {
+      "year": "2026",
+      "ganZhi": "丙午",
+      "zodiac": "馬",
+      "title": "2026 丙午馬年運程",
+      "basePath": null,
+      "hasJsonDb": false,
+      "defaultPageOffset": 7
+    }
+  ]
+}
