@@ -1,0 +1,815 @@
+{
+  "month": "2027-09",
+  "count": 30,
+  "entries": [
+    {
+      "solarDate": "2027-09-01",
+      "lunarDate": "八月初一",
+      "weekday": "三",
+      "ganZhi": "癸未",
+      "jianChu": "閉",
+      "rating": "中吉",
+      "yi": [
+        "訂婚",
+        "立約",
+        "交易",
+        "補塞"
+      ],
+      "ji": [
+        "詞訟",
+        "針灸"
+      ],
+      "luckyHours": [
+        "子",
+        "卯",
+        "巳",
+        "午"
+      ],
+      "clashZodiac": "牛",
+      "printed_page": 440,
+      "pdf_page": 446
+    },
+    {
+      "solarDate": "2027-09-02",
+      "lunarDate": "八月初二",
+      "weekday": "四",
+      "ganZhi": "甲申",
+      "jianChu": "建",
+      "rating": "中吉",
+      "yi": [
+        "嫁娶",
+        "出行",
+        "裁衣",
+        "掃舍"
+      ],
+      "ji": [
+        "開倉",
+        "安牀"
+      ],
+      "luckyHours": [
+        "子",
+        "辰",
+        "巳",
+        "未",
+        "申",
+        "酉",
+        "戌"
+      ],
+      "clashZodiac": "虎",
+      "printed_page": 440,
+      "pdf_page": 446
+    },
+    {
+      "solarDate": "2027-09-03",
+      "lunarDate": "八月初三",
+      "weekday": "五",
+      "ganZhi": "乙酉",
+      "jianChu": "除",
+      "rating": "中吉",
+      "yi": [
+        "祈福",
+        "裁衣",
+        "掃舍",
+        "破土"
+      ],
+      "ji": [
+        "新船",
+        "進水"
+      ],
+      "luckyHours": [
+        "子",
+        "辰",
+        "申",
+        "酉"
+      ],
+      "clashZodiac": "兔",
+      "printed_page": 440,
+      "pdf_page": 446
+    },
+    {
+      "solarDate": "2027-09-04",
+      "lunarDate": "八月初四",
+      "weekday": "六",
+      "ganZhi": "丙戌",
+      "jianChu": "滿",
+      "rating": "平",
+      "yi": [
+        "會友",
+        "栽種",
+        "開市",
+        "納畜"
+      ],
+      "ji": [
+        "修廚",
+        "作灶"
+      ],
+      "luckyHours": [
+        "子",
+        "卯",
+        "巳",
+        "申",
+        "酉",
+        "戌",
+        "亥"
+      ],
+      "clashZodiac": "龍",
+      "printed_page": 440,
+      "pdf_page": 446
+    },
+    {
+      "solarDate": "2027-09-05",
+      "lunarDate": "八月初五",
+      "weekday": "日",
+      "ganZhi": "丁亥",
+      "jianChu": "平",
+      "rating": "中吉",
+      "yi": [
+        "移徙",
+        "豎柱",
+        "上樑",
+        "納畜"
+      ],
+      "ji": [
+        "嫁娶",
+        "動土"
+      ],
+      "luckyHours": [
+        "午",
+        "未",
+        "酉",
+        "戌",
+        "亥"
+      ],
+      "clashZodiac": "蛇",
+      "printed_page": 440,
+      "pdf_page": 446
+    },
+    {
+      "solarDate": "2027-09-06",
+      "lunarDate": "八月初六",
+      "weekday": "一",
+      "ganZhi": "戊子",
+      "jianChu": "定",
+      "rating": "吉",
+      "yi": [
+        "嫁娶",
+        "納采",
+        "會友",
+        "上樑"
+      ],
+      "ji": [
+        "取魚",
+        "田獵"
+      ],
+      "luckyHours": [
+        "卯",
+        "辰",
+        "巳",
+        "申",
+        "酉"
+      ],
+      "clashZodiac": "馬",
+      "printed_page": 440,
+      "pdf_page": 446
+    },
+    {
+      "solarDate": "2027-09-07",
+      "lunarDate": "八月初七",
+      "weekday": "二",
+      "ganZhi": "己丑",
+      "jianChu": "執",
+      "rating": "凶",
+      "yi": [
+        "拆卸",
+        "掃舍"
+      ],
+      "ji": [
+        "開倉",
+        "出財"
+      ],
+      "luckyHours": [
+        "子",
+        "卯",
+        "巳",
+        "申",
+        "酉"
+      ],
+      "clashZodiac": "羊",
+      "printed_page": 440,
+      "pdf_page": 446
+    },
+    {
+      "solarDate": "2027-09-08",
+      "lunarDate": "八月初八",
+      "weekday": "三",
+      "ganZhi": "庚寅",
+      "jianChu": "執",
+      "rating": "吉",
+      "yi": [
+        "入學",
+        "出行",
+        "修造",
+        "動土"
+      ],
+      "ji": [
+        "祈福",
+        "祭祀"
+      ],
+      "luckyHours": [
+        "辰",
+        "戌"
+      ],
+      "clashZodiac": "猴",
+      "printed_page": 440,
+      "pdf_page": 446
+    },
+    {
+      "solarDate": "2027-09-09",
+      "lunarDate": "八月初九",
+      "weekday": "四",
+      "ganZhi": "辛卯",
+      "jianChu": "破",
+      "rating": "凶",
+      "yi": [
+        "破屋壞垣"
+      ],
+      "ji": [
+        "合醬",
+        "穿井"
+      ],
+      "luckyHours": [
+        "寅",
+        "巳",
+        "午"
+      ],
+      "clashZodiac": "雞",
+      "printed_page": 440,
+      "pdf_page": 446
+    },
+    {
+      "solarDate": "2027-09-10",
+      "lunarDate": "八月初十",
+      "weekday": "五",
+      "ganZhi": "壬辰",
+      "jianChu": "危",
+      "rating": "吉",
+      "yi": [
+        "嫁娶",
+        "合帳",
+        "安葬",
+        "出行"
+      ],
+      "ji": [
+        "開渠",
+        "築隄"
+      ],
+      "luckyHours": [
+        "寅",
+        "巳",
+        "酉",
+        "亥"
+      ],
+      "clashZodiac": "狗",
+      "printed_page": 440,
+      "pdf_page": 446
+    },
+    {
+      "solarDate": "2027-09-11",
+      "lunarDate": "八月十一",
+      "weekday": "六",
+      "ganZhi": "癸巳",
+      "jianChu": "成",
+      "rating": "吉",
+      "yi": [
+        "嫁娶",
+        "訂婚",
+        "納財",
+        "修倉"
+      ],
+      "ji": [
+        "詞訟",
+        "遠行"
+      ],
+      "luckyHours": [
+        "子",
+        "辰",
+        "巳",
+        "申",
+        "戌"
+      ],
+      "clashZodiac": "豬",
+      "printed_page": 440,
+      "pdf_page": 446
+    },
+    {
+      "solarDate": "2027-09-12",
+      "lunarDate": "八月十二",
+      "weekday": "日",
+      "ganZhi": "甲午",
+      "jianChu": "收",
+      "rating": "中吉",
+      "yi": [
+        "嫁娶",
+        "祭祀",
+        "理髮",
+        "捕捉"
+      ],
+      "ji": [
+        "新船",
+        "進水"
+      ],
+      "luckyHours": [
+        "寅",
+        "未",
+        "酉"
+      ],
+      "clashZodiac": "鼠",
+      "printed_page": 440,
+      "pdf_page": 446
+    },
+    {
+      "solarDate": "2027-09-13",
+      "lunarDate": "八月十三",
+      "weekday": "一",
+      "ganZhi": "乙未",
+      "jianChu": "開",
+      "rating": "吉",
+      "yi": [
+        "嫁娶",
+        "求嗣",
+        "納財",
+        "赴任"
+      ],
+      "ji": [
+        "栽種",
+        "動土"
+      ],
+      "luckyHours": [
+        "子",
+        "寅",
+        "申",
+        "酉",
+        "戌",
+        "亥"
+      ],
+      "clashZodiac": "牛",
+      "printed_page": 440,
+      "pdf_page": 446
+    },
+    {
+      "solarDate": "2027-09-14",
+      "lunarDate": "八月十四",
+      "weekday": "二",
+      "ganZhi": "丙申",
+      "jianChu": "閉",
+      "rating": "中吉",
+      "yi": [
+        "入宅",
+        "出火",
+        "裁衣",
+        "掃舍"
+      ],
+      "ji": [
+        "修灶",
+        "安牀"
+      ],
+      "luckyHours": [
+        "子",
+        "巳",
+        "未",
+        "申",
+        "酉",
+        "戌",
+        "亥"
+      ],
+      "clashZodiac": "虎",
+      "printed_page": 440,
+      "pdf_page": 446
+    },
+    {
+      "solarDate": "2027-09-15",
+      "lunarDate": "八月十五",
+      "weekday": "三",
+      "ganZhi": "丁酉",
+      "jianChu": "建",
+      "rating": "平",
+      "yi": [
+        "祭祀",
+        "裁衣",
+        "掃舍",
+        "安葬"
+      ],
+      "ji": [
+        "理髮",
+        "動土"
+      ],
+      "luckyHours": [
+        "午",
+        "未",
+        "酉",
+        "亥"
+      ],
+      "clashZodiac": "兔",
+      "printed_page": 440,
+      "pdf_page": 446
+    },
+    {
+      "solarDate": "2027-09-16",
+      "lunarDate": "八月十六",
+      "weekday": "四",
+      "ganZhi": "戊戌",
+      "jianChu": "除",
+      "rating": "吉",
+      "yi": [
+        "赴任",
+        "修造",
+        "醫病",
+        "理髮"
+      ],
+      "ji": [
+        "買田",
+        "置業"
+      ],
+      "luckyHours": [
+        "午",
+        "未",
+        "申"
+      ],
+      "clashZodiac": "龍",
+      "printed_page": 441,
+      "pdf_page": 447
+    },
+    {
+      "solarDate": "2027-09-17",
+      "lunarDate": "八月十七",
+      "weekday": "五",
+      "ganZhi": "己亥",
+      "jianChu": "滿",
+      "rating": "吉",
+      "yi": [
+        "會友",
+        "出行",
+        "移徙",
+        "動土"
+      ],
+      "ji": [
+        "嫁娶",
+        "行喪"
+      ],
+      "luckyHours": [
+        "子",
+        "寅",
+        "午",
+        "未",
+        "申"
+      ],
+      "clashZodiac": "蛇",
+      "printed_page": 441,
+      "pdf_page": 447
+    },
+    {
+      "solarDate": "2027-09-18",
+      "lunarDate": "八月十八",
+      "weekday": "六",
+      "ganZhi": "庚子",
+      "jianChu": "平",
+      "rating": "平",
+      "yi": [
+        "平治道塗",
+        "修飾垣牆"
+      ],
+      "ji": [
+        "問卜",
+        "裁衣"
+      ],
+      "luckyHours": [
+        "未",
+        "申",
+        "酉"
+      ],
+      "clashZodiac": "馬",
+      "printed_page": 441,
+      "pdf_page": 447
+    },
+    {
+      "solarDate": "2027-09-19",
+      "lunarDate": "八月十九",
+      "weekday": "日",
+      "ganZhi": "辛丑",
+      "jianChu": "定",
+      "rating": "凶",
+      "yi": [
+        "拆卸",
+        "掃舍"
+      ],
+      "ji": [
+        "合醬",
+        "造酒"
+      ],
+      "luckyHours": [
+        "寅",
+        "巳",
+        "午",
+        "申",
+        "亥"
+      ],
+      "clashZodiac": "羊",
+      "printed_page": 441,
+      "pdf_page": 447
+    },
+    {
+      "solarDate": "2027-09-20",
+      "lunarDate": "八月二十",
+      "weekday": "一",
+      "ganZhi": "壬寅",
+      "jianChu": "執",
+      "rating": "中吉",
+      "yi": [
+        "建屋",
+        "破土",
+        "入學",
+        "會友"
+      ],
+      "ji": [
+        "開渠",
+        "放水"
+      ],
+      "luckyHours": [
+        "寅",
+        "未",
+        "戌"
+      ],
+      "clashZodiac": "猴",
+      "printed_page": 441,
+      "pdf_page": 447
+    },
+    {
+      "solarDate": "2027-09-21",
+      "lunarDate": "八月廿一",
+      "weekday": "二",
+      "ganZhi": "癸卯",
+      "jianChu": "破",
+      "rating": "凶",
+      "yi": [
+        "破屋壞垣"
+      ],
+      "ji": [
+        "詞訟",
+        "穿井"
+      ],
+      "luckyHours": [
+        "子",
+        "寅",
+        "戌"
+      ],
+      "clashZodiac": "雞",
+      "printed_page": 441,
+      "pdf_page": 447
+    },
+    {
+      "solarDate": "2027-09-22",
+      "lunarDate": "八月廿二",
+      "weekday": "三",
+      "ganZhi": "甲辰",
+      "jianChu": "危",
+      "rating": "凶",
+      "yi": [
+        "伐木"
+      ],
+      "ji": [
+        "開倉",
+        "出財"
+      ],
+      "luckyHours": [
+        "子",
+        "辰",
+        "未",
+        "酉",
+        "亥"
+      ],
+      "clashZodiac": "狗",
+      "printed_page": 441,
+      "pdf_page": 447
+    },
+    {
+      "solarDate": "2027-09-23",
+      "lunarDate": "八月廿三",
+      "weekday": "四",
+      "ganZhi": "乙巳",
+      "jianChu": "成",
+      "rating": "吉",
+      "yi": [
+        "裁衣",
+        "醫病",
+        "動土",
+        "納畜"
+      ],
+      "ji": [
+        "遠行",
+        "栽種"
+      ],
+      "luckyHours": [
+        "子",
+        "申",
+        "酉",
+        "戌"
+      ],
+      "clashZodiac": "豬",
+      "printed_page": 441,
+      "pdf_page": 447
+    },
+    {
+      "solarDate": "2027-09-24",
+      "lunarDate": "八月廿四",
+      "weekday": "五",
+      "ganZhi": "丙午",
+      "jianChu": "收",
+      "rating": "中吉",
+      "yi": [
+        "祭祀",
+        "捕捉",
+        "嫁娶",
+        "針灸"
+      ],
+      "ji": [
+        "修廚",
+        "作灶"
+      ],
+      "luckyHours": [
+        "巳",
+        "午",
+        "申",
+        "酉",
+        "戌",
+        "亥"
+      ],
+      "clashZodiac": "鼠",
+      "printed_page": 441,
+      "pdf_page": 447
+    },
+    {
+      "solarDate": "2027-09-25",
+      "lunarDate": "八月廿五",
+      "weekday": "六",
+      "ganZhi": "丁未",
+      "jianChu": "開",
+      "rating": "中吉",
+      "yi": [
+        "入學",
+        "訂婚",
+        "移徙",
+        "赴任"
+      ],
+      "ji": [
+        "理髮",
+        "動土"
+      ],
+      "luckyHours": [
+        "巳",
+        "午",
+        "未",
+        "酉",
+        "亥"
+      ],
+      "clashZodiac": "牛",
+      "printed_page": 441,
+      "pdf_page": 447
+    },
+    {
+      "solarDate": "2027-09-26",
+      "lunarDate": "八月廿六",
+      "weekday": "日",
+      "ganZhi": "戊申",
+      "jianChu": "閉",
+      "rating": "中吉",
+      "yi": [
+        "嫁娶",
+        "理髮",
+        "補塞",
+        "安葬"
+      ],
+      "ji": [
+        "置產",
+        "安牀"
+      ],
+      "luckyHours": [
+        "辰",
+        "巳",
+        "未",
+        "申"
+      ],
+      "clashZodiac": "虎",
+      "printed_page": 441,
+      "pdf_page": 447
+    },
+    {
+      "solarDate": "2027-09-27",
+      "lunarDate": "八月廿七",
+      "weekday": "一",
+      "ganZhi": "己酉",
+      "jianChu": "建",
+      "rating": "平",
+      "yi": [
+        "祭祀",
+        "出行",
+        "除服",
+        "安葬"
+      ],
+      "ji": [
+        "作灶",
+        "動土"
+      ],
+      "luckyHours": [
+        "子",
+        "辰",
+        "巳",
+        "午",
+        "未",
+        "申"
+      ],
+      "clashZodiac": "兔",
+      "printed_page": 441,
+      "pdf_page": 447
+    },
+    {
+      "solarDate": "2027-09-28",
+      "lunarDate": "八月廿八",
+      "weekday": "二",
+      "ganZhi": "庚戌",
+      "jianChu": "除",
+      "rating": "吉",
+      "yi": [
+        "嫁娶",
+        "納采",
+        "赴任",
+        "納財"
+      ],
+      "ji": [
+        "除靈",
+        "行喪"
+      ],
+      "luckyHours": [
+        "午",
+        "未",
+        "申"
+      ],
+      "clashZodiac": "龍",
+      "printed_page": 441,
+      "pdf_page": 447
+    },
+    {
+      "solarDate": "2027-09-29",
+      "lunarDate": "八月廿九",
+      "weekday": "三",
+      "ganZhi": "辛亥",
+      "jianChu": "滿",
+      "rating": "中吉",
+      "yi": [
+        "移徙",
+        "上樑",
+        "修造",
+        "安牀"
+      ],
+      "ji": [
+        "除服",
+        "嫁娶"
+      ],
+      "luckyHours": [
+        "寅",
+        "午",
+        "未",
+        "戌"
+      ],
+      "clashZodiac": "蛇",
+      "printed_page": 441,
+      "pdf_page": 447
+    },
+    {
+      "solarDate": "2027-09-30",
+      "lunarDate": "九月初一",
+      "weekday": "四",
+      "ganZhi": "壬子",
+      "jianChu": "平",
+      "rating": "平",
+      "yi": [
+        "祭祀",
+        "栽種",
+        "平道飾垣"
+      ],
+      "ji": [
+        "開渠",
+        "放水"
+      ],
+      "luckyHours": [
+        "子",
+        "寅",
+        "辰",
+        "巳",
+        "未"
+      ],
+      "clashZodiac": "馬",
+      "printed_page": 442,
+      "pdf_page": 448
+    }
+  ]
+}
