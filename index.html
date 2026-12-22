@@ -604,258 +604,249 @@
         // ==================== 其他章節新增自動數據繪圖元件庫 ====================
 
         // 1. 十二生肖御守印章插圖
-        // ==================== 帝王鎏金瑞獸圖騰 (12 生肖專屬高氣勢 SVG 向量徽章) ====================
+        // ==================== 帝王純金浮雕瑞獸圖騰 (零漸層 ID 衝突・100% 跨瀏覽器與列印穩定顯示) ====================
         const ZODIAC_TOTEM_PATHS = {
-            // 鼠：靈鼠獻瑞（立耳拱手捧元寶姿態）
+            // 鼠：靈鼠捧寶（大圓耳、靈動雙目與金元寶）
             '鼠': (
                 <g>
-                    <circle cx="84" cy="48" r="14" fill="url(#totemGold)" />
-                    <circle cx="136" cy="48" r="14" fill="url(#totemGold)" />
-                    <circle cx="84" cy="48" r="8" fill="#7f1d1d" opacity="0.35" />
-                    <circle cx="136" cy="48" r="8" fill="#7f1d1d" opacity="0.35" />
-                    <path d="M84 56 C84 38, 136 38, 136 56 C144 72, 134 94, 110 98 C86 94, 76 72, 84 56 Z" fill="url(#totemGold)" />
-                    <circle cx="98" cy="66" r="3.2" fill="#450a0a" />
-                    <circle cx="122" cy="66" r="3.2" fill="#450a0a" />
-                    <polygon points="110,77 105,72 115,72" fill="#7f1d1d" />
-                    <path d="M74 74 L94 76 M72 81 L94 80 M146 74 L126 76 M148 81 L126 80" stroke="url(#totemGoldLight)" strokeWidth="2.2" strokeLinecap="round" />
+                    <circle cx="80" cy="44" r="16" fill="#F59E0B" stroke="#FEF08A" strokeWidth="2.5" />
+                    <circle cx="140" cy="44" r="16" fill="#F59E0B" stroke="#FEF08A" strokeWidth="2.5" />
+                    <circle cx="80" cy="44" r="9" fill="#991B1B" />
+                    <circle cx="140" cy="44" r="9" fill="#991B1B" />
+                    <path d="M82 54 C82 34, 138 34, 138 54 C146 74, 132 96, 110 100 C88 96, 74 74, 82 54 Z" fill="#FBBF24" stroke="#FEF08A" strokeWidth="2" />
+                    <circle cx="97" cy="65" r="4" fill="#450A0A" />
+                    <circle cx="123" cy="65" r="4" fill="#450A0A" />
+                    <circle cx="98.5" cy="63.5" r="1.3" fill="#FFFFFF" />
+                    <circle cx="124.5" cy="63.5" r="1.3" fill="#FFFFFF" />
+                    <polygon points="110,78 104,72 116,72" fill="#991B1B" />
+                    <path d="M68 74 L92 76 M66 82 L92 81 M152 74 L128 76 M154 82 L128 81" stroke="#FEF08A" strokeWidth="2.5" strokeLinecap="round" />
                 </g>
             ),
-            // 牛：金牛昂首（霸氣雙彎角與剛毅牛首）
+            // 牛：金牛昂首（粗壯沖天雙彎角、立體牛首、威嚴雙目與金鼻環）
             '牛': (
                 <g>
-                    {/* 霸氣向上雙彎牛角 */}
-                    <path d="M82 54 C56 48, 50 24, 68 18 C64 32, 72 42, 90 44 Z" fill="url(#totemGoldLight)" />
-                    <path d="M138 54 C164 48, 170 24, 152 18 C156 32, 148 42, 130 44 Z" fill="url(#totemGoldLight)" />
-                    {/* 牛耳 */}
-                    <path d="M78 58 C62 58, 58 68, 74 72 Z" fill="url(#totemGold)" />
-                    <path d="M142 58 C158 58, 162 68, 146 72 Z" fill="url(#totemGold)" />
-                    {/* 剛毅牛首盾形輪廓 */}
-                    <path d="M86 44 L134 44 L142 68 L128 96 L92 96 L78 68 Z" fill="url(#totemGold)" stroke="#fef08a" strokeWidth="1.5" />
-                    {/* 額頭火焰紋與怒目 */}
-                    <polygon points="110,49 104,60 110,57 116,60" fill="#7f1d1d" />
-                    <path d="M89 65 L101 69 L91 71 Z" fill="#450a0a" />
-                    <path d="M131 65 L119 69 L129 71 Z" fill="#450a0a" />
-                    {/* 牛鼻與金鼻環 */}
-                    <rect x="94" y="78" width="32" height="15" rx="7" fill="#92400e" opacity="0.45" />
-                    <circle cx="103" cy="85" r="2.8" fill="#450a0a" />
-                    <circle cx="117" cy="85" r="2.8" fill="#450a0a" />
-                    <circle cx="110" cy="95" r="7" fill="none" stroke="#fef08a" strokeWidth="3" />
+                    {/* 沖天霸氣雙牛角（亮金主體 + 古銅立體陰影） */}
+                    <path d="M84 52 C52 46, 44 18, 66 12 C62 28, 72 38, 92 40 Z" fill="#FDE047" stroke="#F59E0B" strokeWidth="2" />
+                    <path d="M136 52 C168 46, 176 18, 154 12 C158 28, 148 38, 128 40 Z" fill="#FDE047" stroke="#F59E0B" strokeWidth="2" />
+                    {/* 左右厚實牛耳 */}
+                    <path d="M78 56 C56 54, 52 70, 74 74 Z" fill="#D97706" stroke="#FEF08A" strokeWidth="1.8" />
+                    <path d="M142 56 C164 54, 168 70, 146 74 Z" fill="#D97706" stroke="#FEF08A" strokeWidth="1.8" />
+                    {/* 剛毅牛首主體 */}
+                    <path d="M86 38 L134 38 L144 66 L130 96 L90 96 L76 66 Z" fill="#F59E0B" stroke="#FEF08A" strokeWidth="2.5" strokeLinejoin="round" />
+                    {/* 額頭立體高光面與菱形金印 */}
+                    <path d="M90 42 L130 42 L136 62 L84 62 Z" fill="#FBBF24" />
+                    <polygon points="110,45 103,55 110,63 117,55" fill="#991B1B" stroke="#FEF08A" strokeWidth="1.2" />
+                    {/* 炯炯有神威嚴牛眼 */}
+                    <polygon points="86,64 102,68 90,73" fill="#450A0A" />
+                    <polygon points="134,64 118,68 130,73" fill="#450A0A" />
+                    <circle cx="93" cy="68" r="1.5" fill="#FEF08A" />
+                    <circle cx="127" cy="68" r="1.5" fill="#FEF08A" />
+                    {/* 寬厚牛鼻與純金鼻環 */}
+                    <rect x="91" y="76" width="38" height="18" rx="9" fill="#B45309" stroke="#FDE047" strokeWidth="1.5" />
+                    <circle cx="101" cy="85" r="3.2" fill="#450A0A" />
+                    <circle cx="119" cy="85" r="3.2" fill="#450A0A" />
+                    <circle cx="110" cy="96" r="8" fill="none" stroke="#FEF08A" strokeWidth="3.8" />
                 </g>
             ),
-            // 虎：猛虎嘯天（王者額紋與威嚴虎首）
+            // 虎：猛虎嘯天（飽滿虎耳、王字額印與威武虎鬚）
             '虎': (
                 <g>
-                    <circle cx="80" cy="42" r="11" fill="url(#totemGold)" />
-                    <circle cx="140" cy="42" r="11" fill="url(#totemGold)" />
-                    <path d="M78 46 L142 46 L150 72 L132 97 L88 97 L70 72 Z" fill="url(#totemGold)" stroke="#fef08a" strokeWidth="1.5" />
-                    {/* 王字紋 */}
-                    <path d="M98 53 H122 M102 59 H118 M99 65 H121 M110 53 V66" stroke="#7f1d1d" strokeWidth="3" strokeLinecap="round" />
-                    {/* 虎目與虎鬚 */}
-                    <polygon points="86,70 100,73 90,77" fill="#450a0a" />
-                    <polygon points="134,70 120,73 130,77" fill="#450a0a" />
-                    <polygon points="110,84 103,77 117,77" fill="#7f1d1d" />
-                    <path d="M72 78 L84 80 M74 85 L86 85 M148 78 L136 80 M146 85 L134 85" stroke="#7f1d1d" strokeWidth="2.5" strokeLinecap="round" />
+                    <circle cx="78" cy="38" r="13" fill="#F59E0B" stroke="#FEF08A" strokeWidth="2.2" />
+                    <circle cx="142" cy="38" r="13" fill="#F59E0B" stroke="#FEF08A" strokeWidth="2.2" />
+                    <circle cx="78" cy="38" r="6" fill="#7F1D1D" />
+                    <circle cx="142" cy="38" r="6" fill="#7F1D1D" />
+                    <path d="M78 42 L142 42 L152 70 L134 98 L86 98 L68 70 Z" fill="#FBBF24" stroke="#FEF08A" strokeWidth="2.5" strokeLinejoin="round" />
+                    {/* 額頭霸氣王字 */}
+                    <path d="M97 50 H123 M101 57 H119 M98 64 H122 M110 50 V65" stroke="#7F1D1D" strokeWidth="3.5" strokeLinecap="round" />
+                    {/* 兩側虎斑 */}
+                    <path d="M73 64 L83 66 M71 72 L82 73 M147 64 L137 66 M149 72 L138 73" stroke="#7F1D1D" strokeWidth="3" strokeLinecap="round" />
+                    <polygon points="86,69 102,73 90,78" fill="#450A0A" />
+                    <polygon points="134,69 118,73 130,78" fill="#450A0A" />
+                    <polygon points="110,85 102,78 118,78" fill="#991B1B" />
+                    <path d="M98 90 Q110 96 122 90" fill="none" stroke="#450A0A" strokeWidth="2.8" strokeLinecap="round" />
                 </g>
             ),
-            // 兔：玉兔呈祥（修長雙耳與靈動祥雲姿）
+            // 兔：玉兔呈祥（高聳雙長耳與圓潤瑞兔）
             '兔': (
                 <g>
-                    <ellipse cx="96" cy="36" rx="8.5" ry="22" transform="rotate(-12 96 36)" fill="url(#totemGold)" stroke="#fef08a" strokeWidth="1.2" />
-                    <ellipse cx="124" cy="36" rx="8.5" ry="22" transform="rotate(12 124 36)" fill="url(#totemGold)" stroke="#fef08a" strokeWidth="1.2" />
-                    <ellipse cx="96" cy="37" rx="4" ry="14" transform="rotate(-12 96 37)" fill="#991b1b" opacity="0.4" />
-                    <ellipse cx="124" cy="37" rx="4" ry="14" transform="rotate(12 124 37)" fill="#991b1b" opacity="0.4" />
-                    <circle cx="110" cy="73" r="24" fill="url(#totemGold)" />
-                    <circle cx="100" cy="70" r="3.2" fill="#7f1d1d" />
-                    <circle cx="120" cy="70" r="3.2" fill="#7f1d1d" />
-                    <polygon points="110,80 106,76 114,76" fill="#991b1b" />
-                    <path d="M104 84 Q110 89 116 84" fill="none" stroke="#7f1d1d" strokeWidth="2" strokeLinecap="round" />
+                    <ellipse cx="95" cy="34" rx="9.5" ry="24" transform="rotate(-10 95 34)" fill="#FBBF24" stroke="#FEF08A" strokeWidth="2.2" />
+                    <ellipse cx="125" cy="34" rx="9.5" ry="24" transform="rotate(10 125 34)" fill="#FBBF24" stroke="#FEF08A" strokeWidth="2.2" />
+                    <ellipse cx="95" cy="35" rx="4.5" ry="15" transform="rotate(-10 95 35)" fill="#991B1B" />
+                    <ellipse cx="125" cy="35" rx="4.5" ry="15" transform="rotate(10 125 35)" fill="#991B1B" />
+                    <circle cx="110" cy="73" r="26" fill="#FDE047" stroke="#F59E0B" strokeWidth="2.5" />
+                    <circle cx="99" cy="69" r="4" fill="#7F1D1D" />
+                    <circle cx="121" cy="69" r="4" fill="#7F1D1D" />
+                    <circle cx="100.5" cy="67.5" r="1.3" fill="#FFFFFF" />
+                    <circle cx="122.5" cy="67.5" r="1.3" fill="#FFFFFF" />
+                    <polygon points="110,80 105,75 115,75" fill="#DC2626" />
+                    <path d="M102 85 Q110 91 118 85" fill="none" stroke="#7F1D1D" strokeWidth="2.5" strokeLinecap="round" />
                 </g>
             ),
-            // 龍：金龍戲珠（龍角、龍鬃與騰雲威儀）
+            // 龍：金龍獻瑞（分叉龍角、火焰龍珠與飛揚龍鬚）
             '龍': (
                 <g>
-                    {/* 鹿角龍角 */}
-                    <path d="M94 42 L78 20 L86 20 L98 34 L94 22 L100 22 L102 40" fill="url(#totemGoldLight)" />
-                    <path d="M126 42 L142 20 L134 20 L122 34 L126 22 L120 22 L118 40" fill="url(#totemGoldLight)" />
-                    {/* 龍首與飛揚龍鬚 */}
-                    <path d="M88 42 H132 L144 64 L130 96 H90 L76 64 Z" fill="url(#totemGold)" stroke="#fef08a" strokeWidth="1.5" />
-                    <path d="M86 78 C64 72, 56 88, 68 96" fill="none" stroke="url(#totemGoldLight)" strokeWidth="3" strokeLinecap="round" />
-                    <path d="M134 78 C156 72, 164 88, 152 96" fill="none" stroke="url(#totemGoldLight)" strokeWidth="3" strokeLinecap="round" />
-                    <polygon points="88,62 103,67 91,71" fill="#7f1d1d" />
-                    <polygon points="132,62 117,67 129,71" fill="#7f1d1d" />
-                    <circle cx="110" cy="53" r="5" fill="#dc2626" stroke="#fef08a" strokeWidth="1.5" />
-                    <path d="M98 84 H122" stroke="#7f1d1d" strokeWidth="3" strokeLinecap="round" />
+                    <path d="M92 40 L74 16 L84 18 L96 32 L93 18 L100 20 L102 38 Z" fill="#FDE047" stroke="#F59E0B" strokeWidth="1.5" />
+                    <path d="M128 40 L146 16 L136 18 L124 32 L127 18 L120 20 L118 38 Z" fill="#FDE047" stroke="#F59E0B" strokeWidth="1.5" />
+                    <path d="M86 40 H134 L146 64 L132 98 H88 L74 64 Z" fill="#F59E0B" stroke="#FEF08A" strokeWidth="2.5" strokeLinejoin="round" />
+                    <path d="M92 44 H128 L134 62 H86 Z" fill="#FBBF24" />
+                    <circle cx="110" cy="52" r="6" fill="#DC2626" stroke="#FEF08A" strokeWidth="2" />
+                    <polygon points="86,63 103,68 90,73" fill="#450A0A" />
+                    <polygon points="134,63 117,68 130,73" fill="#450A0A" />
+                    <path d="M84 78 C58 70, 52 90, 68 98" fill="none" stroke="#FEF08A" strokeWidth="3.5" strokeLinecap="round" />
+                    <path d="M136 78 C162 70, 168 90, 152 98" fill="none" stroke="#FEF08A" strokeWidth="3.5" strokeLinecap="round" />
+                    <rect x="95" y="80" width="30" height="12" rx="5" fill="#B45309" stroke="#FEF08A" strokeWidth="1.5" />
                 </g>
             ),
-            // 蛇：靈蛇聚寶（昂首盤旋祥瑞金蛇）
+            // 蛇：靈蛇聚財（昂首盤旋金蛇與分叉信子）
             '蛇': (
                 <g>
-                    <path d="M110 26 C130 26, 138 44, 120 56 C94 68, 82 80, 96 92 C110 100, 136 96, 142 82" fill="none" stroke="url(#totemGold)" strokeWidth="14" strokeLinecap="round" />
-                    <path d="M110 26 C130 26, 138 44, 120 56 C94 68, 82 80, 96 92" fill="none" stroke="#fef08a" strokeWidth="2" strokeDasharray="4 4" />
-                    <ellipse cx="106" cy="28" rx="13" ry="9" fill="url(#totemGoldLight)" />
-                    <circle cx="102" cy="26" r="2.3" fill="#7f1d1d" />
-                    <path d="M93 28 L83 25 M93 28 L83 31" stroke="#fef08a" strokeWidth="2" strokeLinecap="round" />
+                    <path d="M110 26 C134 26, 140 46, 118 58 C92 70, 80 82, 96 94 C112 102, 138 96, 144 82" fill="none" stroke="#F59E0B" strokeWidth="15" strokeLinecap="round" />
+                    <path d="M110 26 C134 26, 140 46, 118 58 C92 70, 80 82, 96 94" fill="none" stroke="#FEF08A" strokeWidth="2.5" strokeDasharray="5 4" />
+                    <ellipse cx="105" cy="28" rx="15" ry="10" fill="#FDE047" stroke="#F59E0B" strokeWidth="2" />
+                    <circle cx="100" cy="26" r="2.8" fill="#7F1D1D" />
+                    <path d="M90 28 L78 24 M90 28 L78 32" stroke="#EF4444" strokeWidth="2.5" strokeLinecap="round" />
                 </g>
             ),
-            // 馬：天馬奔騰（飛揚鬃毛與昂揚駿馬側影）
+            // 馬：天馬奔騰（昂首駿馬側影與層次飛揚金鬃）
             '馬': (
                 <g>
-                    <path d="M94 96 L96 66 L84 54 L98 32 L106 20 L114 30 L136 38 L142 52 L124 58 L128 96 Z" fill="url(#totemGold)" stroke="#fef08a" strokeWidth="1.5" strokeLinejoin="round" />
-                    {/* 飛揚金色鬃毛 */}
-                    <path d="M96 34 C76 36, 68 48, 80 54 C70 58, 70 70, 84 72 C74 78, 78 90, 92 90" fill="url(#totemGoldLight)" />
-                    <circle cx="118" cy="42" r="3" fill="#450a0a" />
+                    {/* 飛揚三層金鬃毛 */}
+                    <path d="M98 30 C74 32, 64 46, 80 54 C66 58, 66 72, 84 74 C70 80, 76 94, 94 92 Z" fill="#F59E0B" stroke="#FEF08A" strokeWidth="1.8" />
+                    {/* 駿馬頭頸主體 */}
+                    <path d="M92 98 L96 64 L88 50 L100 28 L108 14 L116 26 L142 38 L148 52 L126 60 L130 98 Z" fill="#FDE047" stroke="#F59E0B" strokeWidth="2.2" strokeLinejoin="round" />
+                    <circle cx="120" cy="40" r="3.6" fill="#450A0A" />
+                    <circle cx="140" cy="46" r="2.5" fill="#7F1D1D" />
                 </g>
             ),
-            // 羊：三陽開泰（盤旋大吉羊角與祥瑞領頭羊）
+            // 羊：三陽開泰（雙螺旋大羊角與祥瑞領頭羊）
             '羊': (
                 <g>
-                    {/* 威武盤旋大羊角 */}
-                    <path d="M94 44 C70 22, 48 44, 64 66 C72 76, 86 70, 82 58" fill="none" stroke="url(#totemGoldLight)" strokeWidth="8.5" strokeLinecap="round" />
-                    <path d="M126 44 C150 22, 172 44, 156 66 C148 76, 134 70, 138 58" fill="none" stroke="url(#totemGoldLight)" strokeWidth="8.5" strokeLinecap="round" />
-                    {/* 羊首與祥瑞山羊鬍 */}
-                    <path d="M90 42 H130 L136 68 L118 94 H102 L84 68 Z" fill="url(#totemGold)" stroke="#fef08a" strokeWidth="1.5" />
-                    <polygon points="110,104 103,92 117,92" fill="url(#totemGoldLight)" />
-                    <circle cx="98" cy="63" r="3.2" fill="#450a0a" />
-                    <circle cx="122" cy="63" r="3.2" fill="#450a0a" />
-                    <path d="M104 80 L110 85 L116 80" fill="none" stroke="#7f1d1d" strokeWidth="2.5" strokeLinecap="round" />
+                    <path d="M94 44 C68 18, 44 44, 62 68 C70 78, 86 72, 82 58" fill="none" stroke="#FDE047" strokeWidth="9.5" strokeLinecap="round" />
+                    <path d="M126 44 C152 18, 176 44, 158 68 C150 78, 134 72, 138 58" fill="none" stroke="#FDE047" strokeWidth="9.5" strokeLinecap="round" />
+                    <path d="M88 40 H132 L138 68 L120 94 H100 L82 68 Z" fill="#FBBF24" stroke="#FEF08A" strokeWidth="2.5" strokeLinejoin="round" />
+                    <polygon points="110,105 102,92 118,92" fill="#FDE047" stroke="#F59E0B" strokeWidth="1.5" />
+                    <circle cx="97" cy="62" r="3.6" fill="#450A0A" />
+                    <circle cx="123" cy="62" r="3.6" fill="#450A0A" />
+                    <polygon points="110,77 105,72 115,72" fill="#991B1B" />
+                    <path d="M103 82 L110 87 L117 82" fill="none" stroke="#7F1D1D" strokeWidth="2.5" strokeLinecap="round" />
                 </g>
             ),
-            // 猴：齊天金猴（金箍冠冕與靈慧猴首）
+            // 猴：齊天金猴（緊箍金冠與靈動桃心臉譜）
             '猴': (
                 <g>
-                    <circle cx="76" cy="64" r="10" fill="url(#totemGold)" />
-                    <circle cx="144" cy="64" r="10" fill="url(#totemGold)" />
-                    <circle cx="110" cy="64" r="28" fill="url(#totemGold)" stroke="#fef08a" strokeWidth="1.5" />
-                    {/* 金箍頭冠 */}
-                    <path d="M84 50 Q110 40 136 50" fill="none" stroke="#fef08a" strokeWidth="4" />
-                    <path d="M104 44 C104 34, 116 34, 116 44" fill="none" stroke="#dc2626" strokeWidth="3" />
-                    {/* 心形臉譜 */}
-                    <path d="M92 62 C92 50, 110 54, 110 62 C110 54, 128 50, 128 62 C128 78, 118 88, 110 88 C102 88, 92 78, 92 62 Z" fill="#fef3c7" opacity="0.88" />
-                    <circle cx="101" cy="64" r="3.2" fill="#450a0a" />
-                    <circle cx="119" cy="64" r="3.2" fill="#450a0a" />
-                    <path d="M103 78 Q110 83 117 78" fill="none" stroke="#7f1d1d" strokeWidth="2.2" strokeLinecap="round" />
+                    <circle cx="74" cy="64" r="11" fill="#D97706" stroke="#FEF08A" strokeWidth="2" />
+                    <circle cx="146" cy="64" r="11" fill="#D97706" stroke="#FEF08A" strokeWidth="2" />
+                    <circle cx="110" cy="64" r="30" fill="#F59E0B" stroke="#FEF08A" strokeWidth="2.5" />
+                    <path d="M83 48 Q110 38 137 48" fill="none" stroke="#FEF08A" strokeWidth="4.5" />
+                    <circle cx="110" cy="42" r="5" fill="#DC2626" stroke="#FEF08A" strokeWidth="1.5" />
+                    <path d="M90 63 C90 50, 110 54, 110 63 C110 54, 130 50, 130 63 C130 80, 119 90, 110 90 C101 90, 90 80, 90 63 Z" fill="#FEF3C7" />
+                    <circle cx="100" cy="64" r="3.5" fill="#450A0A" />
+                    <circle cx="120" cy="64" r="3.5" fill="#450A0A" />
+                    <path d="M102 79 Q110 85 118 79" fill="none" stroke="#7F1D1D" strokeWidth="2.5" strokeLinecap="round" />
                 </g>
             ),
-            // 雞：金雞報曉（高聳五彩皇冠與昂首金雞）
+            // 雞：金雞報曉（火紅高冠與昂首金雞）
             '雞': (
                 <g>
-                    {/* 高聳皇冠雞冠 */}
-                    <path d="M94 42 C90 24, 102 18, 106 32 C110 16, 122 18, 120 34 C128 24, 136 32, 126 44 Z" fill="#ef4444" stroke="#fef08a" strokeWidth="1.5" />
-                    <path d="M92 96 L94 52 C94 38, 126 38, 126 56 L130 96 Z" fill="url(#totemGold)" stroke="#fef08a" strokeWidth="1.5" />
-                    <polygon points="126,56 144,62 126,68" fill="url(#totemGoldLight)" />
-                    <path d="M126 68 C134 74, 130 84, 122 80" fill="#ef4444" />
-                    <circle cx="114" cy="54" r="3.2" fill="#450a0a" />
+                    <path d="M92 42 C88 22, 102 14, 106 30 C110 12, 124 14, 122 32 C130 20, 140 30, 128 44 Z" fill="#DC2626" stroke="#FEF08A" strokeWidth="2" />
+                    <path d="M90 98 L92 50 C92 36, 128 36, 128 54 L132 98 Z" fill="#FBBF24" stroke="#FEF08A" strokeWidth="2.5" />
+                    <polygon points="128,54 148,61 128,68" fill="#FDE047" stroke="#B45309" strokeWidth="1.5" />
+                    <path d="M128 68 C138 75, 132 86, 122 82 Z" fill="#DC2626" />
+                    <circle cx="114" cy="53" r="3.8" fill="#450A0A" />
                 </g>
             ),
-            // 狗：瑞犬護主（立耳忠勇瑞犬圖騰）
+            // 狗：瑞犬護主（雙立耳忠勇金犬）
             '狗': (
                 <g>
-                    <polygon points="82,52 74,24 98,40" fill="url(#totemGoldLight)" stroke="#fef08a" strokeWidth="1.2" />
-                    <polygon points="138,52 146,24 122,40" fill="url(#totemGoldLight)" stroke="#fef08a" strokeWidth="1.2" />
-                    <path d="M84 42 H136 L142 72 L124 96 H96 L78 72 Z" fill="url(#totemGold)" stroke="#fef08a" strokeWidth="1.5" />
-                    <circle cx="98" cy="64" r="3.4" fill="#450a0a" />
-                    <circle cx="122" cy="64" r="3.4" fill="#450a0a" />
-                    <polygon points="110,80 103,72 117,72" fill="#450a0a" />
-                    <path d="M102 86 Q110 91 118 86" fill="none" stroke="#7f1d1d" strokeWidth="2.5" strokeLinecap="round" />
+                    <polygon points="80,52 72,20 100,38" fill="#D97706" stroke="#FEF08A" strokeWidth="2" strokeLinejoin="round" />
+                    <polygon points="140,52 148,20 120,38" fill="#D97706" stroke="#FEF08A" strokeWidth="2" strokeLinejoin="round" />
+                    <path d="M82 40 H138 L144 72 L126 98 H94 L76 72 Z" fill="#FBBF24" stroke="#FEF08A" strokeWidth="2.5" strokeLinejoin="round" />
+                    <circle cx="97" cy="63" r="3.8" fill="#450A0A" />
+                    <circle cx="123" cy="63" r="3.8" fill="#450A0A" />
+                    <polygon points="110,81 102,72 118,72" fill="#450A0A" />
+                    <path d="M100 87 Q110 93 120 87" fill="none" stroke="#7F1D1D" strokeWidth="2.8" strokeLinecap="round" />
                 </g>
             ),
-            // 豬：金豬納福（飽滿福耳與富貴圓潤造型）
+            // 豬：金豬納福（招財大福耳與飽滿金豬）
             '豬': (
                 <g>
-                    <path d="M82 44 C66 32, 64 52, 78 60 Z" fill="url(#totemGoldLight)" />
-                    <path d="M138 44 C154 32, 156 52, 142 60 Z" fill="url(#totemGoldLight)" />
-                    <ellipse cx="110" cy="66" rx="33" ry="28" fill="url(#totemGold)" stroke="#fef08a" strokeWidth="1.5" />
-                    <circle cx="97" cy="59" r="3.3" fill="#450a0a" />
-                    <circle cx="123" cy="59" r="3.3" fill="#450a0a" />
-                    <ellipse cx="110" cy="74" rx="13" ry="9" fill="#fef08a" stroke="#b45309" strokeWidth="1.5" />
-                    <circle cx="105" cy="74" r="2.6" fill="#7f1d1d" />
-                    <circle cx="115" cy="74" r="2.6" fill="#7f1d1d" />
+                    <path d="M82 42 C62 28, 60 52, 76 62 Z" fill="#F59E0B" stroke="#FEF08A" strokeWidth="2" />
+                    <path d="M138 42 C158 28, 160 52, 144 62 Z" fill="#F59E0B" stroke="#FEF08A" strokeWidth="2" />
+                    <ellipse cx="110" cy="66" rx="35" ry="30" fill="#FBBF24" stroke="#FEF08A" strokeWidth="2.5" />
+                    <circle cx="96" cy="58" r="3.8" fill="#450A0A" />
+                    <circle cx="124" cy="58" r="3.8" fill="#450A0A" />
+                    <ellipse cx="110" cy="75" rx="15" ry="10" fill="#FDE047" stroke="#B45309" strokeWidth="2" />
+                    <circle cx="104" cy="75" r="3" fill="#7F1D1D" />
+                    <circle cx="116" cy="75" r="3" fill="#7F1D1D" />
                 </g>
             )
         };
 
-        const ZodiacSealIllustration = ({ zodiac, slogan, size = 185 }) => {
+        const ZodiacSealIllustration = ({ zodiac, slogan, size = 190 }) => {
             const meta = ZODIAC_META[zodiac] || ZODIAC_META['羊'];
             const totem = ZODIAC_TOTEM_PATHS[zodiac] || ZODIAC_TOTEM_PATHS['羊'];
 
             return (
                 <div className="inline-flex flex-col items-center shrink-0">
-                    <svg width={size} height={size} viewBox="0 0 220 220" className="drop-shadow-[0_10px_18px_rgba(0,0,0,0.45)]">
-                        <defs>
-                            {/* 注意：全部使用純英文 ID，避免部分瀏覽器因中文 ID 導致漸層失效透明 */}
-                            <linearGradient id="imperialGoldRim" x1="0%" y1="0%" x2="100%" y2="100%">
-                                <stop offset="0%" stopColor="#fef08a" />
-                                <stop offset="35%" stopColor="#f59e0b" />
-                                <stop offset="70%" stopColor="#fef08a" />
-                                <stop offset="100%" stopColor="#b45309" />
-                            </linearGradient>
-                            <radialGradient id="crimsonCore" cx="50%" cy="42%" r="60%">
-                                <stop offset="0%" stopColor="#991b1b" />
-                                <stop offset="70%" stopColor="#650a0a" />
-                                <stop offset="100%" stopColor="#3b0404" />
-                            </radialGradient>
-                            <linearGradient id="totemGold" x1="0%" y1="0%" x2="0%" y2="100%">
-                                <stop offset="0%" stopColor="#fffbeb" />
-                                <stop offset="45%" stopColor="#fbbf24" />
-                                <stop offset="100%" stopColor="#b45309" />
-                            </linearGradient>
-                            <linearGradient id="totemGoldLight" x1="0%" y1="0%" x2="100%" y2="0%">
-                                <stop offset="0%" stopColor="#fef9c3" />
-                                <stop offset="100%" stopColor="#f59e0b" />
-                            </linearGradient>
-                        </defs>
+                    <svg width={size} height={size} viewBox="0 0 220 220" className="drop-shadow-[0_10px_20px_rgba(0,0,0,0.45)]">
+                        {/* 外層瑞氣金環 */}
+                        <circle cx="110" cy="110" r="106" fill="none" stroke="#FBBF24" strokeWidth="2" opacity="0.55" />
 
-                        {/* 背光瑞氣金環 */}
-                        <circle cx="110" cy="110" r="105" fill="none" stroke="url(#imperialGoldRim)" strokeWidth="2" opacity="0.45" />
-
-                        {/* 外層帝王八角玉璽底座 */}
+                        {/* 帝王八角玉璽實心金框底座 */}
                         <polygon
                             points="70,8 150,8 212,70 212,150 150,212 70,212 8,150 8,70"
-                            fill="#450a0a"
-                            stroke="url(#imperialGoldRim)"
-                            strokeWidth="5.5"
+                            fill="#450A0A"
+                            stroke="#F59E0B"
+                            strokeWidth="6"
+                        />
+                        <polygon
+                            points="73,13 147,13 207,73 207,147 147,207 73,207 13,147 13,73"
+                            fill="none"
+                            stroke="#FEF08A"
+                            strokeWidth="1.5"
                         />
 
-                        {/* 內層羅盤雙金圈與二十四山刻度感虛線 */}
-                        <circle cx="110" cy="110" r="92" fill="url(#crimsonCore)" stroke="url(#imperialGoldRim)" strokeWidth="3.5" />
-                        <circle cx="110" cy="110" r="83" fill="none" stroke="#fde68a" strokeWidth="1.6" strokeDasharray="6 4" opacity="0.8" />
+                        {/* 內層朱砂紅底圓盤與羅盤金圈 */}
+                        <circle cx="110" cy="110" r="90" fill="#7F1D1D" stroke="#FBBF24" strokeWidth="3.5" />
+                        <circle cx="110" cy="110" r="82" fill="#5C0B0B" stroke="#FDE047" strokeWidth="1.5" strokeDasharray="6 4" />
 
-                        {/* 四方祥雲金珠錨點 */}
-                        <circle cx="110" cy="18" r="4.5" fill="#fef08a" />
-                        <circle cx="110" cy="202" r="4.5" fill="#fef08a" />
-                        <circle cx="18" cy="110" r="4.5" fill="#fef08a" />
-                        <circle cx="202" cy="110" r="4.5" fill="#fef08a" />
+                        {/* 四方祥雲金珠 */}
+                        <circle cx="110" cy="20" r="4.5" fill="#FEF08A" />
+                        <circle cx="110" cy="200" r="4.5" fill="#FEF08A" />
+                        <circle cx="20" cy="110" r="4.5" fill="#FEF08A" />
+                        <circle cx="200" cy="110" r="4.5" fill="#FEF08A" />
 
-                        {/* 上半部：高氣勢鎏金瑞獸向量圖騰 */}
-                        <g transform="translate(0, 2) scale(1.0)">
+                        {/* 上半部：高對比純金浮雕瑞獸圖騰 */}
+                        <g transform="translate(0, 2)">
                             {totem}
                         </g>
 
-                        {/* 中央核心：超大號鎏金書法「肖X」主字 */}
+                        {/* 中央核心：醒目亮金色大號書法「肖X」（雙層描邊確保在任何背景下清晰立體） */}
                         <text
                             x="110"
-                            y="148"
+                            y="147"
                             textAnchor="middle"
                             fontSize="44"
                             fontWeight="900"
-                            fill="url(#totemGold)"
-                            stroke="#450a0a"
-                            strokeWidth="1.2"
+                            fill="#FEF08A"
+                            stroke="#2A0404"
+                            strokeWidth="4"
+                            paintOrder="stroke"
                             letterSpacing="4"
                             fontFamily="'Noto Serif TC', 'Songti TC', 'PMingLiU', serif"
                         >
                             肖{zodiac}
                         </text>
 
-                        {/* 底部地支五行鎏金銘牌 */}
-                        <rect x="52" y="160" width="116" height="26" rx="13" fill="#450a0a" stroke="url(#imperialGoldRim)" strokeWidth="2" />
-                        <text x="110" y="178" textAnchor="middle" fontSize="14.5" fontWeight="900" fill="#fef08a" letterSpacing="1.5">
+                        {/* 底部地支五行金邊銘牌 */}
+                        <rect x="48" y="159" width="124" height="27" rx="13.5" fill="#3B0404" stroke="#FBBF24" strokeWidth="2.2" />
+                        <text x="110" y="177" textAnchor="middle" fontSize="14.5" fontWeight="900" fill="#FEF08A" letterSpacing="1.5">
                             {meta.branch}支・五行屬{meta.element}
                         </text>
                     </svg>
 
                     {slogan && (
-                        <div className="mt-2.5 px-4 py-1.5 bg-gradient-to-r from-amber-500/25 via-amber-400/30 to-amber-500/25 border-2 border-amber-300/60 rounded-2xl text-xs sm:text-sm font-black text-amber-100 text-center max-w-[260px] shadow-md leading-snug tracking-wide">
+                        <div className="mt-2.5 px-4 py-1.5 bg-amber-500/25 border-2 border-amber-300/70 rounded-2xl text-xs sm:text-sm font-black text-amber-100 text-center max-w-[265px] shadow-md leading-snug tracking-wide">
                             「{slogan}」
                         </div>
                     )}
