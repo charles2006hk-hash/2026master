@@ -2,8 +2,11 @@
 <html lang="zh-HK">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>麥玲玲運程智能系統 (SVG 數據繪圖 + 智能互動 PDF + 原版電子書)</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="theme-color" content="#7f1d1d">
+    <title>麥玲玲運程智能系統 (iPhone Duo & 全手機自適應版)</title>
 
     <script src="https://cdn.tailwindcss.com"></script>
     <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
@@ -17,13 +20,54 @@
     <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
 
     <style>
-        body { font-family: system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif; background-color: #faf6f0; color: #1f2937; }
+        :root {
+            --safe-top: env(safe-area-inset-top, 0px);
+            --safe-bottom: env(safe-area-inset-bottom, 0px);
+            --safe-left: env(safe-area-inset-left, 0px);
+            --safe-right: env(safe-area-inset-right, 0px);
+        }
+        html, body {
+            font-family: system-ui, -apple-system, 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+            /* iPhone Duo 閉合外屏右側 84pt 系統欄會採用網頁背景色，使用溫潤米白確保視覺一體 */
+            background-color: #faf6f0;
+            color: #1f2937;
+            height: 100dvh;
+            overflow: hidden;
+            -webkit-tap-highlight-color: transparent;
+            -webkit-text-size-adjust: 100%;
+        }
+        #root { height: 100dvh; display: flex; flex-direction: column; }
         .scrollbar-hide::-webkit-scrollbar { display: none; }
         .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
+        .pb-safe { padding-bottom: calc(0.5rem + var(--safe-bottom)); }
+        .pt-safe { padding-top: var(--safe-top); }
+        .px-safe { padding-left: max(0.75rem, var(--safe-left)); padding-right: max(0.75rem, var(--safe-right)); }
+
+        /* 防止 iOS Safari 點擊輸入框時自動放大視窗 */
+        @media screen and (max-width: 960px) {
+            input, select, textarea { font-size: 16px !important; }
+        }
+
         .chinese-pattern {
             background-image: radial-gradient(rgba(255,215,130,0.16) 1px, transparent 1px), radial-gradient(rgba(255,215,130,0.1) 1px, transparent 1px);
             background-size: 24px 24px;
             background-position: 0 0, 12px 12px;
+        }
+
+        /* iPhone Duo (Safari 27.1+) 書本折疊姿態與雙螢幕分區增強 (開啟 Feature Flag 時自動避開中軸折線) */
+        @media (device-posture: folded) and (min-width: 620px) {
+            .duo-book-grid {
+                display: grid !important;
+                grid-template-columns: 1fr 1fr !important;
+                column-gap: 28px !important;
+            }
+        }
+        @media (horizontal-viewport-segments: 2) {
+            .duo-book-grid {
+                display: grid !important;
+                grid-template-columns: env(viewport-segment-width 0 0, 1fr) env(viewport-segment-width 1 0, 1fr) !important;
+                column-gap: calc(env(viewport-segment-left 1 0, 24px) - env(viewport-segment-right 0 0, 0px) + 20px) !important;
+            }
         }
     </style>
 </head>
@@ -42,18 +86,18 @@
         const ZODIAC_LIST_2027 = ["羊", "猴", "雞", "狗", "豬", "鼠", "牛", "虎", "兔", "龍", "蛇", "馬"];
         const ZODIAC_MAP = { '马':'馬','鸡':'雞','猪':'豬','龙':'龍','馬':'馬','羊':'羊','猴':'猴','雞':'雞','狗':'狗','豬':'豬','鼠':'鼠','牛':'牛','虎':'虎','兔':'兔','龍':'龍','蛇':'蛇' };
         const ZODIAC_META = {
-            '鼠': { branch: '子', element: '水', color: '#1e3a8a', accent: '#dbeafe', symbol: '🐭' },
-            '牛': { branch: '丑', element: '土', color: '#78350f', accent: '#fef3c7', symbol: '🐂' },
-            '虎': { branch: '寅', element: '木', color: '#14532d', accent: '#dcfce7', symbol: '🐯' },
-            '兔': { branch: '卯', element: '木', color: '#15803d', accent: '#dcfce7', symbol: '🐰' },
-            '龍': { branch: '辰', element: '土', color: '#92400e', accent: '#fef3c7', symbol: '🐲' },
-            '蛇': { branch: '巳', element: '火', color: '#991b1b', accent: '#fee2e2', symbol: '🐍' },
-            '馬': { branch: '午', element: '火', color: '#b91c1c', accent: '#fee2e2', symbol: '🐴' },
-            '羊': { branch: '未', element: '土', color: '#9a3412', accent: '#ffedd5', symbol: '🐑' },
-            '猴': { branch: '申', element: '金', color: '#854d0e', accent: '#fef9c3', symbol: '🐵' },
-            '雞': { branch: '酉', element: '金', color: '#a16207', accent: '#fef9c3', symbol: '🐔' },
-            '狗': { branch: '戌', element: '土', color: '#7c2d12', accent: '#ffedd5', symbol: '🐶' },
-            '豬': { branch: '亥', element: '水', color: '#1e40af', accent: '#dbeafe', symbol: '🐷' }
+            '鼠': { branch: '子', element: '水', symbol: '🐭' },
+            '牛': { branch: '丑', element: '土', symbol: '🐂' },
+            '虎': { branch: '寅', element: '木', symbol: '🐯' },
+            '兔': { branch: '卯', element: '木', symbol: '🐰' },
+            '龍': { branch: '辰', element: '土', symbol: '🐲' },
+            '蛇': { branch: '巳', element: '火', symbol: '🐍' },
+            '馬': { branch: '午', element: '火', symbol: '🐴' },
+            '羊': { branch: '未', element: '土', symbol: '🐑' },
+            '猴': { branch: '申', element: '金', symbol: '🐵' },
+            '雞': { branch: '酉', element: '金', symbol: '🐔' },
+            '狗': { branch: '戌', element: '土', symbol: '🐶' },
+            '豬': { branch: '亥', element: '水', symbol: '🐷' }
         };
 
         const JIA_ZI = [
@@ -117,13 +161,80 @@
         const getPages = (start, end) => (!start || !end) ? [] : Array.from({ length: end - start + 1 }, (_, i) => start + i);
         const ratingToScore = (r) => ({ '吉': 95, '中吉': 78, '平': 55, '凶': 32 }[r] || 60);
 
-        // ==================== 自動 SVG 插圖與主題大圖繪製元件庫 ====================
+        // ==================== 視窗形態即時偵測 Hook (專為 iPhone Duo 與手機設計) ====================
+        const useViewportMode = () => {
+            const getInfo = () => {
+                const w = typeof window !== 'undefined' ? window.innerWidth : 1024;
+                const h = typeof window !== 'undefined' ? window.innerHeight : 768;
+                // iPhone Duo Safari 27.1 典型 CSS 寬度：
+                // 382 (外屏直) | 385 (內屏雙視窗分屏) | 594 (外屏橫) | 669 (內屏直展開) | 951 (內屏橫展開)
+                let formFactor = 'desktop';
+                if (w < 600) formFactor = 'phone-compact';        // 外屏直向 (382px) / 一般 iPhone / 分屏 (385px) / 外屏橫 (594px)
+                else if (w < 900) formFactor = 'duo-portrait';    // iPhone Duo 內屏展開直向 (669px) / iPad Mini
+                else if (w < 1180) formFactor = 'duo-landscape';  // iPhone Duo 內屏展開橫向 (951px)
+                return { width: w, height: h, formFactor, isCompact: w < 600, isDuoUnfolded: w >= 620 && w <= 1024 };
+            };
+            const [vp, setVp] = useState(getInfo);
+            useEffect(() => {
+                const onResize = () => setVp(getInfo());
+                window.addEventListener('resize', onResize);
+                window.addEventListener('orientationchange', onResize);
+                return () => {
+                    window.removeEventListener('resize', onResize);
+                    window.removeEventListener('orientationchange', onResize);
+                };
+            }, []);
+            return vp;
+        };
 
-        // 1. 十二生肖御守印章插圖 (純 SVG 向量繪製)
-        const ZodiacSealIllustration = ({ zodiac, slogan, size = 130 }) => {
+        // ==================== 原書紅/黑空實心四色愛心評級徽章 ====================
+        const RatingBadge = ({ rating, showLabel = true }) => {
+            if (!rating) return null;
+            const cfg = {
+                '吉':   { bg: 'bg-red-600 text-white border-red-600', heart: '♥', label: '吉 (紅實心)' },
+                '中吉': { bg: 'bg-red-50 text-red-700 border-red-500', heart: '♡', label: '空吉/中吉' },
+                '平':   { bg: 'bg-gray-50 text-gray-800 border-gray-500', heart: '♡', label: '平 (黑空心)' },
+                '凶':   { bg: 'bg-gray-900 text-white border-gray-900', heart: '♥', label: '凶 (黑實心)' }
+            }[rating] || { bg: 'bg-gray-100 text-gray-700 border-gray-300', heart: '♡', label: rating };
+
+            return (
+                <span className={`text-xs px-2.5 py-0.5 rounded-full border font-extrabold whitespace-nowrap inline-flex items-center gap-1 ${cfg.bg}`}>
+                    <span className="text-sm leading-none">{cfg.heart}</span>
+                    <span>{showLabel ? rating : cfg.label}</span>
+                </span>
+            );
+        };
+
+        const HeartLegendBar = () => (
+            <div className="flex flex-wrap items-center gap-2 text-[11px] bg-amber-50/80 border border-amber-200 px-3 py-2 rounded-xl">
+                <span className="font-extrabold text-amber-950">原書心形評級對照：</span>
+                <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-600 text-white font-bold">♥ 紅實心＝吉</span>
+                <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-red-50 text-red-700 border border-red-500 font-bold">♡ 紅空心＝空吉(中吉)</span>
+                <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-white text-gray-800 border border-gray-500 font-bold">♡ 黑空心＝平</span>
+                <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-gray-900 text-white font-bold">♥ 黑實心＝凶</span>
+            </div>
+        );
+
+        const PageJumpBadge = ({ page, onJump }) => {
+            if (!page) return null;
+            const p = Array.isArray(page) ? page[0] : page;
+            const label = Array.isArray(page) ? (page[0] === page[1] ? `P.${page[0]}` : `P.${page[0]}-${page[1]}`) : `P.${page}`;
+            return (
+                <button
+                    onClick={() => onJump(p)}
+                    title="點擊切換至原版 PDF 對應頁碼"
+                    className="text-xs px-2.5 py-1 rounded-lg bg-amber-100 hover:bg-amber-200 active:bg-amber-300 text-amber-950 font-mono font-bold transition inline-flex items-center gap-1 min-h-[28px]"
+                >
+                    📖 原書 {label}
+                </button>
+            );
+        };
+
+        // ==================== 自動 SVG 插圖與主題大圖繪製元件庫 ====================
+        const ZodiacSealIllustration = ({ zodiac, slogan, size = 120 }) => {
             const meta = ZODIAC_META[zodiac] || ZODIAC_META['羊'];
             return (
-                <div className="inline-flex flex-col items-center">
+                <div className="inline-flex flex-col items-center shrink-0">
                     <svg width={size} height={size} viewBox="0 0 160 160" className="drop-shadow-md">
                         <defs>
                             <radialGradient id={`grad-${zodiac}`} cx="50%" cy="40%" r="60%">
@@ -131,16 +242,13 @@
                                 <stop offset="100%" stopColor="#fde68a" />
                             </radialGradient>
                         </defs>
-                        {/* 外層八角吉祥花框 */}
                         <circle cx="80" cy="80" r="74" fill="#7f1d1d" stroke="#fbbf24" strokeWidth="4" />
                         <circle cx="80" cy="80" r="65" fill="none" stroke="#fde68a" strokeWidth="1.5" strokeDasharray="5 3" />
                         <circle cx="80" cy="80" r="56" fill={`url(#grad-${zodiac})`} stroke="#b45309" strokeWidth="2" />
-                        {/* 四角裝飾雲紋點 */}
                         <circle cx="80" cy="14" r="3.5" fill="#fbbf24" />
                         <circle cx="80" cy="146" r="3.5" fill="#fbbf24" />
                         <circle cx="14" cy="80" r="3.5" fill="#fbbf24" />
                         <circle cx="146" cy="80" r="3.5" fill="#fbbf24" />
-                        {/* 生肖圖騰與傳統印字 */}
                         <text x="80" y="66" textAnchor="middle" fontSize="34">{meta.symbol}</text>
                         <text x="80" y="104" textAnchor="middle" fontSize="26" fontWeight="900" fill="#7f1d1d" fontFamily="serif">肖{zodiac}</text>
                         <rect x="46" y="114" width="68" height="18" rx="9" fill="#991b1b" />
@@ -155,10 +263,9 @@
             );
         };
 
-        // 2. 十二流月運勢能量走勢面積圖 (SVG 數據自動繪圖)
-        const MonthlyTrendSvgChart = ({ dpMonthly = [], zodiacMonthly = [], zodiacName = '', dayPillar = '' }) => {
+        const MonthlyTrendSvgChart = ({ dpMonthly = [], zodiacName = '', dayPillar = '' }) => {
             if (!dpMonthly || dpMonthly.length === 0) return null;
-            const W = 760, H = 230, padL = 48, padR = 24, padT = 30, padB = 42;
+            const W = 720, H = 220, padL = 46, padR = 22, padT = 28, padB = 38;
             const chartW = W - padL - padR;
             const chartH = H - padT - padB;
 
@@ -166,7 +273,7 @@
                 const score = ratingToScore(m.rating);
                 const x = padL + (i / (dpMonthly.length - 1)) * chartW;
                 const y = padT + chartH - ((score - 20) / 85) * chartH;
-                return { x, y, score, rating: m.rating, month: m.lunarMonth, theme: m.theme, zTheme: zodiacMonthly[i]?.theme || '' };
+                return { x, y, score, rating: m.rating, month: m.lunarMonth };
             });
 
             const polylinePoints = points.map(p => `${p.x},${p.y}`).join(' ');
@@ -174,16 +281,16 @@
             const dotColor = (r) => ({ '吉': '#dc2626', '中吉': '#ea580c', '平': '#6b7280', '凶': '#111827' }[r] || '#6b7280');
 
             return (
-                <div className="bg-gradient-to-b from-amber-50/60 to-white border border-amber-200 rounded-2xl p-4">
+                <div className="bg-gradient-to-b from-amber-50/60 to-white border border-amber-200 rounded-2xl p-3.5 sm:p-4">
                     <div className="flex flex-wrap justify-between items-center mb-2 gap-2">
-                        <div className="text-sm font-extrabold text-gray-900">
-                            📈 {dayPillar}日柱 × 肖{zodiacName} 全年十二流月能量起伏大圖
+                        <div className="text-xs sm:text-sm font-extrabold text-gray-900">
+                            📈 {dayPillar}日柱 × 肖{zodiacName} 十二流月吉凶曲線圖
                         </div>
-                        <div className="flex items-center gap-3 text-[11px] font-bold">
-                            <span className="inline-flex items-center gap-1 text-red-600">● 吉 (高峰衝刺)</span>
-                            <span className="inline-flex items-center gap-1 text-orange-600">● 中吉 (穩步推進)</span>
-                            <span className="inline-flex items-center gap-1 text-gray-500">● 平 (按部就班)</span>
-                            <span className="inline-flex items-center gap-1 text-gray-900">● 凶 (保守避險)</span>
+                        <div className="flex flex-wrap items-center gap-2.5 text-[11px] font-bold">
+                            <span className="text-red-600">♥ 吉</span>
+                            <span className="text-orange-600">♡ 空吉(中吉)</span>
+                            <span className="text-gray-500">♡ 平</span>
+                            <span className="text-gray-900">♥ 凶</span>
                         </div>
                     </div>
                     <svg viewBox={`0 0 ${W} ${H}`} className="w-full h-auto overflow-visible">
@@ -193,10 +300,9 @@
                                 <stop offset="100%" stopColor="#fbbf24" stopOpacity="0.03" />
                             </linearGradient>
                         </defs>
-                        {/* 水平參考線 */}
                         {[
                             { label: '吉', score: 95 },
-                            { label: '中吉', score: 78 },
+                            { label: '空吉', score: 78 },
                             { label: '平', score: 55 },
                             { label: '凶', score: 32 }
                         ].map(lvl => {
@@ -208,15 +314,13 @@
                                 </g>
                             );
                         })}
-                        {/* 面積與折線 */}
                         <path d={areaPath} fill="url(#trendAreaGrad)" />
                         <polyline fill="none" stroke="#b91c1c" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" points={polylinePoints} />
-                        {/* 節點與月份標籤 */}
                         {points.map((p, idx) => (
                             <g key={idx}>
-                                <circle cx={p.x} cy={p.y} r="6.5" fill="#ffffff" stroke={dotColor(p.rating)} strokeWidth="3.5" />
-                                <text x={p.x} y={p.y - 11} textAnchor="middle" fontSize="10.5" fontWeight="800" fill={dotColor(p.rating)}>
-                                    {p.rating}
+                                <circle cx={p.x} cy={p.y} r="6" fill="#ffffff" stroke={dotColor(p.rating)} strokeWidth="3.5" />
+                                <text x={p.x} y={p.y - 10} textAnchor="middle" fontSize="10.5" fontWeight="800" fill={dotColor(p.rating)}>
+                                    {p.rating === '中吉' ? '空吉' : p.rating}
                                 </text>
                                 <text x={p.x} y={padT + chartH + 20} textAnchor="middle" fontSize="11.5" fontWeight="bold" fill="#374151">
                                     {p.month}月
@@ -228,7 +332,6 @@
             );
         };
 
-        // 3. 四大範疇雷達/能量評估大圖 (依吉凶星、太歲與流月比例動態推算視覺化指標)
         const FourAspectsRadarSvg = ({ zData, dpData, taiSuiHit }) => {
             const scores = useMemo(() => {
                 const luckyCount = (zData?.luckyStars || []).length;
@@ -245,30 +348,30 @@
             }, [zData, dpData, taiSuiHit]);
 
             return (
-                <div className="bg-white rounded-2xl p-5 border border-amber-200 shadow-sm">
-                    <div className="flex justify-between items-center mb-3">
-                        <h3 className="text-sm font-extrabold text-gray-900">📊 2027 個人四大範疇綜合氣運指數圖（依吉凶星與日柱流月加權繪製）</h3>
-                        <span className="text-[11px] text-gray-400">指標僅供趨勢視覺參考</span>
+                <div className="bg-white rounded-2xl p-4 sm:p-5 border border-amber-200 shadow-sm">
+                    <div className="flex flex-wrap justify-between items-center mb-3 gap-1">
+                        <h3 className="text-xs sm:text-sm font-extrabold text-gray-900">📊 個人四大範疇綜合氣運指數（吉凶星 × 日柱流月加權）</h3>
+                        <span className="text-[11px] text-gray-400">趨勢視覺化指標</span>
                     </div>
-                    <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
                         {scores.map(s => {
-                            const r = 34;
+                            const r = 30;
                             const circ = 2 * Math.PI * r;
                             const offset = circ - (s.val / 100) * circ;
                             return (
-                                <div key={s.key} className="flex items-center gap-3 p-3 rounded-xl bg-amber-50/40 border border-amber-100">
-                                    <svg width="80" height="80" viewBox="0 0 84 84" className="shrink-0">
-                                        <circle cx="42" cy="42" r={r} fill="none" stroke="#e5e7eb" strokeWidth="7" />
+                                <div key={s.key} className="flex items-center gap-2.5 p-2.5 rounded-xl bg-amber-50/40 border border-amber-100">
+                                    <svg width="68" height="68" viewBox="0 0 76 76" className="shrink-0">
+                                        <circle cx="38" cy="38" r={r} fill="none" stroke="#e5e7eb" strokeWidth="6.5" />
                                         <circle
-                                            cx="42" cy="42" r={r} fill="none" stroke={s.color} strokeWidth="7"
+                                            cx="38" cy="38" r={r} fill="none" stroke={s.color} strokeWidth="6.5"
                                             strokeDasharray={circ} strokeDashoffset={offset} strokeLinecap="round"
-                                            transform="rotate(-90 42 42)"
+                                            transform="rotate(-90 38 38)"
                                         />
-                                        <text x="42" y="47" textAnchor="middle" fontSize="17" fontWeight="900" fill="#1f2937">{s.val}</text>
+                                        <text x="38" y="43" textAnchor="middle" fontSize="16" fontWeight="900" fill="#1f2937">{s.val}</text>
                                     </svg>
-                                    <div>
-                                        <div className="text-sm font-extrabold text-gray-900">{s.label}</div>
-                                        <div className="text-xs font-bold mt-0.5" style={{ color: s.color }}>
+                                    <div className="min-w-0">
+                                        <div className="text-xs sm:text-sm font-extrabold text-gray-900 truncate">{s.label}</div>
+                                        <div className="text-[11px] font-bold mt-0.5" style={{ color: s.color }}>
                                             {s.val >= 80 ? '勢頭強勁' : s.val >= 68 ? '穩中有進' : '宜守為攻'}
                                         </div>
                                     </div>
@@ -280,13 +383,11 @@
             );
         };
 
-        // 4. 傳統羅盤式 SVG 九宮飛星主題大圖 (原書上南下北、左東右西，標示太歲西南、歲破東北)
         const NinePalaceCompassSvg = ({ grid = [], selectedDirection, onSelect }) => {
             if (!grid.length) return null;
             return (
                 <div className="flex flex-col items-center">
-                    <svg viewBox="0 0 460 460" className="w-full max-w-[440px] h-auto select-none drop-shadow-sm">
-                        {/* 外盤羅盤方位底框 */}
+                    <svg viewBox="0 0 460 460" className="w-full max-w-[430px] h-auto select-none drop-shadow-sm touch-manipulation">
                         <rect x="6" y="6" width="448" height="448" rx="22" fill="#7f1d1d" stroke="#fbbf24" strokeWidth="3" />
                         <text x="230" y="25" textAnchor="middle" fontSize="12" fontWeight="bold" fill="#fde68a">▲ 正南（離宮）</text>
                         <text x="230" y="446" textAnchor="middle" fontSize="12" fontWeight="bold" fill="#fde68a">▼ 正北（坎宮 • 五黃）</text>
@@ -309,30 +410,19 @@
                                         stroke={isSel ? '#dc2626' : isGood ? '#f59e0b' : '#9ca3af'}
                                         strokeWidth={isSel ? '4' : '2'}
                                     />
-                                    {/* 宮位頂部色帶 */}
                                     <rect x={x + 8} y={y + 8} width="110" height="22" rx="6" fill={isGood ? '#991b1b' : '#374151'} />
                                     <text x={x + 16} y={y + 23} fontSize="11.5" fontWeight="bold" fill="#ffffff">{cell.position}</text>
                                     <text x={x + 110} y={y + 23} textAnchor="end" fontSize="10.5" fontWeight="bold" fill="#fde68a">{cell.methodType}</text>
-
-                                    {/* 飛星大字 */}
                                     <text x={x + 63} y={y + 66} textAnchor="middle" fontSize="22" fontWeight="900" fill={isGood ? '#b91c1c' : '#1f2937'}>
                                         {cell.starName}
                                     </text>
                                     <text x={x + 63} y={y + 86} textAnchor="middle" fontSize="10.5" fontWeight="bold" fill="#6b7280">
-                                        五行屬{cell.element} • {(cell.impacts || []).slice(0, 2).join('/')}
+                                        屬{cell.element} • {(cell.impacts || []).slice(0, 2).join('/')}
                                     </text>
-
-                                    {/* 特殊太歲/歲破角標 */}
-                                    {cell.position === '西南' && (
-                                        <text x={x + 63} y={y + 110} textAnchor="middle" fontSize="10" fontWeight="800" fill="#b45309">★ 丁未太歲位</text>
-                                    )}
-                                    {cell.position === '東北' && (
-                                        <text x={x + 63} y={y + 110} textAnchor="middle" fontSize="10" fontWeight="800" fill="#4b5563">⚡ 歲破位</text>
-                                    )}
+                                    {cell.position === '西南' && <text x={x + 63} y={y + 110} textAnchor="middle" fontSize="10" fontWeight="800" fill="#b45309">★ 丁未太歲位</text>}
+                                    {cell.position === '東北' && <text x={x + 63} y={y + 110} textAnchor="middle" fontSize="10" fontWeight="800" fill="#4b5563">⚡ 歲破位</text>}
                                     {cell.position !== '西南' && cell.position !== '東北' && (
-                                        <text x={x + 63} y={y + 110} textAnchor="middle" fontSize="10" fill="#9ca3af">
-                                            {(cell.remedies?.[0] || '').slice(0, 10)}
-                                        </text>
+                                        <text x={x + 63} y={y + 110} textAnchor="middle" fontSize="10" fill="#9ca3af">{(cell.remedies?.[0] || '').slice(0, 10)}</text>
                                     )}
                                 </g>
                             );
@@ -342,7 +432,6 @@
             );
         };
 
-        // 5. 五行行業強弱循環大圖 (2027 丁未火土旺、木過旺、水弱、缺金)
         const FiveElementsCycleSvg = () => {
             const nodes = [
                 { el: '火', status: '極旺 (當令突破)', cx: 210, cy: 48, bg: '#dc2626', sub: 'AI/科技/醫療/能源' },
@@ -352,10 +441,8 @@
                 { el: '木', status: '過旺 (競爭洗牌)', cx: 68, cy: 152, bg: '#15803d', sub: '教育/建築/環保' }
             ];
             return (
-                <svg viewBox="0 0 420 380" className="w-full max-w-[380px] h-auto mx-auto">
-                    {/* 相生外環 */}
+                <svg viewBox="0 0 420 380" className="w-full max-w-[360px] h-auto mx-auto">
                     <circle cx="210" cy="196" r="142" fill="none" stroke="#fde68a" strokeWidth="3" strokeDasharray="6 4" />
-                    {/* 相剋內星線 */}
                     <polygon points="210,48 298,318 68,152 352,152 122,318" fill="none" stroke="#fca5a5" strokeWidth="1.5" opacity="0.55" />
                     <text x="210" y="192" textAnchor="middle" fontSize="14" fontWeight="900" fill="#7f1d1d">丁未火土年</text>
                     <text x="210" y="210" textAnchor="middle" fontSize="10.5" fill="#6b7280">外圈相生 • 內線相剋</text>
@@ -369,38 +456,6 @@
                         </g>
                     ))}
                 </svg>
-            );
-        };
-
-        // 評級徽章與原書跳頁徽章
-        const RatingBadge = ({ rating }) => {
-            if (!rating) return null;
-            const styles = {
-                '吉': 'bg-red-600 text-white border-red-600',
-                '中吉': 'bg-red-50 text-red-700 border-red-500',
-                '平': 'bg-gray-50 text-gray-700 border-gray-400',
-                '凶': 'bg-gray-900 text-white border-gray-900'
-            };
-            const icons = { '吉': '♥ 吉', '中吉': '♡ 中吉', '平': '♡ 平', '凶': '♠ 凶' };
-            return (
-                <span className={`text-xs px-2 py-0.5 rounded-full border font-bold whitespace-nowrap ${styles[rating] || 'bg-gray-100'}`}>
-                    {icons[rating] || rating}
-                </span>
-            );
-        };
-
-        const PageJumpBadge = ({ page, onJump }) => {
-            if (!page) return null;
-            const p = Array.isArray(page) ? page[0] : page;
-            const label = Array.isArray(page) ? (page[0] === page[1] ? `P.${page[0]}` : `P.${page[0]}-${page[1]}`) : `P.${page}`;
-            return (
-                <button
-                    onClick={() => onJump(p)}
-                    title="點擊切換至原版 PDF 對應頁碼"
-                    className="text-xs px-2 py-0.5 rounded bg-amber-100 hover:bg-amber-200 text-amber-900 font-mono font-bold transition inline-flex items-center gap-1"
-                >
-                    📖 原書 {label}
-                </button>
             );
         };
 
@@ -443,16 +498,29 @@
             annots.push(linkDict);
         };
 
-        // ==================== 全新：免原書「智能互動 PDF 報告」生成器 ====================
+        // ==================== 手機與 iPhone Duo 自適應縮放「智能互動 PDF」生成器 ====================
         const SmartJsonPdfModal = ({ jsonDb, smartProfile, userDestiny, inputData, onClose }) => {
             const [status, setStatus] = useState('');
+            const [previewScale, setPreviewScale] = useState(1);
+            const scrollWrapperRef = useRef(null);
             const pagesContainerRef = useRef(null);
+
+            // 自動偵測手機與 iPhone Duo 視窗寬度，將 794px A4 預覽等比縮放至螢幕寬度，不橫向溢出
+            useEffect(() => {
+                const updateScale = () => {
+                    if (!scrollWrapperRef.current) return;
+                    const availW = scrollWrapperRef.current.clientWidth - 24;
+                    setPreviewScale(availW < 794 ? Math.max(0.38, availW / 794) : 1);
+                };
+                updateScale();
+                window.addEventListener('resize', updateScale);
+                return () => window.removeEventListener('resize', updateScale);
+            }, []);
 
             if (!jsonDb || !smartProfile || !userDestiny) return null;
             const { zData, zStrat, dpData, taiSuiHit, compatRow, birthYearObj } = smartProfile;
             const grid9 = jsonDb.fengShui?.directions?.grid || [];
 
-            // 篩選出不沖使用者生肖的首選吉日（拜太歲、大掃除、開市、行大運）
             const personalLuckyDates = useMemo(() => {
                 const items = jsonDb.auspiciousDates?.items || [];
                 const targetMatters = ['大掃除', '拜太歲', '開市', '上頭炷香及拜神', '開年拜神'];
@@ -466,70 +534,61 @@
 
             const handleGenerateSmartPdf = async () => {
                 if (!pagesContainerRef.current) return;
+                const prevScale = previewScale;
                 try {
+                    // 匯出瞬間恢復 1:1 原始 794x1123 尺寸，確保 html2canvas 2x Retina 滿血輸出與點擊熱區座標精準
+                    setPreviewScale(1);
+                    setStatus('正在校準高清排版...');
+                    await new Promise(r => setTimeout(r, 120));
+
                     const { PDFDocument, PDFName } = window.PDFLib;
                     const slideEls = Array.from(pagesContainerRef.current.querySelectorAll('.smart-pdf-page'));
                     const newPdf = await PDFDocument.create();
                     const a4W = 595.28, a4H = 841.89;
                     const pdfPages = [];
 
-                    // 逐頁渲染高解析 A4 頁面（內含 SVG 主題大圖）
                     for (let i = 0; i < slideEls.length; i++) {
-                        setStatus(`正在繪製智能圖表頁面 (${i + 1}/${slideEls.length})...`);
+                        setStatus(`正在繪製高清圖表頁 (${i + 1}/${slideEls.length})...`);
                         await new Promise(r => setTimeout(r, 60));
                         const el = slideEls[i];
                         const canvas = await html2canvas(el, {
-                            scale: 2,
-                            useCORS: true,
-                            backgroundColor: '#faf6f0',
-                            width: 794,
-                            height: 1123
+                            scale: 2, useCORS: true, backgroundColor: '#faf6f0', width: 794, height: 1123
                         });
-                        const jpgData = canvas.toDataURL('image/jpeg', 0.94);
-                        const embeddedImg = await newPdf.embedJpg(jpgData);
+                        const embeddedImg = await newPdf.embedJpg(canvas.toDataURL('image/jpeg', 0.94));
                         const page = newPdf.addPage([a4W, a4H]);
                         page.drawImage(embeddedImg, { x: 0, y: 0, width: a4W, height: a4H });
                         pdfPages.push(page);
                     }
 
-                    // 設定開啟自動適應螢幕寬度
+                    // Safari 27.1 (iPhone Duo) 微折書本自動雙頁對開 + 螢幕自適應支援
                     newPdf.catalog.set(PDFName.of('OpenAction'), newPdf.context.obj([pdfPages[0].ref, PDFName.of('Fit')]));
+                    newPdf.catalog.set(PDFName.of('PageLayout'), PDFName.of('SinglePage'));
 
-                    // 為第 1 頁封面上的 4 張章節導航卡加上 PDF 原生點擊跳轉
-                    const scaleX = a4W / 794;
-                    const scaleY = a4H / 1123;
+                    const scaleX = a4W / 794, scaleY = a4H / 1123;
                     const coverEl = slideEls[0];
                     const coverRect = coverEl.getBoundingClientRect();
-                    const navCards = coverEl.querySelectorAll('.smart-toc-card');
-                    navCards.forEach((card, idx) => {
+                    coverEl.querySelectorAll('.smart-toc-card').forEach((card, idx) => {
                         const targetPage = pdfPages[idx + 1];
                         if (!targetPage) return;
                         const r = card.getBoundingClientRect();
-                        const relX = r.left - coverRect.left;
-                        const relY = r.top - coverRect.top;
-                        const pdfX = relX * scaleX;
-                        const pdfY = a4H - (relY * scaleY) - (r.height * scaleY);
+                        const pdfX = (r.left - coverRect.left) * scaleX;
+                        const pdfY = a4H - ((r.top - coverRect.top) * scaleY) - (r.height * scaleY);
                         createPdfLinkAnnot(newPdf, pdfPages[0], targetPage, [pdfX, pdfY, pdfX + r.width * scaleX, pdfY + r.height * scaleY]);
                     });
 
-                    // 為第 2~5 頁綁定頂部「返回目錄」與底部「上一頁 / 下一頁」熱區
                     for (let i = 1; i < pdfPages.length; i++) {
                         const p = pdfPages[i];
-                        // 右上角「返回首頁目錄」按鈕熱區 (對應 HTML top-bar 右側)
                         createPdfLinkAnnot(newPdf, p, pdfPages[0], [a4W - 135, a4H - 52, a4W - 20, a4H - 14]);
-                        // 左下角「上一頁」熱區
                         createPdfLinkAnnot(newPdf, p, pdfPages[i - 1], [24, 14, 130, 48]);
-                        // 右下角「下一頁」熱區
                         if (i < pdfPages.length - 1) {
                             createPdfLinkAnnot(newPdf, p, pdfPages[i + 1], [a4W - 130, 14, a4W - 24, 48]);
                         }
                     }
-                    // 封面右下角「下一頁」熱區
                     if (pdfPages.length > 1) {
                         createPdfLinkAnnot(newPdf, pdfPages[0], pdfPages[1], [a4W - 150, 14, a4W - 24, 50]);
                     }
 
-                    setStatus('正在寫入互動索引並下載...');
+                    setStatus('正在封裝互動 PDF...');
                     const bytes = await newPdf.save();
                     const link = document.createElement('a');
                     link.href = URL.createObjectURL(new Blob([bytes], { type: 'application/pdf' }));
@@ -539,281 +598,266 @@
                     console.error(err);
                     alert('生成智能 PDF 時發生錯誤，請稍後再試。');
                 } finally {
+                    setPreviewScale(prevScale);
                     setStatus('');
                 }
             };
 
-            // 共用頁首與頁尾元件 (固定 794x1123 A4 比例)
-            const PageShell = ({ pageIndex, total = 5, title, subtitle, children }) => (
-                <div className="smart-pdf-page bg-[#faf6f0] relative flex flex-col justify-between shadow-xl border border-amber-200 overflow-hidden shrink-0" style={{ width: '794px', height: '1123px' }}>
-                    {/* 頁首導航 */}
-                    <div className="bg-red-900 text-white px-7 py-3.5 flex justify-between items-center shrink-0">
-                        <div>
-                            <div className="text-lg font-black tracking-wide">{title}</div>
-                            <div className="text-[11px] text-amber-200">{subtitle}</div>
-                        </div>
-                        <div className="bg-red-700 border border-amber-300/40 px-3.5 py-1.5 rounded-lg text-xs font-extrabold">
-                            🏠 返回主目錄
-                        </div>
-                    </div>
-                    {/* 內容區 */}
-                    <div className="flex-1 px-7 py-5 overflow-hidden flex flex-col justify-between">
+            const PageWrapper = ({ children }) => (
+                <div style={{ width: `${794 * previewScale}px`, height: `${1123 * previewScale}px` }} className="relative shrink-0 overflow-hidden shadow-2xl rounded-lg">
+                    <div style={{ transform: `scale(${previewScale})`, transformOrigin: 'top left', width: '794px', height: '1123px' }}>
                         {children}
-                    </div>
-                    {/* 頁尾互動翻頁列 */}
-                    <div className="px-7 py-3 bg-white border-t border-amber-200 flex justify-between items-center shrink-0">
-                        <span className="px-3.5 py-1 rounded-md bg-red-50 text-red-900 text-xs font-extrabold border border-red-200">◀ 上一頁</span>
-                        <span className="text-xs font-bold text-gray-500">{userDestiny.name} • 2027 丁未羊年智能運程報告（第 {pageIndex} / {total} 頁）</span>
-                        <span className={`px-3.5 py-1 rounded-md text-xs font-extrabold border ${pageIndex < total ? 'bg-red-800 text-white border-red-800' : 'bg-gray-100 text-gray-300 border-gray-200'}`}>
-                            下一頁 ▶
-                        </span>
                     </div>
                 </div>
             );
 
-            return (
-                <div className="fixed inset-0 bg-black/80 z-50 flex flex-col items-center justify-center p-3 md:p-6">
-                    <div className="bg-white rounded-2xl shadow-2xl w-full max-w-5xl h-[92vh] flex flex-col overflow-hidden">
-                        {/* 頂部操作列 */}
-                        <div className="bg-gradient-to-r from-red-950 via-red-900 to-amber-900 text-white px-6 py-4 flex flex-wrap justify-between items-center gap-3 shrink-0">
+            const PageShell = ({ pageIndex, total = 5, title, subtitle, children }) => (
+                <PageWrapper>
+                    <div className="smart-pdf-page bg-[#faf6f0] relative flex flex-col justify-between border border-amber-200 overflow-hidden" style={{ width: '794px', height: '1123px' }}>
+                        <div className="bg-red-900 text-white px-7 py-3.5 flex justify-between items-center shrink-0">
                             <div>
-                                <h2 className="text-lg font-extrabold flex items-center gap-2">
-                                    ✨ 智能互動 PDF 報告預覽（免上傳原書 • 內建 SVG 數據圖表與目錄跳轉）
-                                </h2>
-                                <p className="text-xs text-amber-200 mt-0.5">共 5 頁精華雜誌排版：包含封面互動目錄、命盤交叉分析、十二流月走勢大圖、九宮飛星盤與個人避沖吉日</p>
+                                <div className="text-lg font-black tracking-wide">{title}</div>
+                                <div className="text-[11px] text-amber-200">{subtitle}</div>
                             </div>
-                            <div className="flex items-center gap-2">
-                                <button onClick={onClose} className="px-4 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-white text-xs font-bold">關閉</button>
+                            <div className="bg-red-700 border border-amber-300/40 px-3.5 py-1.5 rounded-lg text-xs font-extrabold">🏠 返回主目錄</div>
+                        </div>
+                        <div className="flex-1 px-7 py-5 overflow-hidden flex flex-col justify-between">{children}</div>
+                        <div className="px-7 py-3 bg-white border-t border-amber-200 flex justify-between items-center shrink-0">
+                            <span className="px-3.5 py-1 rounded-md bg-red-50 text-red-900 text-xs font-extrabold border border-red-200">◀ 上一頁</span>
+                            <span className="text-xs font-bold text-gray-500">{userDestiny.name} • 2027 智能運程報告（第 {pageIndex} / {total} 頁）</span>
+                            <span className={`px-3.5 py-1 rounded-md text-xs font-extrabold border ${pageIndex < total ? 'bg-red-800 text-white border-red-800' : 'bg-gray-100 text-gray-300 border-gray-200'}`}>下一頁 ▶</span>
+                        </div>
+                    </div>
+                </PageWrapper>
+            );
+
+            return (
+                <div className="fixed inset-0 bg-black/80 z-50 flex flex-col items-center justify-center p-2 sm:p-5">
+                    <div className="bg-white rounded-2xl shadow-2xl w-full max-w-5xl h-[94dvh] flex flex-col overflow-hidden">
+                        <div className="bg-gradient-to-r from-red-950 via-red-900 to-amber-900 text-white px-4 sm:px-6 py-3.5 flex flex-wrap justify-between items-center gap-2 shrink-0">
+                            <div className="min-w-0">
+                                <h2 className="text-sm sm:text-lg font-extrabold truncate">✨ 智能圖表互動 PDF（iPhone Duo 書本雙頁相容）</h2>
+                                <p className="text-[11px] text-amber-200 hidden sm:block">共 5 頁 A4 雜誌排版 • 在 iPhone Duo 微折手機時可自動左右雙頁並排閱讀</p>
+                            </div>
+                            <div className="flex items-center gap-2 ml-auto">
+                                <button onClick={onClose} className="px-3.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-white text-xs font-bold">關閉</button>
                                 <button
                                     onClick={handleGenerateSmartPdf}
                                     disabled={status !== ''}
-                                    className="px-5 py-2.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-red-950 text-xs font-black shadow-lg disabled:opacity-50"
+                                    className="px-4 py-2 rounded-xl bg-amber-400 hover:bg-amber-300 text-red-950 text-xs font-black shadow-lg disabled:opacity-50"
                                 >
-                                    {status || '📥 立即下載智能互動 PDF (5頁)'}
+                                    {status || '📥 下載智能 PDF'}
                                 </button>
                             </div>
                         </div>
 
-                        {/* 可捲動 A4 預覽畫布 */}
-                        <div className="flex-1 overflow-y-auto bg-gray-700 p-6 flex flex-col items-center gap-8" ref={pagesContainerRef}>
-                            {/* 第 1 頁：封面 + 命盤印章 + 可點擊互動目錄 */}
-                            <div className="smart-pdf-page bg-[#faf6f0] relative flex flex-col justify-between shadow-2xl overflow-hidden shrink-0" style={{ width: '794px', height: '1123px' }}>
-                                <div className="bg-gradient-to-br from-red-950 via-red-900 to-amber-900 text-white px-10 py-10 chinese-pattern flex justify-between items-center">
-                                    <div className="space-y-2 max-w-[470px]">
-                                        <div className="inline-block px-3 py-1 rounded-full bg-amber-400/20 border border-amber-300/40 text-amber-200 text-xs font-bold">
-                                            2027 丁未羊年 • 值年太歲：{jsonDb.book?.meta?.taiSuiName}
-                                        </div>
-                                        <h1 className="text-4xl font-black tracking-tight leading-tight">{userDestiny.name} 專屬<br/>智能流年運程報告</h1>
-                                        <p className="text-sm text-red-100 pt-1">
-                                            西曆 {inputData.year}年{inputData.month}月{inputData.day}日（{inputData.gender === 'M' ? '男命' : '女命'}） • 年柱 {userDestiny.yearGanZhi} • 月柱 {userDestiny.monthGanZhi}
-                                        </p>
-                                    </div>
-                                    <ZodiacSealIllustration zodiac={userDestiny.zodiac} slogan={zData?.slogan} size={145} />
-                                </div>
-
-                                <div className="px-10 py-6 flex-1 flex flex-col justify-between">
-                                    {/* 八字核心摘要四格 */}
-                                    <div className="grid grid-cols-4 gap-3">
-                                        <div className="bg-white p-4 rounded-xl border-2 border-red-800">
-                                            <div className="text-xs text-gray-500">所屬生肖</div>
-                                            <div className="text-2xl font-black text-red-800 mt-1">肖{userDestiny.zodiac}</div>
-                                            <div className="text-[11px] text-gray-600 mt-1">{taiSuiHit ? taiSuiHit.relation : '無犯太歲'}</div>
-                                        </div>
-                                        <div className="bg-white p-4 rounded-xl border-2 border-purple-800">
-                                            <div className="text-xs text-gray-500">出生日柱</div>
-                                            <div className="text-2xl font-black text-purple-900 mt-1">{userDestiny.dayPillar}日</div>
-                                            <div className="text-[11px] text-gray-600 mt-1">六十甲子第 {dpData?.index} 位</div>
-                                        </div>
-                                        <div className="bg-white p-4 rounded-xl border border-amber-300">
-                                            <div className="text-xs text-gray-500">流年吉星</div>
-                                            <div className="text-sm font-black text-amber-900 mt-1.5">{(zData?.luckyStars || []).join('、') || '借對宮吉星'}</div>
-                                            <div className="text-[11px] text-gray-500 mt-1">凶星：{(zData?.unluckyStars || []).slice(0,3).join('、')}</div>
-                                        </div>
-                                        <div className="bg-white p-4 rounded-xl border border-amber-300">
-                                            <div className="text-xs text-gray-500">三合六合貴人</div>
-                                            <div className="text-sm font-black text-emerald-900 mt-1.5">
-                                                六合：{compatRow?.liuHe?.zodiac}{compatRow?.liuHe?.notRecommendedThisYear ? '(避用)' : ''}
+                        <div className="flex-1 overflow-y-auto bg-gray-700 py-4 px-3 flex flex-col items-center gap-5" ref={scrollWrapperRef}>
+                            <div ref={pagesContainerRef} className="flex flex-col items-center gap-5">
+                                {/* 第 1 頁：封面 */}
+                                <PageWrapper>
+                                    <div className="smart-pdf-page bg-[#faf6f0] relative flex flex-col justify-between overflow-hidden" style={{ width: '794px', height: '1123px' }}>
+                                        <div className="bg-gradient-to-br from-red-950 via-red-900 to-amber-900 text-white px-10 py-10 chinese-pattern flex justify-between items-center">
+                                            <div className="space-y-2 max-w-[470px]">
+                                                <div className="inline-block px-3 py-1 rounded-full bg-amber-400/20 border border-amber-300/40 text-amber-200 text-xs font-bold">
+                                                    2027 丁未羊年 • 值年太歲：{jsonDb.book?.meta?.taiSuiName}
+                                                </div>
+                                                <h1 className="text-4xl font-black tracking-tight leading-tight">{userDestiny.name} 專屬<br/>智能流年運程報告</h1>
+                                                <p className="text-sm text-red-100 pt-1">
+                                                    西曆 {inputData.year}年{inputData.month}月{inputData.day}日（{inputData.gender === 'M' ? '男命' : '女命'}） • 年柱 {userDestiny.yearGanZhi} • 月柱 {userDestiny.monthGanZhi}
+                                                </p>
                                             </div>
-                                            <div className="text-[11px] text-gray-600 mt-1">
-                                                三合：{compatRow?.sanHe?.map(s => s.zodiac).join('、')}
-                                            </div>
+                                            <ZodiacSealIllustration zodiac={userDestiny.zodiac} slogan={zData?.slogan} size={145} />
                                         </div>
-                                    </div>
 
-                                    {/* 年度總評與出生年份批命 */}
-                                    <div className="bg-white rounded-2xl p-5 border border-amber-200 space-y-2.5">
-                                        <div className="text-sm font-extrabold text-red-900">📌 年度核心批命總覽</div>
-                                        {birthYearObj && (
-                                            <div className="p-3 rounded-xl bg-amber-50 border border-amber-300 text-xs font-bold text-amber-950">
-                                                🎯 {userDestiny.solarYear} {birthYearObj.ganZhi}年（虛齡 {birthYearObj.nominalAge} 歲）重點：{birthYearObj.theme}
+                                        <div className="px-10 py-6 flex-1 flex flex-col justify-between">
+                                            <div className="grid grid-cols-4 gap-3">
+                                                <div className="bg-white p-4 rounded-xl border-2 border-red-800">
+                                                    <div className="text-xs text-gray-500">所屬生肖</div>
+                                                    <div className="text-2xl font-black text-red-800 mt-1">肖{userDestiny.zodiac}</div>
+                                                    <div className="text-[11px] text-gray-600 mt-1">{taiSuiHit ? taiSuiHit.relation : '無犯太歲'}</div>
+                                                </div>
+                                                <div className="bg-white p-4 rounded-xl border-2 border-purple-800">
+                                                    <div className="text-xs text-gray-500">出生日柱</div>
+                                                    <div className="text-2xl font-black text-purple-900 mt-1">{userDestiny.dayPillar}日</div>
+                                                    <div className="text-[11px] text-gray-600 mt-1">第 {dpData?.index} 位</div>
+                                                </div>
+                                                <div className="bg-white p-4 rounded-xl border border-amber-300">
+                                                    <div className="text-xs text-gray-500">流年吉星</div>
+                                                    <div className="text-sm font-black text-amber-900 mt-1.5">{(zData?.luckyStars || []).join('、') || '借對宮吉星'}</div>
+                                                    <div className="text-[11px] text-gray-500 mt-1">凶星：{(zData?.unluckyStars || []).slice(0,3).join('、')}</div>
+                                                </div>
+                                                <div className="bg-white p-4 rounded-xl border border-amber-300">
+                                                    <div className="text-xs text-gray-500">三合六合貴人</div>
+                                                    <div className="text-sm font-black text-emerald-900 mt-1.5">六合：{compatRow?.liuHe?.zodiac}{compatRow?.liuHe?.notRecommendedThisYear ? '(避用)' : ''}</div>
+                                                    <div className="text-[11px] text-gray-600 mt-1">三合：{compatRow?.sanHe?.map(s => s.zodiac).join('、')}</div>
+                                                </div>
                                             </div>
-                                        )}
-                                        <p className="text-xs text-gray-700 leading-relaxed">{zData?.overview_summary}</p>
-                                        {taiSuiHit && (
-                                            <p className="text-xs text-red-800 bg-red-50 p-3 rounded-xl border border-red-200 leading-relaxed">
-                                                <strong>⚠️ 犯太歲特別叮嚀（{taiSuiHit.relation}）：</strong>{taiSuiHit.summary}
-                                            </p>
-                                        )}
-                                    </div>
 
-                                    {/* 可點擊互動章節導航卡 */}
-                                    <div className="space-y-2.5">
-                                        <div className="text-sm font-extrabold text-gray-900">📖 智能互動目錄（匯出 PDF 後可直接點擊下方卡片跳頁）</div>
-                                        <div className="grid grid-cols-2 gap-3">
-                                            {[
-                                                { p: '第 2 頁', title: '01. 生肖 × 日柱四大範疇交叉診斷', desc: '財運、事業、感情、健康雙維度詳解與開運攻略' },
-                                                { p: '第 3 頁', title: '02. 十二流月運勢曲線圖與逐月評級', desc: `${userDestiny.dayPillar}日柱吉凶評級折線大圖與 12 個月行動指南` },
-                                                { p: '第 4 頁', title: '03. 丁未年九宮飛星羅盤與風水陣', desc: '互動羅盤方位圖、九宮催旺化煞與辦公室佈局' },
-                                                { p: '第 5 頁', title: '04. 個人專屬避沖吉日與立春大勢', desc: `自動剔除沖肖${userDestiny.zodiac}之拜太歲/開市吉日與五行行業` }
-                                            ].map((c, idx) => (
-                                                <div key={idx} className="smart-toc-card bg-white p-4 rounded-xl border-2 border-red-800/30 flex justify-between items-center">
-                                                    <div className="pr-2">
-                                                        <div className="text-sm font-black text-red-900">{c.title}</div>
-                                                        <div className="text-[11px] text-gray-500 mt-1">{c.desc}</div>
+                                            <div className="bg-white rounded-2xl p-5 border border-amber-200 space-y-2.5">
+                                                <div className="text-sm font-extrabold text-red-900">📌 年度核心批命總覽</div>
+                                                {birthYearObj && (
+                                                    <div className="p-3 rounded-xl bg-amber-50 border border-amber-300 text-xs font-bold text-amber-950">
+                                                        🎯 {userDestiny.solarYear} {birthYearObj.ganZhi}年（虛齡 {birthYearObj.nominalAge} 歲）重點：{birthYearObj.theme}
                                                     </div>
-                                                    <span className="px-2.5 py-1 rounded-lg bg-red-800 text-white text-xs font-extrabold whitespace-nowrap">{c.p} ▶</span>
+                                                )}
+                                                <p className="text-xs text-gray-700 leading-relaxed">{zData?.overview_summary}</p>
+                                                {taiSuiHit && (
+                                                    <p className="text-xs text-red-800 bg-red-50 p-3 rounded-xl border border-red-200 leading-relaxed">
+                                                        <strong>⚠️ 犯太歲特別叮嚀（{taiSuiHit.relation}）：</strong>{taiSuiHit.summary}
+                                                    </p>
+                                                )}
+                                            </div>
+
+                                            <div className="space-y-2.5">
+                                                <div className="text-sm font-extrabold text-gray-900">📖 智能互動目錄（點擊卡片直達章節）</div>
+                                                <div className="grid grid-cols-2 gap-3">
+                                                    {[
+                                                        { p: '第 2 頁', title: '01. 生肖 × 日柱四大範疇交叉診斷', desc: '財運、事業、感情、健康雙維度詳解與開運攻略' },
+                                                        { p: '第 3 頁', title: '02. 十二流月運勢曲線圖與空實心評級', desc: `${userDestiny.dayPillar}日柱吉凶折線大圖與 12 個月行動指南` },
+                                                        { p: '第 4 頁', title: '03. 丁未年九宮飛星羅盤與風水陣', desc: '羅盤方位圖、九宮催旺化煞與辦公室佈局' },
+                                                        { p: '第 5 頁', title: '04. 個人專屬避沖吉日與立春大勢', desc: `自動剔除沖肖${userDestiny.zodiac}之拜太歲/開市吉日與五行行業` }
+                                                    ].map((c, idx) => (
+                                                        <div key={idx} className="smart-toc-card bg-white p-4 rounded-xl border-2 border-red-800/30 flex justify-between items-center">
+                                                            <div className="pr-2">
+                                                                <div className="text-sm font-black text-red-900">{c.title}</div>
+                                                                <div className="text-[11px] text-gray-500 mt-1">{c.desc}</div>
+                                                            </div>
+                                                            <span className="px-2.5 py-1 rounded-lg bg-red-800 text-white text-xs font-extrabold whitespace-nowrap">{c.p} ▶</span>
+                                                        </div>
+                                                    ))}
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div className="px-10 py-3.5 bg-white border-t border-amber-200 flex justify-between items-center">
+                                            <span className="text-xs text-gray-400">iPhone Duo 內屏微折可啟動雙頁書本閱讀模式</span>
+                                            <span className="px-4 py-1 rounded-md bg-red-800 text-white text-xs font-extrabold">開始閱讀 第 2 頁 ▶</span>
+                                        </div>
+                                    </div>
+                                </PageWrapper>
+
+                                {/* 第 2 頁 */}
+                                <PageShell pageIndex={2} title={`01. 肖${userDestiny.zodiac} × ${userDestiny.dayPillar}日柱 四大範疇交叉診斷`} subtitle={`日柱口訣：「${dpData?.slogan || ''}」`}>
+                                    <FourAspectsRadarSvg zData={zData} dpData={dpData} taiSuiHit={taiSuiHit} />
+                                    <div className="grid grid-cols-2 gap-3 my-3">
+                                        {[
+                                            { key: 'wealth', label: '💰 財運策略' },
+                                            { key: 'career', label: '💼 事業發展' },
+                                            { key: 'love', label: '❤️ 感情姻緣' },
+                                            { key: 'health', label: '🌿 健康家宅' }
+                                        ].map(asp => (
+                                            <div key={asp.key} className="bg-white rounded-xl p-3.5 border border-amber-200 space-y-1.5">
+                                                <div className="text-xs font-black text-red-900 border-b pb-1">{asp.label}</div>
+                                                <p className="text-[11px] text-gray-800 leading-relaxed"><strong>【肖{userDestiny.zodiac}】</strong>{zData?.aspects_summary?.[asp.key]}</p>
+                                                <p className="text-[11px] text-purple-950 leading-relaxed"><strong>【{userDestiny.dayPillar}日】</strong>{dpData?.aspects_summary?.[asp.key]}</p>
+                                            </div>
+                                        ))}
+                                    </div>
+                                    <div className="bg-amber-50/80 rounded-xl p-4 border border-amber-300">
+                                        <div className="text-xs font-black text-red-900 mb-2">✨ 肖{userDestiny.zodiac} 年度四大開運錦囊</div>
+                                        <div className="grid grid-cols-2 gap-2.5">
+                                            {(zStrat?.items || zData?.strategy || []).slice(0, 4).map((st, i) => (
+                                                <div key={i} className="bg-white p-2.5 rounded-lg border border-amber-200">
+                                                    <div className="text-[11px] font-extrabold text-red-800">{i + 1}. {st.title}</div>
+                                                    <div className="text-[10.5px] text-gray-700 mt-0.5 leading-snug">{st.summary}</div>
                                                 </div>
                                             ))}
                                         </div>
                                     </div>
-                                </div>
+                                </PageShell>
 
-                                <div className="px-10 py-3.5 bg-white border-t border-amber-200 flex justify-between items-center">
-                                    <span className="text-xs text-gray-400">麥玲玲 2027 丁未羊年結構化智能引擎生成</span>
-                                    <span className="px-4 py-1 rounded-md bg-red-800 text-white text-xs font-extrabold">開始閱讀 第 2 頁 ▶</span>
-                                </div>
-                            </div>
+                                {/* 第 3 頁 */}
+                                <PageShell pageIndex={3} title="02. 2027 十二流月能量走勢與雙軌評級" subtitle="♥紅實心=吉 • ♡紅空心=空吉(中吉) • ♡黑空心=平 • ♥黑實心=凶">
+                                    <MonthlyTrendSvgChart dpMonthly={dpData?.monthly || []} zodiacName={userDestiny.zodiac} dayPillar={userDestiny.dayPillar} />
+                                    <div className="grid grid-cols-2 gap-2.5 mt-3">
+                                        {(zData?.monthly || []).map(m => {
+                                            const dpM = dpData?.monthly?.find(x => x.lunarMonth === m.lunarMonth);
+                                            return (
+                                                <div key={m.lunarMonth} className="bg-white rounded-xl px-3 py-2 border border-gray-200 space-y-1">
+                                                    <div className="flex justify-between items-center">
+                                                        <span className="text-xs font-black text-red-900">農曆 {m.lunarMonth} 月 <span className="text-[10px] font-mono text-gray-400">({m.solarRange})</span></span>
+                                                        <RatingBadge rating={dpM?.rating} />
+                                                    </div>
+                                                    <div className="text-[10.5px] text-gray-800 leading-snug"><strong>肖{userDestiny.zodiac}：</strong>{m.theme}</div>
+                                                    {dpM && <div className="text-[10.5px] text-purple-900 leading-snug"><strong>{userDestiny.dayPillar}日：</strong>{dpM.theme}</div>}
+                                                </div>
+                                            );
+                                        })}
+                                    </div>
+                                </PageShell>
 
-                            {/* 第 2 頁：四大範疇指數圖 + 生肖×日柱雙維度詳解 + 4大開運攻略 */}
-                            <PageShell pageIndex={2} title={`01. 肖${userDestiny.zodiac} × ${userDestiny.dayPillar}日柱 四大範疇交叉診斷`} subtitle={`日柱口訣：「${dpData?.slogan || ''}」`}>
-                                <FourAspectsRadarSvg zData={zData} dpData={dpData} taiSuiHit={taiSuiHit} />
-
-                                <div className="grid grid-cols-2 gap-3 my-3">
-                                    {[
-                                        { key: 'wealth', label: '💰 財運策略' },
-                                        { key: 'career', label: '💼 事業發展' },
-                                        { key: 'love', label: '❤️ 感情姻緣' },
-                                        { key: 'health', label: '🌿 健康家宅' }
-                                    ].map(asp => (
-                                        <div key={asp.key} className="bg-white rounded-xl p-3.5 border border-amber-200 space-y-1.5">
-                                            <div className="text-xs font-black text-red-900 border-b pb-1">{asp.label}</div>
-                                            <p className="text-[11px] text-gray-800 leading-relaxed"><strong>【肖{userDestiny.zodiac}】</strong>{zData?.aspects_summary?.[asp.key]}</p>
-                                            <p className="text-[11px] text-purple-950 leading-relaxed"><strong>【{userDestiny.dayPillar}日】</strong>{dpData?.aspects_summary?.[asp.key]}</p>
+                                {/* 第 4 頁 */}
+                                <PageShell pageIndex={4} title="03. 2027 丁未羊年九宮飛星羅盤與家居風水佈局" subtitle="原書上南下北方位圖 • 催旺吉星與化解五黃二黑病災位">
+                                    <div className="grid grid-cols-12 gap-4 items-center">
+                                        <div className="col-span-6"><NinePalaceCompassSvg grid={grid9} selectedDirection="中宮" /></div>
+                                        <div className="col-span-6 space-y-2">
+                                            {grid9.map(c => (
+                                                <div key={c.position} className="bg-white px-3 py-2 rounded-lg border border-amber-200 text-[10.5px]">
+                                                    <div className="flex justify-between font-black">
+                                                        <span className="text-red-900">{c.position}｜{c.starName}（屬{c.element}）</span>
+                                                        <span className={c.methodType === '催旺' ? 'text-red-600' : 'text-gray-700'}>【{c.methodType}】</span>
+                                                    </div>
+                                                    <div className="text-gray-600 mt-0.5">{(c.remedies || []).join('；')}</div>
+                                                </div>
+                                            ))}
                                         </div>
-                                    ))}
-                                </div>
-
-                                <div className="bg-amber-50/80 rounded-xl p-4 border border-amber-300">
-                                    <div className="text-xs font-black text-red-900 mb-2">✨ 肖{userDestiny.zodiac} 年度四大開運錦囊</div>
-                                    <div className="grid grid-cols-2 gap-2.5">
-                                        {(zStrat?.items || zData?.strategy || []).slice(0, 4).map((st, i) => (
-                                            <div key={i} className="bg-white p-2.5 rounded-lg border border-amber-200">
-                                                <div className="text-[11px] font-extrabold text-red-800">{i + 1}. {st.title}</div>
-                                                <div className="text-[10.5px] text-gray-700 mt-0.5 leading-snug">{st.summary}</div>
-                                            </div>
-                                        ))}
                                     </div>
-                                </div>
-                            </PageShell>
-
-                            {/* 第 3 頁：十二流月能量走勢大圖 + 12 個月雙軌詳解 */}
-                            <PageShell pageIndex={3} title={`02. 2027 十二流月能量走勢與雙軌評級`} subtitle="嚴格依廿四節氣交節日劃分 • 整合生肖月運與日柱心形吉凶評級">
-                                <MonthlyTrendSvgChart dpMonthly={dpData?.monthly || []} zodiacMonthly={zData?.monthly || []} zodiacName={userDestiny.zodiac} dayPillar={userDestiny.dayPillar} />
-
-                                <div className="grid grid-cols-2 gap-2.5 mt-3">
-                                    {(zData?.monthly || []).map(m => {
-                                        const dpM = dpData?.monthly?.find(x => x.lunarMonth === m.lunarMonth);
-                                        return (
-                                            <div key={m.lunarMonth} className="bg-white rounded-xl px-3 py-2 border border-gray-200 space-y-1">
-                                                <div className="flex justify-between items-center">
-                                                    <span className="text-xs font-black text-red-900">農曆 {m.lunarMonth} 月 <span className="text-[10px] font-mono text-gray-400">({m.solarRange})</span></span>
-                                                    <RatingBadge rating={dpM?.rating} />
-                                                </div>
-                                                <div className="text-[10.5px] text-gray-800 leading-snug"><strong>肖{userDestiny.zodiac}：</strong>{m.theme}</div>
-                                                {dpM && <div className="text-[10.5px] text-purple-900 leading-snug"><strong>{userDestiny.dayPillar}日：</strong>{dpM.theme}</div>}
-                                            </div>
-                                        );
-                                    })}
-                                </div>
-                            </PageShell>
-
-                            {/* 第 4 頁：九宮飛星羅盤大圖 + 九大方位速查表 */}
-                            <PageShell pageIndex={4} title="03. 2027 丁未羊年九宮飛星羅盤與家居風水佈局" subtitle="原書上南下北方位圖 • 催旺吉星與化解五黃二黑病災位">
-                                <div className="grid grid-cols-12 gap-4 items-center">
-                                    <div className="col-span-6">
-                                        <NinePalaceCompassSvg grid={grid9} selectedDirection="中宮" />
-                                    </div>
-                                    <div className="col-span-6 space-y-2">
-                                        {grid9.map(c => (
-                                            <div key={c.position} className="bg-white px-3 py-2 rounded-lg border border-amber-200 text-[10.5px]">
-                                                <div className="flex justify-between font-black">
-                                                    <span className="text-red-900">{c.position}｜{c.starName}（屬{c.element}）</span>
-                                                    <span className={c.methodType === '催旺' ? 'text-red-600' : 'text-gray-700'}>【{c.methodType}】</span>
-                                                </div>
-                                                <div className="text-gray-600 mt-0.5">{(c.remedies || []).join('；')}</div>
-                                            </div>
-                                        ))}
-                                    </div>
-                                </div>
-
-                                <div className="bg-white rounded-xl p-4 border border-amber-200 mt-3">
-                                    <div className="text-xs font-black text-red-900 mb-2">🏢 辦公室與願望簡易催旺陣重點</div>
-                                    <div className="grid grid-cols-3 gap-2.5 text-[10.5px]">
-                                        {(jsonDb.fengShui?.simpleArrays || []).slice(1, 7).map((w, idx) => (
-                                            <div key={idx} className="p-2.5 rounded-lg bg-amber-50/60 border border-amber-100">
-                                                <div className="font-extrabold text-gray-900">{w.title}</div>
-                                                <div className="text-gray-600 mt-0.5">
-                                                    {w.items.map(it => typeof it === 'string' ? it : `${it.position}放${it.items.slice(0,2).join('、')}`).join('；')}
-                                                </div>
-                                            </div>
-                                        ))}
-                                    </div>
-                                </div>
-                            </PageShell>
-
-                            {/* 第 5 頁：個人專屬避沖吉時吉日 + 立春八字與五行行業圖 */}
-                            <PageShell pageIndex={5} title={`04. 肖${userDestiny.zodiac}專屬避沖吉日清單 & 五行行業大勢`} subtitle={`已自動過濾並剔除所有「沖肖${userDestiny.zodiac}」之日子`}>
-                                <div className="bg-white rounded-xl p-4 border border-amber-200">
-                                    <div className="text-xs font-black text-red-900 mb-2">🎊 新春重要儀式吉日精選（全數不沖肖{userDestiny.zodiac}）</div>
-                                    <div className="grid grid-cols-2 gap-2.5">
-                                        {personalLuckyDates.map((d, idx) => (
-                                            <div key={idx} className="p-2.5 rounded-lg bg-amber-50/50 border border-amber-200 text-[11px] flex justify-between items-center">
-                                                <div>
-                                                    <span className="px-2 py-0.5 rounded bg-red-800 text-white font-bold text-[10px] mr-1.5">{d.matter}</span>
-                                                    <span className="font-extrabold text-gray-900">{d.solarDate}</span>
-                                                    <span className="text-gray-500 ml-1">({d.lunarDate})</span>
-                                                    <div className="text-[10px] text-emerald-800 font-bold mt-1">
-                                                        吉時：{(d.luckyHours || []).join('、') || '全天皆宜'} • 沖{d.clashZodiac || '無'}
+                                    <div className="bg-white rounded-xl p-4 border border-amber-200 mt-3">
+                                        <div className="text-xs font-black text-red-900 mb-2">🏢 願望簡易催旺陣重點</div>
+                                        <div className="grid grid-cols-3 gap-2.5 text-[10.5px]">
+                                            {(jsonDb.fengShui?.simpleArrays || []).slice(1, 7).map((w, idx) => (
+                                                <div key={idx} className="p-2.5 rounded-lg bg-amber-50/60 border border-amber-100">
+                                                    <div className="font-extrabold text-gray-900">{w.title}</div>
+                                                    <div className="text-gray-600 mt-0.5">
+                                                        {w.items.map(it => typeof it === 'string' ? it : `${it.position}放${it.items.slice(0,2).join('、')}`).join('；')}
                                                     </div>
                                                 </div>
-                                                {d.choice && <span className="text-[10px] font-extrabold text-red-700">{d.choice}</span>}
-                                            </div>
-                                        ))}
+                                            ))}
+                                        </div>
                                     </div>
-                                </div>
+                                </PageShell>
 
-                                <div className="grid grid-cols-12 gap-4 items-center mt-3 bg-white rounded-xl p-4 border border-amber-200">
-                                    <div className="col-span-6">
-                                        <FiveElementsCycleSvg />
+                                {/* 第 5 頁 */}
+                                <PageShell pageIndex={5} title={`04. 肖${userDestiny.zodiac}專屬避沖吉日清單 & 五行行業大勢`} subtitle={`已自動過濾並剔除所有「沖肖${userDestiny.zodiac}」之日子`}>
+                                    <div className="bg-white rounded-xl p-4 border border-amber-200">
+                                        <div className="text-xs font-black text-red-900 mb-2">🎊 新春重要儀式吉日精選（全數不沖肖{userDestiny.zodiac}）</div>
+                                        <div className="grid grid-cols-2 gap-2.5">
+                                            {personalLuckyDates.map((d, idx) => (
+                                                <div key={idx} className="p-2.5 rounded-lg bg-amber-50/50 border border-amber-200 text-[11px] flex justify-between items-center">
+                                                    <div>
+                                                        <span className="px-2 py-0.5 rounded bg-red-800 text-white font-bold text-[10px] mr-1.5">{d.matter}</span>
+                                                        <span className="font-extrabold text-gray-900">{d.solarDate}</span>
+                                                        <span className="text-gray-500 ml-1">({d.lunarDate})</span>
+                                                        <div className="text-[10px] text-emerald-800 font-bold mt-1">
+                                                            吉時：{(d.luckyHours || []).join('、') || '全天皆宜'} • 沖{d.clashZodiac || '無'}
+                                                        </div>
+                                                    </div>
+                                                    {d.choice && <span className="text-[10px] font-extrabold text-red-700">{d.choice}</span>}
+                                                </div>
+                                            ))}
+                                        </div>
                                     </div>
-                                    <div className="col-span-6 space-y-2">
-                                        <div className="text-xs font-black text-red-900">🌏 2027 丁未年五行行業趨勢摘要</div>
-                                        {(jsonDb.macro?.fiveElementsIndustries?.elements || []).map(el => (
-                                            <div key={el.element} className="p-2 rounded-lg bg-gray-50 border text-[10.5px]">
-                                                <div className="font-extrabold text-gray-900">【屬{el.element}】{(el.industries || []).slice(0, 4).join('、')}</div>
-                                                <div className="text-gray-600 mt-0.5 leading-snug">{el.outlook_summary}</div>
-                                            </div>
-                                        ))}
+                                    <div className="grid grid-cols-12 gap-4 items-center mt-3 bg-white rounded-xl p-4 border border-amber-200">
+                                        <div className="col-span-6"><FiveElementsCycleSvg /></div>
+                                        <div className="col-span-6 space-y-2">
+                                            <div className="text-xs font-black text-red-900">🌏 2027 丁未年五行行業趨勢摘要</div>
+                                            {(jsonDb.macro?.fiveElementsIndustries?.elements || []).map(el => (
+                                                <div key={el.element} className="p-2 rounded-lg bg-gray-50 border text-[10.5px]">
+                                                    <div className="font-extrabold text-gray-900">【屬{el.element}】{(el.industries || []).slice(0, 4).join('、')}</div>
+                                                    <div className="text-gray-600 mt-0.5 leading-snug">{el.outlook_summary}</div>
+                                                </div>
+                                            ))}
+                                        </div>
                                     </div>
-                                </div>
-                            </PageShell>
+                                </PageShell>
+                            </div>
                         </div>
                     </div>
                 </div>
             );
         };
 
-        // ==================== 原版 PDF 截頁互動匯出模態框 (保留原有功能) ====================
+        // ==================== 原版 PDF 截頁互動匯出模態框 ====================
         const OriginalInteractivePdfModal = ({ userDestiny, inputData, rawPdfBytes, pageOffset, currentConfig, selectedYear, onClose }) => {
             const [exportStatus, setExportStatus] = useState('');
             const [includeWorldTrend, setIncludeWorldTrend] = useState(false);
@@ -854,7 +898,7 @@
             const totalPages = pagesToPrint.reduce((acc, val) => acc + val.pages.length, 0);
 
             const handleExportNativePDF = async () => {
-                if (!rawPdfBytes) { alert("請先於左下角上傳原版 PDF 電子書檔案！"); return; }
+                if (!rawPdfBytes) { alert("請先於側邊欄上傳原版 PDF 電子書檔案！"); return; }
                 let coverContainer = null;
                 try {
                     const { PDFDocument, rgb, PDFName } = window.PDFLib;
@@ -1006,23 +1050,23 @@
                         <div className="p-6 space-y-4">
                             {!rawPdfBytes && (
                                 <div className="p-3.5 rounded-xl bg-amber-50 border border-amber-300 text-amber-900 text-xs leading-relaxed">
-                                    ⚠️ 您尚未在左下角上傳「{currentConfig.pdfName}」。若想免上傳直接生成圖文報告，請使用左側第一顆<strong>「✨ 匯出智能圖表 PDF」</strong>按鈕！
+                                    ⚠️ 您尚未上傳「{currentConfig.pdfName}」。若想免上傳直接生成圖文報告，請點擊<strong>「✨ 匯出智能圖表 PDF」</strong>！
                                 </div>
                             )}
                             <div className="flex flex-wrap gap-5 text-sm">
                                 <label className="flex items-center gap-2 cursor-pointer">
-                                    <input type="checkbox" className="accent-red-700" checked={includeWorldTrend} onChange={e => setIncludeWorldTrend(e.target.checked)} />
+                                    <input type="checkbox" className="accent-red-700 w-4 h-4" checked={includeWorldTrend} onChange={e => setIncludeWorldTrend(e.target.checked)} />
                                     含世界大勢 (13頁)
                                 </label>
                                 <label className="flex items-center gap-2 cursor-pointer">
-                                    <input type="checkbox" className="accent-red-700" checked={includeCalendar} onChange={e => setIncludeCalendar(e.target.checked)} />
+                                    <input type="checkbox" className="accent-red-700 w-4 h-4" checked={includeCalendar} onChange={e => setIncludeCalendar(e.target.checked)} />
                                     含每日通勝 (25頁)
                                 </label>
                             </div>
                             <div className="text-xs text-gray-500">預計擷取總頁數：<strong className="text-red-700">{totalPages + 1} 頁</strong></div>
                             <div className="flex justify-end gap-2 pt-2">
-                                <button onClick={onClose} className="px-4 py-2 rounded-xl bg-gray-100 text-gray-700 font-bold text-xs">取消</button>
-                                <button onClick={handleExportNativePDF} disabled={!rawPdfBytes || exportStatus !== ''} className="px-5 py-2 rounded-xl bg-red-700 text-white font-bold text-xs disabled:opacity-40">
+                                <button onClick={onClose} className="px-4 py-2.5 rounded-xl bg-gray-100 text-gray-700 font-bold text-xs">取消</button>
+                                <button onClick={handleExportNativePDF} disabled={!rawPdfBytes || exportStatus !== ''} className="px-5 py-2.5 rounded-xl bg-red-700 text-white font-bold text-xs disabled:opacity-40">
                                     {exportStatus || '🚀 擷取原書並下載 PDF'}
                                 </button>
                             </div>
@@ -1034,12 +1078,14 @@
 
         // ==================== 主應用程式 ====================
         const App = () => {
+            const vp = useViewportMode();
             const urlParams = useMemo(() => new URLSearchParams(window.location.search), []);
             const [selectedYear, setSelectedYear] = useState(urlParams.get('target') || '2027');
             const currentConfig = YEAR_CONFIGS[selectedYear] || YEAR_CONFIGS['2027'];
 
             const [viewMode, setViewMode] = useState('smart');
-            const [activeTab, setActiveTab] = useState('personal');
+            // 新增 pillars (六十日柱專頁)
+            const [activeTab, setActiveTab] = useState('personal'); // personal | pillars | monthly | fengshui | dates | macro
             const [mobileDrawerOpen, setMobileDrawerOpen] = useState(false);
 
             const [jsonDb, setJsonDb] = useState(null);
@@ -1059,6 +1105,8 @@
             const [displayDateInfo, setDisplayDateInfo] = useState('');
             const [userDestiny, setUserDestiny] = useState(null);
 
+            // 六十日柱自由切換查閱狀態
+            const [inspectPillar, setInspectPillar] = useState('');
             const [selectedDirection, setSelectedDirection] = useState('中宮');
             const [selectedWish, setSelectedWish] = useState('全部');
             const [selectedMatter, setSelectedMatter] = useState('拜太歲');
@@ -1067,22 +1115,31 @@
             const [tsKeyword, setTsKeyword] = useState('');
             const [tsOnlyLucky, setTsOnlyLucky] = useState(false);
 
+            // 原版 PDF 閱讀器狀態 (新增 iPhone Duo 雙頁對開書本模式與自動適應螢幕寬度)
             const [pdfDoc, setPdfDoc] = useState(null);
             const [rawPdfBytes, setRawPdfBytes] = useState(null);
             const [pageNum, setPageNum] = useState(1);
             const [pageCount, setPageCount] = useState(0);
-            const [scale, setScale] = useState(1.25);
+            const [pdfAutoFit, setPdfAutoFit] = useState(true);
+            const [pdfDualPage, setPdfDualPage] = useState(false);
+            const [scale, setScale] = useState(1.2);
             const [pageOffset, setPageOffset] = useState(currentConfig.defaultOffset);
             const [showSmartPdfModal, setShowSmartPdfModal] = useState(false);
             const [showOrigPdfModal, setShowOrigPdfModal] = useState(false);
-            const canvasRef = useRef(null);
-            const renderTaskRef = useRef(null);
+
+            const pdfContainerRef = useRef(null);
+            const canvasLeftRef = useRef(null);
+            const canvasRightRef = useRef(null);
+
+            // iPhone Duo 橫向展開 (>= 900px) 時預設自動開啟雙頁對開靈活支援
+            useEffect(() => {
+                if (vp.width < 640 && pdfDualPage) setPdfDualPage(false);
+            }, [vp.width, pdfDualPage]);
 
             useEffect(() => {
                 setPageOffset(YEAR_CONFIGS[selectedYear]?.defaultOffset ?? 6);
             }, [selectedYear]);
 
-            // 多路徑容錯載入器 (自動支援 ./data, ./data/2027, manifest.json 與 Mac 中文編碼)
             const fetchJsonDbFromServer = useCallback(async (yearStr) => {
                 if (yearStr !== '2027') return;
                 setDbLoading(true);
@@ -1108,9 +1165,7 @@
                             if (res.ok) {
                                 const json = await res.json();
                                 if (String(json?.meta?.year || '2027') === String(yearStr)) {
-                                    base = candidate;
-                                    book = json;
-                                    break;
+                                    base = candidate; book = json; break;
                                 }
                             }
                         } catch {}
@@ -1147,8 +1202,8 @@
                         zodiacs: Object.fromEntries(zodiacEntries.filter(([, v]) => v)),
                         tongsheng: Object.fromEntries(tsEntries)
                     });
-                    setDbSourceLabel(`雲端已連線 (${base})`);
-                } catch (e) {
+                    setDbSourceLabel(`已連線 (${base})`);
+                } catch {
                     setDbSourceLabel('未偵測到雲端數據');
                 } finally {
                     setDbLoading(false);
@@ -1180,8 +1235,9 @@
                         fengShui: map['feng-shui.json'], customs: map['customs.json'], auspiciousDates: map['auspicious-dates.json'],
                         zodiacs, tongsheng
                     });
-                    setDbSourceLabel(`本地已載入 (${Object.keys(map).length} 檔)`);
+                    setDbSourceLabel(`本地 (${Object.keys(map).length} 檔)`);
                     setViewMode('smart');
+                    setMobileDrawerOpen(false);
                 } catch {
                     alert('讀取本地 JSON 資料夾失敗。');
                 } finally {
@@ -1231,6 +1287,7 @@
                         pillarIndex,
                         pillarPage: config.DAY_PILLAR_START_PAGE + (pillarIndex * 2)
                     });
+                    setInspectPillar(dayPillar);
                 } catch {}
             }, [inputData, selectedYear]);
 
@@ -1239,7 +1296,7 @@
                 calculateDestiny();
             }, [selectedYear]);
 
-            const handleCopyShareLink = () => {
+            const handleCopyShareLink = async () => {
                 const url = new URL(window.location.href.split('?')[0]);
                 url.searchParams.set('name', inputData.name || '貴賓');
                 url.searchParams.set('y', inputData.year);
@@ -1248,8 +1305,16 @@
                 url.searchParams.set('h', inputData.hour);
                 url.searchParams.set('g', inputData.gender);
                 url.searchParams.set('target', selectedYear);
-                navigator.clipboard.writeText(url.toString());
-                alert(`✅ 已複製 WhatsApp 專屬智能連結：\n${url.toString()}`);
+                const shareStr = url.toString();
+                // 優先呼叫 iOS / iPhone 原生分享面板 (AirDrop / WhatsApp 一鍵送出)
+                if (navigator.share) {
+                    try {
+                        await navigator.share({ title: `${inputData.name} 的 ${selectedYear} 專屬智能運程`, url: shareStr });
+                        return;
+                    } catch {}
+                }
+                navigator.clipboard.writeText(shareStr);
+                alert(`✅ 已複製 WhatsApp 專屬智能連結：\n${shareStr}`);
             };
 
             const handleExportICS = () => {
@@ -1267,7 +1332,7 @@
                             const nextSolar = solar.next(1);
                             const dtStart = `${sy}${String(sm).padStart(2,'0')}${String(sd).padStart(2,'0')}`;
                             const dtEnd = `${nextSolar.getYear()}${String(nextSolar.getMonth()).padStart(2,'0')}${String(nextSolar.getDay()).padStart(2,'0')}`;
-                            const ratingTag = dpMonth?.rating ? `【${dpMonth.rating}】` : '';
+                            const ratingTag = dpMonth?.rating ? `【${dpMonth.rating === '中吉' ? '空吉' : dpMonth.rating}】` : '';
                             ics += `BEGIN:VEVENT\nDTSTART;VALUE=DATE:${dtStart}\nDTEND;VALUE=DATE:${dtEnd}\nSUMMARY:${ratingTag}農曆${m.lunarMonth}月運程：肖${userDestiny.zodiac} & ${userDestiny.dayPillar}日柱\nDESCRIPTION:肖${userDestiny.zodiac}：${m.theme}\\n${dpMonth ? `${userDestiny.dayPillar}日柱(${dpMonth.rating})：${dpMonth.theme}` : ''}\nEND:VEVENT\n`;
                         });
                     }
@@ -1289,6 +1354,7 @@
                     try {
                         const pdf = await window.pdfjsLib.getDocument(new Uint8Array(buf)).promise;
                         setPdfDoc(pdf); setPageCount(pdf.numPages); setPageNum(1);
+                        setMobileDrawerOpen(false);
                     } catch { alert("PDF 載入失敗"); }
                 };
                 reader.readAsArrayBuffer(file);
@@ -1300,24 +1366,43 @@
                 setPageNum(pdfDoc ? Math.min(Math.max(1, target), pdfDoc.numPages) : Math.max(1, target));
             };
 
+            // 高清 Retina 3x DPR 支援 + 自動適應手機/iPhone Duo 螢幕寬度 + 雙頁書本對開渲染
             useEffect(() => {
                 if (viewMode !== 'pdf' || !pdfDoc) return;
-                if (renderTaskRef.current) renderTaskRef.current.cancel();
                 let cancelled = false;
+                const renderOne = async (pNum, canvasEl, availWidth) => {
+                    if (!canvasEl || pNum < 1 || pNum > pdfDoc.numPages) return;
+                    const page = await pdfDoc.getPage(pNum);
+                    if (cancelled) return;
+                    const baseVp = page.getViewport({ scale: 1 });
+                    const targetCssScale = pdfAutoFit ? Math.max(0.45, Math.min(2.2, availWidth / baseVp.width)) : scale;
+                    // 支援 iPhone Duo 3x Retina 高清像素密度渲染，字體銳利不模糊
+                    const dpr = Math.min(window.devicePixelRatio || 1, 2.5);
+                    const viewport = page.getViewport({ scale: targetCssScale * dpr });
+                    const ctx = canvasEl.getContext('2d', { willReadFrequently: true });
+                    canvasEl.width = viewport.width;
+                    canvasEl.height = viewport.height;
+                    canvasEl.style.width = `${viewport.width / dpr}px`;
+                    canvasEl.style.height = `${viewport.height / dpr}px`;
+                    await page.render({ canvasContext: ctx, viewport }).promise;
+                };
+
                 (async () => {
                     try {
-                        const page = await pdfDoc.getPage(pageNum);
-                        if (cancelled || !canvasRef.current) return;
-                        const viewport = page.getViewport({ scale });
-                        const canvas = canvasRef.current;
-                        const ctx = canvas.getContext('2d', { willReadFrequently: true });
-                        canvas.height = viewport.height; canvas.width = viewport.width;
-                        renderTaskRef.current = page.render({ canvasContext: ctx, viewport });
-                        await renderTaskRef.current.promise;
+                        const containerW = (pdfContainerRef.current?.clientWidth || vp.width) - 24;
+                        if (pdfDualPage && vp.width >= 640) {
+                            const halfW = (containerW - 20) / 2;
+                            await renderOne(pageNum, canvasLeftRef.current, halfW);
+                            if (pageNum + 1 <= pdfDoc.numPages) {
+                                await renderOne(pageNum + 1, canvasRightRef.current, halfW);
+                            }
+                        } else {
+                            await renderOne(pageNum, canvasLeftRef.current, Math.min(containerW, 820));
+                        }
                     } catch {}
                 })();
                 return () => { cancelled = true; };
-            }, [viewMode, pdfDoc, pageNum, scale]);
+            }, [viewMode, pdfDoc, pageNum, scale, pdfAutoFit, pdfDualPage, vp.width]);
 
             const smartProfile = useMemo(() => {
                 if (!jsonDb || !userDestiny || selectedYear !== '2027') return null;
@@ -1331,84 +1416,103 @@
                 return { zData, zStrat, dpData, taiSuiHit, compatRow, birthYearObj, isBirthMonthLucky };
             }, [jsonDb, userDestiny, selectedYear]);
 
+            const TABS = [
+                { id: 'personal', short: '命盤', icon: '🎯', label: '個人命盤總覽' },
+                { id: 'pillars',  short: '日柱', icon: '📜', label: '六十日柱與空吉' },
+                { id: 'monthly',  short: '流月', icon: '📆', label: '十二流月雙軌' },
+                { id: 'fengshui', short: '風水', icon: '🧭', label: '羅盤九宮飛星' },
+                { id: 'dates',    short: '通勝', icon: '📅', label: '擇日 & 354通勝' },
+                { id: 'macro',    short: '大勢', icon: '🌏', label: '八字 & 五行圖' }
+            ];
+
+            // ==================== 渲染各智能分頁 ====================
             const renderSmartContent = () => {
                 if (selectedYear !== '2027' || !jsonDb || !smartProfile) {
                     return (
-                        <div className="max-w-xl mx-auto my-12 bg-white p-8 rounded-2xl border border-amber-200 text-center space-y-4">
+                        <div className="max-w-xl mx-auto my-8 bg-white p-6 sm:p-8 rounded-2xl border border-amber-200 text-center space-y-4">
                             <div className="text-4xl">📚</div>
-                            <h2 className="text-lg font-extrabold">{dbLoading ? '正在載入 2027 結構化數據...' : '尚未載入該年度結構化 JSON'}</h2>
-                            <p className="text-xs text-gray-500">若於本地測試，可點擊左下角「載入本地 JSON 資料夾」；或切換至上方「原版 PDF 電子書」模式。</p>
+                            <h2 className="text-base sm:text-lg font-extrabold">{dbLoading ? '正在載入 2027 結構化數據...' : '尚未載入該年度結構化 JSON'}</h2>
+                            <p className="text-xs text-gray-500 leading-relaxed">若於本地測試，請點左上角「命盤設定」載入本地 JSON 資料夾；或切換至右上角「PDF 電子書」模式。</p>
                         </div>
                     );
                 }
 
                 const { zData, zStrat, dpData, taiSuiHit, compatRow, birthYearObj, isBirthMonthLucky } = smartProfile;
 
+                // 1. 個人命盤總覽
                 if (activeTab === 'personal') {
                     return (
-                        <div className="space-y-6">
-                            {/* 主題英雄大圖橫幅 + 十二生肖 SVG 御守印章插圖 */}
-                            <div className="bg-gradient-to-br from-red-950 via-red-900 to-amber-900 text-white rounded-2xl p-6 md:p-7 shadow-xl chinese-pattern">
-                                <div className="flex flex-col md:flex-row justify-between items-center gap-6">
-                                    <div className="flex-1 space-y-3">
+                        <div className="space-y-4 sm:space-y-6">
+                            {/* 英雄橫幅：針對 382px 外屏緊湊排列、669px/951px 內屏展開橫向對開 */}
+                            <div className="bg-gradient-to-br from-red-950 via-red-900 to-amber-900 text-white rounded-2xl p-4 sm:p-6 shadow-xl chinese-pattern">
+                                <div className="flex flex-col min-[640px]:flex-row justify-between items-center gap-5">
+                                    <div className="flex-1 w-full space-y-3">
                                         <div className="flex flex-wrap items-center gap-2">
-                                            <span className="bg-amber-400 text-red-950 px-3 py-0.5 rounded-full text-xs font-black">
+                                            <span className="bg-amber-400 text-red-950 px-2.5 py-0.5 rounded-full text-xs font-black">
                                                 2027 丁未羊年 • 太歲 {jsonDb.book?.meta?.taiSuiName}
                                             </span>
-                                            <button onClick={handleCopyShareLink} className="bg-white/15 hover:bg-white/25 text-white px-3 py-0.5 rounded-full text-xs font-bold transition">
-                                                🔗 複製專屬分享連結
+                                            <button onClick={handleCopyShareLink} className="bg-white/15 hover:bg-white/25 text-white px-2.5 py-1 rounded-full text-xs font-bold transition">
+                                                🔗 分享連結
                                             </button>
-                                            <button onClick={() => setShowSmartPdfModal(true)} className="bg-amber-300 hover:bg-amber-200 text-red-950 px-3 py-0.5 rounded-full text-xs font-black shadow transition">
-                                                ✨ 匯出智能圖表 PDF
+                                            <button onClick={() => setShowSmartPdfModal(true)} className="bg-amber-300 hover:bg-amber-200 text-red-950 px-2.5 py-1 rounded-full text-xs font-black shadow transition">
+                                                ✨ 智能 PDF
                                             </button>
                                         </div>
-                                        <h1 className="text-2xl md:text-3xl font-black tracking-tight">{userDestiny.name} 的流年命盤智能總覽</h1>
-                                        <p className="text-red-100 text-sm">
-                                            西曆 {inputData.year}年{inputData.month}月{inputData.day}日 • 年柱 <strong>{userDestiny.yearGanZhi}</strong> • 月柱 <strong>{userDestiny.monthGanZhi}</strong> • 日柱 <strong>{userDestiny.dayPillar}</strong>
-                                        </p>
 
-                                        <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 pt-2">
-                                            <div className="bg-black/25 backdrop-blur rounded-xl p-3 border border-white/10">
-                                                <div className="text-[11px] text-red-200">出生日柱 (第 {dpData?.index} 位)</div>
-                                                <div className="text-xl font-black mt-0.5 text-amber-300">{userDestiny.dayPillar}日</div>
-                                                <div className="text-[11px] text-white/90 mt-0.5">{dpData?.slogan}</div>
+                                        <div className="flex items-center justify-between gap-3">
+                                            <div>
+                                                <h1 className="text-xl sm:text-3xl font-black tracking-tight">{userDestiny.name} 的流年命盤</h1>
+                                                <p className="text-red-100 text-xs sm:text-sm mt-0.5">
+                                                    {inputData.year}.{inputData.month}.{inputData.day} • 年柱 <strong>{userDestiny.yearGanZhi}</strong> • 月柱 <strong>{userDestiny.monthGanZhi}</strong>
+                                                </p>
                                             </div>
-                                            <div className="bg-black/25 backdrop-blur rounded-xl p-3 border border-white/10">
-                                                <div className="text-[11px] text-red-200">太歲關係 & 合貴人</div>
-                                                <div className="text-base font-black mt-0.5 text-amber-300">{taiSuiHit ? `⚠️ ${taiSuiHit.relation}` : '✅ 無犯太歲'}</div>
+                                            {/* 在 382px 外屏將印章縮小並排，節省垂直高度 */}
+                                            <div className="min-[640px]:hidden">
+                                                <ZodiacSealIllustration zodiac={userDestiny.zodiac} size={86} />
+                                            </div>
+                                        </div>
+
+                                        <div className="grid grid-cols-2 min-[640px]:grid-cols-3 gap-2.5 pt-1">
+                                            <div onClick={() => setActiveTab('pillars')} className="cursor-pointer bg-black/25 hover:bg-black/35 backdrop-blur rounded-xl p-2.5 sm:p-3 border border-white/15">
+                                                <div className="text-[11px] text-red-200">出生日柱 (點看詳解 ▶)</div>
+                                                <div className="text-lg sm:text-xl font-black mt-0.5 text-amber-300">{userDestiny.dayPillar}日 <span className="text-xs font-normal">#{dpData?.index}</span></div>
+                                                <div className="text-[11px] text-white/90 mt-0.5 line-clamp-1">{dpData?.slogan}</div>
+                                            </div>
+                                            <div className="bg-black/25 backdrop-blur rounded-xl p-2.5 sm:p-3 border border-white/15">
+                                                <div className="text-[11px] text-red-200">太歲 & 貴人配對</div>
+                                                <div className="text-sm sm:text-base font-black mt-0.5 text-amber-300">{taiSuiHit ? `⚠️ ${taiSuiHit.relation}` : '✅ 無犯太歲'}</div>
                                                 {compatRow && (
                                                     <div className="text-[11px] text-red-100 mt-0.5">
                                                         六合:{compatRow.liuHe.zodiac}{compatRow.liuHe.notRecommendedThisYear ? '×' : '✓'} 三合:{compatRow.sanHe.map(s => `${s.zodiac}${s.notRecommendedThisYear ? '×' : '✓'}`).join('/')}
                                                     </div>
                                                 )}
                                             </div>
-                                            <div className="bg-black/25 backdrop-blur rounded-xl p-3 border border-white/10 col-span-2 sm:col-span-1">
-                                                <div className="text-[11px] text-red-200">出生季節氣運</div>
-                                                <div className="text-base font-black mt-0.5">農曆 {userDestiny.birthLunarMonth} 月生</div>
+                                            <div className="bg-black/25 backdrop-blur rounded-xl p-2.5 sm:p-3 border border-white/15 col-span-2 min-[640px]:col-span-1">
+                                                <div className="text-[11px] text-red-200">出生農曆月份氣運</div>
+                                                <div className="text-sm sm:text-base font-black mt-0.5">農曆 {userDestiny.birthLunarMonth} 月生</div>
                                                 <div className="text-[11px] text-amber-200 mt-0.5">{isBirthMonthLucky ? '🌟 日柱今年有利出生月' : '🛡️ 日柱今年宜穩守出生月'}</div>
                                             </div>
                                         </div>
                                     </div>
 
-                                    {/* 右側自動繪製生肖御守大印章 SVG */}
-                                    <ZodiacSealIllustration zodiac={userDestiny.zodiac} slogan={zData?.slogan} size={150} />
+                                    <div className="hidden min-[640px]:block">
+                                        <ZodiacSealIllustration zodiac={userDestiny.zodiac} slogan={zData?.slogan} size={142} />
+                                    </div>
                                 </div>
                             </div>
 
-                            {/* 四大範疇自動計算圓環能量圖 */}
                             <FourAspectsRadarSvg zData={zData} dpData={dpData} taiSuiHit={taiSuiHit} />
-
-                            {/* 全年十二流月走勢折線面積大圖 */}
-                            <MonthlyTrendSvgChart dpMonthly={dpData?.monthly || []} zodiacMonthly={zData?.monthly || []} zodiacName={userDestiny.zodiac} dayPillar={userDestiny.dayPillar} />
+                            <MonthlyTrendSvgChart dpMonthly={dpData?.monthly || []} zodiacName={userDestiny.zodiac} dayPillar={userDestiny.dayPillar} />
 
                             {taiSuiHit && (
-                                <div className="bg-red-50 border-2 border-red-300 rounded-2xl p-5 space-y-3">
-                                    <div className="flex justify-between items-center">
-                                        <h2 className="text-lg font-extrabold text-red-900">⚠️ 2027 犯太歲專屬化解錦囊（肖{userDestiny.zodiac}：{taiSuiHit.relation}）</h2>
+                                <div className="bg-red-50 border-2 border-red-300 rounded-2xl p-4 sm:p-5 space-y-3">
+                                    <div className="flex flex-wrap justify-between items-center gap-2">
+                                        <h2 className="text-base sm:text-lg font-extrabold text-red-900">⚠️ 2027 犯太歲化解錦囊（肖{userDestiny.zodiac}：{taiSuiHit.relation}）</h2>
                                         <PageJumpBadge page={taiSuiHit.printed_page} onJump={jumpToPrintedPage} />
                                     </div>
-                                    <p className="text-sm text-red-950 leading-relaxed">{taiSuiHit.summary}</p>
-                                    <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
+                                    <p className="text-xs sm:text-sm text-red-950 leading-relaxed">{taiSuiHit.summary}</p>
+                                    {/* 在 iPhone Duo 內屏直向 (669px) 自動切換為雙欄 */}
+                                    <div className="grid grid-cols-1 min-[640px]:grid-cols-2 gap-3 duo-book-grid">
                                         {(jsonDb.taiSui?.taiSui?.remedies || []).map((r, i) => (
                                             <div key={i} className="bg-white p-3.5 rounded-xl border border-red-200">
                                                 <div className="font-bold text-sm text-red-800">{r.title}</div>
@@ -1419,57 +1523,57 @@
                                 </div>
                             )}
 
-                            <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-                                <div className="lg:col-span-2 bg-white rounded-2xl p-6 border border-amber-200 shadow-sm space-y-4">
-                                    <div className="flex justify-between items-center border-b pb-3">
-                                        <h2 className="text-lg font-extrabold text-gray-900">🎯 {userDestiny.solarYear} 年出生專屬重點 & 整體總覽</h2>
+                            {/* iPhone Duo 內屏展開 (669px / 951px) 對開雙欄佈局 */}
+                            <div className="grid grid-cols-1 min-[640px]:grid-cols-2 gap-4 sm:gap-6 duo-book-grid">
+                                <div className="bg-white rounded-2xl p-4 sm:p-6 border border-amber-200 shadow-sm space-y-3">
+                                    <div className="flex justify-between items-center border-b pb-2.5">
+                                        <h2 className="text-base sm:text-lg font-extrabold text-gray-900">🎯 {userDestiny.solarYear} 出生年重點 & 總覽</h2>
                                         <PageJumpBadge page={birthYearObj?.printed_page || zData?.printed_pages} onJump={jumpToPrintedPage} />
                                     </div>
                                     {birthYearObj && (
-                                        <div className="bg-amber-50 border border-amber-300 rounded-xl p-4">
-                                            <div className="text-sm font-extrabold text-amber-950">{userDestiny.solarYear} {birthYearObj.ganZhi}年（虛齡 {birthYearObj.nominalAge} 歲）核心主題：</div>
-                                            <div className="text-base font-bold text-red-800 mt-1">{birthYearObj.theme}</div>
+                                        <div className="bg-amber-50 border border-amber-300 rounded-xl p-3.5">
+                                            <div className="text-xs font-extrabold text-amber-950">{userDestiny.solarYear} {birthYearObj.ganZhi}年（虛齡 {birthYearObj.nominalAge} 歲）：</div>
+                                            <div className="text-sm sm:text-base font-bold text-red-800 mt-1">{birthYearObj.theme}</div>
                                         </div>
                                     )}
-                                    <p className="text-sm text-gray-700 leading-relaxed">{zData?.overview_summary}</p>
-                                    <div className="flex flex-wrap gap-2">
-                                        {(zData?.luckyStars || []).map(s => <span key={s} className="text-xs bg-red-100 text-red-800 px-2.5 py-1 rounded-full font-bold">吉星：{s}</span>)}
-                                        {(zData?.unluckyStars || []).map(s => <span key={s} className="text-xs bg-gray-200 text-gray-800 px-2.5 py-1 rounded-full font-bold">凶星：{s}</span>)}
+                                    <p className="text-xs sm:text-sm text-gray-700 leading-relaxed">{zData?.overview_summary}</p>
+                                    <div className="flex flex-wrap gap-1.5 pt-1">
+                                        {(zData?.luckyStars || []).map(s => <span key={s} className="text-xs bg-red-100 text-red-800 px-2.5 py-0.5 rounded-full font-bold">吉星：{s}</span>)}
+                                        {(zData?.unluckyStars || []).map(s => <span key={s} className="text-xs bg-gray-200 text-gray-800 px-2.5 py-0.5 rounded-full font-bold">凶星：{s}</span>)}
                                     </div>
                                 </div>
 
-                                <div className="bg-white rounded-2xl p-6 border border-amber-200 shadow-sm space-y-3">
-                                    <div className="flex justify-between items-center border-b pb-3">
-                                        <h2 className="text-lg font-extrabold text-red-900">✨ 肖{userDestiny.zodiac}開運攻略</h2>
+                                <div className="bg-white rounded-2xl p-4 sm:p-6 border border-amber-200 shadow-sm space-y-2.5">
+                                    <div className="flex justify-between items-center border-b pb-2.5">
+                                        <h2 className="text-base sm:text-lg font-extrabold text-red-900">✨ 肖{userDestiny.zodiac}四大開運攻略</h2>
                                         <PageJumpBadge page={zStrat?.printed_pages} onJump={jumpToPrintedPage} />
                                     </div>
                                     {(zStrat?.items || zData?.strategy || []).map((st, idx) => (
                                         <div key={idx} className="p-3 rounded-xl bg-amber-50/60 border border-amber-100">
-                                            <div className="font-bold text-sm text-red-900">{idx + 1}. {st.title}</div>
+                                            <div className="font-bold text-xs sm:text-sm text-red-900">{idx + 1}. {st.title}</div>
                                             <p className="text-xs text-gray-700 mt-1 leading-relaxed">{st.summary}</p>
                                         </div>
                                     ))}
                                 </div>
                             </div>
 
-                            {/* 四大範疇文字交叉對照 */}
-                            <div className="bg-white rounded-2xl p-6 border border-amber-200 shadow-sm space-y-4">
+                            <div className="bg-white rounded-2xl p-4 sm:p-6 border border-amber-200 shadow-sm space-y-4">
                                 <div className="flex flex-wrap justify-between items-center gap-2 border-b pb-3">
-                                    <h2 className="text-lg font-extrabold text-gray-900">⚖️ 四大範疇「肖{userDestiny.zodiac} × {userDestiny.dayPillar}日柱」雙維度詳解</h2>
+                                    <h2 className="text-base sm:text-lg font-extrabold text-gray-900">⚖️ 四大範疇「肖{userDestiny.zodiac} × {userDestiny.dayPillar}日柱」雙維度詳解</h2>
                                     <div className="flex gap-2">
                                         <PageJumpBadge page={zData?.printed_pages} onJump={jumpToPrintedPage} />
                                         <PageJumpBadge page={dpData?.printed_pages} onJump={jumpToPrintedPage} />
                                     </div>
                                 </div>
-                                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <div className="grid grid-cols-1 min-[640px]:grid-cols-2 gap-4 duo-book-grid">
                                     {[
                                         { key: 'wealth', label: '💰 財運', color: 'border-amber-300 bg-amber-50/30' },
                                         { key: 'career', label: '💼 事業', color: 'border-blue-200 bg-blue-50/30' },
                                         { key: 'love', label: '❤️ 感情 / 姻緣', color: 'border-rose-200 bg-rose-50/30' },
                                         { key: 'health', label: '🌿 健康 / 家宅', color: 'border-emerald-200 bg-emerald-50/30' }
                                     ].map(asp => (
-                                        <div key={asp.key} className={`rounded-xl border p-4 space-y-3 ${asp.color}`}>
-                                            <div className="font-extrabold text-base text-gray-900">{asp.label}</div>
+                                        <div key={asp.key} className={`rounded-xl border p-3.5 sm:p-4 space-y-2.5 ${asp.color}`}>
+                                            <div className="font-extrabold text-sm sm:text-base text-gray-900">{asp.label}</div>
                                             <div className="bg-white p-3 rounded-lg border border-gray-100 text-xs leading-relaxed">
                                                 <div className="font-bold text-red-800 mb-1">【肖{userDestiny.zodiac} 觀點】</div>
                                                 {zData?.aspects_summary?.[asp.key]}
@@ -1486,40 +1590,138 @@
                     );
                 }
 
+                // 2. 新增：📜 六十日柱與「空吉」專頁（完整呈現日柱資訊、有利出生月與 60 甲子切換）
+                if (activeTab === 'pillars') {
+                    const allPillars = jsonDb.dayPillars?.pillars || [];
+                    const targetGz = inspectPillar || userDestiny.dayPillar;
+                    const curPillar = allPillars.find(p => p.ganZhi === targetGz) || dpData;
+                    const isOwnPillar = curPillar?.ganZhi === userDestiny.dayPillar;
+
+                    return (
+                        <div className="space-y-4 sm:space-y-6">
+                            <div className="bg-white rounded-2xl p-4 sm:p-6 border border-purple-200 shadow-sm space-y-4">
+                                <div className="flex flex-wrap justify-between items-center gap-3 border-b pb-3">
+                                    <div>
+                                        <div className="flex items-center gap-2">
+                                            <span className="px-2.5 py-0.5 rounded-full bg-purple-900 text-white text-xs font-extrabold">六十日柱流年專頁</span>
+                                            {isOwnPillar ? (
+                                                <span className="text-xs font-bold text-red-700 bg-red-50 px-2.5 py-0.5 rounded-full border border-red-200">★ 您本人的出生日柱</span>
+                                            ) : (
+                                                <button onClick={() => setInspectPillar(userDestiny.dayPillar)} className="text-xs font-bold text-purple-700 underline">
+                                                    返回我的日柱 ({userDestiny.dayPillar})
+                                                </button>
+                                            )}
+                                        </div>
+                                        <h2 className="text-xl sm:text-2xl font-black text-gray-900 mt-1.5">
+                                            第 {curPillar?.index} 位：{curPillar?.ganZhi}日柱 —「{curPillar?.slogan}」
+                                        </h2>
+                                    </div>
+                                    <div className="flex items-center gap-2">
+                                        <select
+                                            value={curPillar?.ganZhi || ''}
+                                            onChange={e => setInspectPillar(e.target.value)}
+                                            className="border-2 border-purple-300 rounded-xl px-3 py-1.5 text-sm font-extrabold bg-purple-50 text-purple-950"
+                                        >
+                                            {allPillars.map(p => (
+                                                <option key={p.ganZhi} value={p.ganZhi}>
+                                                    #{String(p.index).padStart(2, '0')} {p.ganZhi} {p.ganZhi === userDestiny.dayPillar ? '(本人)' : ''}
+                                                </option>
+                                            ))}
+                                        </select>
+                                        <PageJumpBadge page={curPillar?.printed_pages} onJump={jumpToPrintedPage} />
+                                    </div>
+                                </div>
+
+                                <HeartLegendBar />
+
+                                {/* 有利與需留神出生農曆月份 */}
+                                <div className="grid grid-cols-1 min-[640px]:grid-cols-2 gap-3 duo-book-grid">
+                                    <div className="p-3.5 rounded-xl bg-red-50 border border-red-200 text-xs space-y-1">
+                                        <div className="font-extrabold text-red-900">🌟 此日柱今年較佔優之出生農曆月份：</div>
+                                        <div className="text-sm font-black text-red-700">
+                                            {(curPillar?.luckyBirthMonths || []).map(m => `農曆${m}月${isOwnPillar && m === userDestiny.birthLunarMonth ? '(您)' : ''}`).join('、') || '平均發展'}
+                                        </div>
+                                    </div>
+                                    <div className="p-3.5 rounded-xl bg-gray-100 border border-gray-300 text-xs space-y-1">
+                                        <div className="font-extrabold text-gray-800">🛡️ 此日柱今年宜保守留神之出生農曆月份：</div>
+                                        <div className="text-sm font-black text-gray-700">
+                                            {(curPillar?.cautionBirthMonths || []).map(m => `農曆${m}月${isOwnPillar && m === userDestiny.birthLunarMonth ? '(您)' : ''}`).join('、') || '無特別相沖月'}
+                                        </div>
+                                    </div>
+                                </div>
+
+                                {/* 日柱四大範疇完整卡片 */}
+                                <div className="grid grid-cols-1 min-[640px]:grid-cols-2 gap-3.5 duo-book-grid">
+                                    {[
+                                        { k: 'wealth', t: '💰 日柱財運' },
+                                        { k: 'career', t: '💼 日柱事業' },
+                                        { k: 'love',   t: '❤️ 日柱感情（夫妻宮）' },
+                                        { k: 'health', t: '🌿 日柱健康' }
+                                    ].map(a => (
+                                        <div key={a.k} className="p-4 rounded-xl border border-purple-100 bg-purple-50/30 space-y-1.5">
+                                            <div className="font-extrabold text-sm text-purple-950">{a.t}</div>
+                                            <p className="text-xs text-gray-800 leading-relaxed">{curPillar?.aspects_summary?.[a.k]}</p>
+                                        </div>
+                                    ))}
+                                </div>
+
+                                {/* 日柱專屬 12 流月吉凶評級表 */}
+                                <div className="pt-2 space-y-3">
+                                    <h3 className="text-base font-extrabold text-gray-900">📅 {curPillar?.ganZhi}日柱 十二流月吉凶評級（含紅空心「空吉」）</h3>
+                                    <div className="grid grid-cols-1 min-[640px]:grid-cols-2 lg:grid-cols-3 gap-3 duo-book-grid">
+                                        {(curPillar?.monthly || []).map(m => (
+                                            <div key={m.lunarMonth} className="p-3.5 rounded-xl border border-gray-200 bg-white space-y-1.5">
+                                                <div className="flex justify-between items-center">
+                                                    <span className="font-extrabold text-xs text-purple-950">農曆 {m.lunarMonth} 月</span>
+                                                    <RatingBadge rating={m.rating} showLabel={false} />
+                                                </div>
+                                                <div className="text-[11px] font-mono text-gray-400">{m.solarRange}</div>
+                                                <p className="text-xs text-gray-700 leading-relaxed">{m.theme}</p>
+                                            </div>
+                                        ))}
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    );
+                }
+
+                // 3. 十二流月雙軌評級
                 if (activeTab === 'monthly') {
                     return (
-                        <div className="space-y-6">
-                            <MonthlyTrendSvgChart dpMonthly={dpData?.monthly || []} zodiacMonthly={zData?.monthly || []} zodiacName={userDestiny.zodiac} dayPillar={userDestiny.dayPillar} />
-                            <div className="bg-white rounded-2xl p-6 border border-amber-200 shadow-sm space-y-5">
-                                <div className="flex flex-wrap justify-between items-center gap-3 border-b pb-4">
+                        <div className="space-y-4 sm:space-y-6">
+                            <MonthlyTrendSvgChart dpMonthly={dpData?.monthly || []} zodiacName={userDestiny.zodiac} dayPillar={userDestiny.dayPillar} />
+                            <div className="bg-white rounded-2xl p-4 sm:p-6 border border-amber-200 shadow-sm space-y-4">
+                                <div className="flex flex-wrap justify-between items-center gap-3 border-b pb-3">
                                     <div>
-                                        <h2 className="text-xl font-extrabold text-gray-900">📆 十二流月「肖{userDestiny.zodiac} × {userDestiny.dayPillar}日柱」逐月詳解</h2>
-                                        <p className="text-xs text-gray-500 mt-1">點擊右上角可將 12 個月吉凶評級一鍵寫入 Mac / iPhone 行事曆</p>
+                                        <h2 className="text-lg sm:text-xl font-extrabold text-gray-900">📆 十二流月「肖{userDestiny.zodiac} × {userDestiny.dayPillar}日柱」逐月詳解</h2>
+                                        <p className="text-xs text-gray-500 mt-0.5">一鍵匯入 iPhone / Mac 行事曆，每月初自動提醒當月吉凶評級</p>
                                     </div>
-                                    <button onClick={handleExportICS} className="bg-gray-900 hover:bg-black text-white px-4 py-2 rounded-xl text-xs font-bold shadow">
-                                        📅 匯入 Mac / iPhone 日曆 (.ics)
+                                    <button onClick={handleExportICS} className="bg-gray-900 hover:bg-black text-white px-3.5 py-2 rounded-xl text-xs font-bold shadow">
+                                        📅 匯入 iPhone 日曆 (.ics)
                                     </button>
                                 </div>
-                                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <HeartLegendBar />
+                                <div className="grid grid-cols-1 min-[640px]:grid-cols-2 gap-3.5 duo-book-grid">
                                     {(zData?.monthly || []).map(m => {
                                         const dpM = dpData?.monthly?.find(x => x.lunarMonth === m.lunarMonth);
                                         const mGz = jsonDb.macro?.lichunBazi?.monthlyGanZhi?.find(x => x.lunarMonth === m.lunarMonth);
                                         return (
-                                            <div key={m.lunarMonth} className="border border-gray-200 rounded-xl p-4 hover:border-red-400 transition space-y-2.5">
-                                                <div className="flex justify-between items-center">
-                                                    <div className="flex items-center gap-2">
-                                                        <span className="bg-red-800 text-white text-xs font-extrabold px-2.5 py-1 rounded-lg">
+                                            <div key={m.lunarMonth} className="border border-gray-200 rounded-xl p-3.5 sm:p-4 hover:border-red-400 transition space-y-2">
+                                                <div className="flex justify-between items-center gap-1">
+                                                    <div className="flex items-center gap-1.5 flex-wrap">
+                                                        <span className="bg-red-800 text-white text-xs font-extrabold px-2.5 py-0.5 rounded-lg">
                                                             農曆 {m.lunarMonth} 月 {mGz ? `(${mGz.ganZhi})` : ''}
                                                         </span>
-                                                        <span className="text-xs text-gray-500 font-mono">{m.solarRange}</span>
+                                                        <span className="text-[11px] text-gray-500 font-mono">{m.solarRange}</span>
                                                     </div>
-                                                    <RatingBadge rating={dpM?.rating} />
+                                                    <RatingBadge rating={dpM?.rating} showLabel={false} />
                                                 </div>
-                                                <div className="text-xs bg-red-50/70 p-2.5 rounded-lg border border-red-100">
+                                                <div className="text-xs bg-red-50/70 p-2.5 rounded-lg border border-red-100 leading-relaxed">
                                                     <strong className="text-red-900">肖{userDestiny.zodiac}：</strong>{m.theme}
                                                 </div>
                                                 {dpM && (
-                                                    <div className="text-xs bg-purple-50/70 p-2.5 rounded-lg border border-purple-100">
+                                                    <div className="text-xs bg-purple-50/70 p-2.5 rounded-lg border border-purple-100 leading-relaxed">
                                                         <strong className="text-purple-900">{userDestiny.dayPillar}日柱：</strong>{dpM.theme}
                                                     </div>
                                                 )}
@@ -1533,6 +1735,7 @@
                     );
                 }
 
+                // 4. 羅盤九宮飛星風水
                 if (activeTab === 'fengshui') {
                     const grid9 = jsonDb.fengShui?.directions?.grid || [];
                     const activeCell = grid9.find(g => g.position === selectedDirection) || grid9[4];
@@ -1540,30 +1743,31 @@
                     const wishes = (jsonDb.fengShui?.simpleArrays || []).slice(1);
 
                     return (
-                        <div className="space-y-6">
-                            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6">
-                                <div className="lg:col-span-6 bg-white rounded-2xl p-6 border border-amber-200 shadow-sm">
+                        <div className="space-y-4 sm:space-y-6">
+                            {/* iPhone Duo 內屏展開 (669px/951px) 時左羅盤、右詳解並排 */}
+                            <div className="grid grid-cols-1 min-[660px]:grid-cols-12 gap-4 sm:gap-6 duo-book-grid">
+                                <div className="min-[660px]:col-span-6 bg-white rounded-2xl p-4 sm:p-6 border border-amber-200 shadow-sm">
                                     <div className="flex justify-between items-center mb-3">
                                         <div>
-                                            <h2 className="text-lg font-extrabold text-gray-900">🧭 傳統羅盤式 SVG 九宮飛星大圖</h2>
-                                            <p className="text-xs text-gray-500">點擊羅盤任一宮位，右側即時顯示催旺／化煞擺設</p>
+                                            <h2 className="text-base sm:text-lg font-extrabold text-gray-900">🧭 互動九宮飛星羅盤</h2>
+                                            <p className="text-xs text-gray-500">點擊任一宮位即時查看催旺／化煞擺設</p>
                                         </div>
                                         <PageJumpBadge page={380} onJump={jumpToPrintedPage} />
                                     </div>
                                     <NinePalaceCompassSvg grid={grid9} selectedDirection={selectedDirection} onSelect={setSelectedDirection} />
                                 </div>
 
-                                <div className="lg:col-span-6 bg-white rounded-2xl p-6 border border-amber-200 shadow-sm flex flex-col justify-between">
+                                <div className="min-[660px]:col-span-6 bg-white rounded-2xl p-4 sm:p-6 border border-amber-200 shadow-sm flex flex-col justify-between">
                                     {activeCell && (
-                                        <div className="space-y-4">
+                                        <div className="space-y-3.5">
                                             <div className="flex justify-between items-start border-b pb-3">
                                                 <div>
                                                     <span className="text-xs font-bold px-2.5 py-1 rounded bg-red-800 text-white">{activeCell.position}方位</span>
-                                                    <h3 className="text-2xl font-black text-gray-900 mt-2">{activeCell.starName}（{activeCell.aliases?.join(' / ')}）</h3>
+                                                    <h3 className="text-xl sm:text-2xl font-black text-gray-900 mt-2">{activeCell.starName}（{activeCell.aliases?.join(' / ')}）</h3>
                                                 </div>
                                                 <PageJumpBadge page={activeCell.printed_page} onJump={jumpToPrintedPage} />
                                             </div>
-                                            <p className="text-sm text-gray-700 leading-relaxed">{activeCell.summary}</p>
+                                            <p className="text-xs sm:text-sm text-gray-700 leading-relaxed">{activeCell.summary}</p>
                                             <div className="flex flex-wrap gap-1.5">
                                                 {(activeCell.impacts || []).map(imp => <span key={imp} className="text-xs bg-amber-100 text-amber-900 px-2.5 py-0.5 rounded-full font-bold">{imp}</span>)}
                                             </div>
@@ -1583,20 +1787,20 @@
                                 </div>
                             </div>
 
-                            <div className="bg-white rounded-2xl p-6 border border-amber-200 shadow-sm space-y-4">
+                            <div className="bg-white rounded-2xl p-4 sm:p-6 border border-amber-200 shadow-sm space-y-4">
                                 <div className="flex justify-between items-center border-b pb-3">
-                                    <h2 className="text-lg font-extrabold text-gray-900">🎯 按願望對號入座：簡易風水陣 & 辦公室佈局</h2>
+                                    <h2 className="text-base sm:text-lg font-extrabold text-gray-900">🎯 按願望對號入座：簡易風水陣</h2>
                                     <PageJumpBadge page={[395, 401]} onJump={jumpToPrintedPage} />
                                 </div>
-                                <div className="flex flex-wrap gap-2">
+                                <div className="flex gap-2 overflow-x-auto pb-1 scrollbar-hide">
                                     {['全部', ...wishes.map(w => w.title)].map(t => (
-                                        <button key={t} onClick={() => setSelectedWish(t)} className={`px-3 py-1.5 rounded-full text-xs font-bold ${selectedWish === t ? 'bg-red-800 text-white' : 'bg-gray-100 text-gray-700'}`}>{t}</button>
+                                        <button key={t} onClick={() => setSelectedWish(t)} className={`px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap shrink-0 ${selectedWish === t ? 'bg-red-800 text-white' : 'bg-gray-100 text-gray-700'}`}>{t}</button>
                                     ))}
                                 </div>
-                                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                <div className="grid grid-cols-1 min-[640px]:grid-cols-2 gap-3.5 duo-book-grid">
                                     {wishes.filter(w => selectedWish === '全部' || w.title === selectedWish).map((w, idx) => (
                                         <div key={idx} className="border rounded-xl p-4 bg-amber-50/30 space-y-2">
-                                            <div className="font-extrabold text-red-900">{w.title}</div>
+                                            <div className="font-extrabold text-sm text-red-900">{w.title}</div>
                                             <p className="text-xs text-gray-700 leading-relaxed">{w.summary}</p>
                                             <div className="text-xs font-bold text-gray-900 bg-white p-2.5 rounded-lg border">
                                                 {w.items.map((it, k) => typeof it === 'string' ? <div key={k}>• {it}</div> : <div key={k}>📍 <strong>{it.position}</strong>：{it.items.join('、')}</div>)}
@@ -1609,6 +1813,7 @@
                     );
                 }
 
+                // 5. 智能擇日 & 354 日通勝（手機版自動切換為免橫向捲動卡片，展開版雙欄/表格）
                 if (activeTab === 'dates') {
                     const matters = (jsonDb.auspiciousDates?.items || []).filter(it => it.dates && it.dates.length > 0);
                     const currentMatterObj = matters.find(m => m.matter === selectedMatter) || matters[0];
@@ -1624,24 +1829,24 @@
                     });
 
                     return (
-                        <div className="space-y-6">
-                            <div className="bg-white rounded-2xl p-6 border border-amber-200 shadow-sm space-y-4">
-                                <div className="flex flex-wrap justify-between items-center gap-3 border-b pb-3">
-                                    <h2 className="text-lg font-extrabold text-gray-900">🎊 羊年重要事項吉時吉日（自動比對肖{userDestiny.zodiac}沖煞）</h2>
+                        <div className="space-y-4 sm:space-y-6">
+                            <div className="bg-white rounded-2xl p-4 sm:p-6 border border-amber-200 shadow-sm space-y-4">
+                                <div className="flex flex-wrap justify-between items-center gap-2 border-b pb-3">
+                                    <h2 className="text-base sm:text-lg font-extrabold text-gray-900">🎊 羊年重要吉時吉日（比對肖{userDestiny.zodiac}沖煞）</h2>
                                     <label className="flex items-center gap-2 text-xs font-bold text-red-800 bg-red-50 px-3 py-1.5 rounded-full cursor-pointer">
-                                        <input type="checkbox" className="accent-red-700" checked={hideClashDates} onChange={e => setHideClashDates(e.target.checked)} />
-                                        自動隱藏沖「肖{userDestiny.zodiac}」的日子
+                                        <input type="checkbox" className="accent-red-700 w-4 h-4" checked={hideClashDates} onChange={e => setHideClashDates(e.target.checked)} />
+                                        隱藏沖「肖{userDestiny.zodiac}」吉日
                                     </label>
                                 </div>
-                                <div className="flex flex-wrap gap-2">
+                                <div className="flex gap-2 overflow-x-auto pb-1 scrollbar-hide">
                                     {matters.map(m => (
-                                        <button key={m.matter} onClick={() => setSelectedMatter(m.matter)} className={`px-3.5 py-1.5 rounded-full text-xs font-bold ${selectedMatter === m.matter ? 'bg-red-800 text-white' : 'bg-gray-100 text-gray-700'}`}>
+                                        <button key={m.matter} onClick={() => setSelectedMatter(m.matter)} className={`px-3.5 py-1.5 rounded-full text-xs font-bold whitespace-nowrap shrink-0 ${selectedMatter === m.matter ? 'bg-red-800 text-white' : 'bg-gray-100 text-gray-700'}`}>
                                             {m.matter} ({m.dates.length})
                                         </button>
                                     ))}
                                 </div>
                                 {currentMatterObj && (
-                                    <div className="grid grid-cols-1 md:grid-cols-3 gap-3 max-h-80 overflow-y-auto">
+                                    <div className="grid grid-cols-1 min-[640px]:grid-cols-2 lg:grid-cols-3 gap-3 max-h-80 overflow-y-auto">
                                         {currentMatterObj.dates.filter(d => !hideClashDates || d.clashZodiac !== userDestiny.zodiac).map((d, idx) => {
                                             const isClash = d.clashZodiac === userDestiny.zodiac;
                                             return (
@@ -1662,22 +1867,51 @@
                                 )}
                             </div>
 
-                            <div className="bg-white rounded-2xl p-6 border border-amber-200 shadow-sm space-y-4">
-                                <div className="flex justify-between items-center border-b pb-3">
-                                    <h2 className="text-lg font-extrabold text-gray-900">📅 每日通勝智能檢索</h2>
+                            <div className="bg-white rounded-2xl p-4 sm:p-6 border border-amber-200 shadow-sm space-y-4">
+                                <div className="flex flex-wrap justify-between items-center gap-2 border-b pb-3">
+                                    <h2 className="text-base sm:text-lg font-extrabold text-gray-900">📅 354 日每日通勝智能檢索</h2>
                                     <PageJumpBadge page={[425, 449]} onJump={jumpToPrintedPage} />
                                 </div>
-                                <div className="flex flex-wrap gap-3 items-center">
-                                    <select value={tsMonth} onChange={e => setTsMonth(e.target.value)} className="border rounded-xl px-3 py-2 text-sm font-bold bg-gray-50">
+                                <HeartLegendBar />
+                                <div className="flex flex-wrap gap-2.5 items-center">
+                                    <select value={tsMonth} onChange={e => setTsMonth(e.target.value)} className="border rounded-xl px-3 py-2 font-bold bg-gray-50">
                                         {TONGSHENG_MONTHS_2027.map(m => <option key={m} value={m}>{m}</option>)}
                                     </select>
-                                    <input type="text" placeholder="搜尋宜忌（如：嫁娶、入伙、簽約）..." value={tsKeyword} onChange={e => setTsKeyword(e.target.value)} className="border rounded-xl px-3.5 py-2 text-sm flex-1 min-w-[200px]" />
+                                    <input type="text" placeholder="搜尋宜忌（嫁娶、入伙、簽約）..." value={tsKeyword} onChange={e => setTsKeyword(e.target.value)} className="border rounded-xl px-3.5 py-2 flex-1 min-w-[160px]" />
                                     <label className="flex items-center gap-1.5 text-xs font-bold cursor-pointer">
-                                        <input type="checkbox" className="accent-red-700" checked={tsOnlyLucky} onChange={e => setTsOnlyLucky(e.target.checked)} />
-                                        只看吉／中吉日
+                                        <input type="checkbox" className="accent-red-700 w-4 h-4" checked={tsOnlyLucky} onChange={e => setTsOnlyLucky(e.target.checked)} />
+                                        只看吉／空吉
                                     </label>
                                 </div>
-                                <div className="overflow-x-auto border rounded-xl">
+
+                                {/* 手機與 iPhone Duo 外屏/內屏直向：免橫向滑動高易讀卡片網格 */}
+                                <div className="grid grid-cols-1 min-[640px]:grid-cols-2 gap-3 min-[900px]:hidden duo-book-grid">
+                                    {filteredTs.map(e => {
+                                        const isClash = e.clashZodiac === userDestiny.zodiac;
+                                        return (
+                                            <div key={e.solarDate} className={`p-3.5 rounded-xl border text-xs space-y-1.5 ${isClash ? 'bg-red-50/80 border-red-300' : 'bg-white border-gray-200'}`}>
+                                                <div className="flex justify-between items-center">
+                                                    <div>
+                                                        <span className="font-black text-sm text-gray-900">{e.solarDate} ({e.weekday})</span>
+                                                        <span className="text-gray-500 ml-1.5">{e.lunarDate}</span>
+                                                    </div>
+                                                    <RatingBadge rating={e.rating} showLabel={false} />
+                                                </div>
+                                                <div className="flex justify-between text-[11px] text-gray-600 font-medium">
+                                                    <span>{e.ganZhi} • {e.jianChu}日</span>
+                                                    <span className={isClash ? 'text-red-700 font-extrabold' : ''}>
+                                                        {isClash ? `⚠️ 沖肖${e.clashZodiac}(您)` : `沖${e.clashZodiac}`} • 吉時:{(e.luckyHours || []).join(' ')}
+                                                    </span>
+                                                </div>
+                                                <div className="text-emerald-800 font-bold leading-snug">宜：{(e.yi || []).join('、')}</div>
+                                                <div className="text-gray-500 leading-snug">忌：{(e.ji || []).join('、')}</div>
+                                            </div>
+                                        );
+                                    })}
+                                </div>
+
+                                {/* iPhone Duo 橫向展開 (>=900px) 與桌面端：完整表格 */}
+                                <div className="hidden min-[900px]:block overflow-x-auto border rounded-xl">
                                     <table className="w-full text-left border-collapse text-xs">
                                         <thead className="bg-gray-100 text-gray-700">
                                             <tr><th className="p-3 border-b">西曆/農曆</th><th className="p-3 border-b">干支/建除</th><th className="p-3 border-b text-center">評級</th><th className="p-3 border-b">宜</th><th className="p-3 border-b">忌</th><th className="p-3 border-b">吉時/沖肖</th></tr>
@@ -1689,7 +1923,7 @@
                                                     <tr key={e.solarDate} className={isClash ? 'bg-red-50/70' : 'hover:bg-amber-50/40'}>
                                                         <td className="p-3 font-bold whitespace-nowrap">{e.solarDate} ({e.weekday})<div className="text-gray-500 font-normal">{e.lunarDate}</div></td>
                                                         <td className="p-3 whitespace-nowrap">{e.ganZhi} • {e.jianChu}日</td>
-                                                        <td className="p-3 text-center"><RatingBadge rating={e.rating} /></td>
+                                                        <td className="p-3 text-center"><RatingBadge rating={e.rating} showLabel={false} /></td>
                                                         <td className="p-3 text-emerald-800 font-medium">{(e.yi || []).join('、')}</td>
                                                         <td className="p-3 text-gray-500">{(e.ji || []).join('、')}</td>
                                                         <td className="p-3 whitespace-nowrap">
@@ -1707,19 +1941,20 @@
                     );
                 }
 
+                // 6. 立春八字 & 五行生剋圖
                 if (activeTab === 'macro') {
                     const pillars = jsonDb.macro?.lichunBazi?.pillars || [];
                     return (
-                        <div className="space-y-6">
-                            <div className="bg-white rounded-2xl p-6 border border-amber-200 shadow-sm space-y-4">
+                        <div className="space-y-4 sm:space-y-6">
+                            <div className="bg-white rounded-2xl p-4 sm:p-6 border border-amber-200 shadow-sm space-y-4">
                                 <div className="flex justify-between items-center border-b pb-3">
                                     <div>
-                                        <h2 className="text-lg font-extrabold text-gray-900">🌏 2027 丁未年立春八字命盤圖</h2>
+                                        <h2 className="text-base sm:text-lg font-extrabold text-gray-900">🌏 2027 丁未年立春八字命盤圖</h2>
                                         <p className="text-xs text-gray-500">{jsonDb.macro?.lichunBazi?.summary}</p>
                                     </div>
                                     <PageJumpBadge page={[2, 10]} onJump={jumpToPrintedPage} />
                                 </div>
-                                <div className="grid grid-cols-4 gap-3 max-w-xl mx-auto text-center">
+                                <div className="grid grid-cols-2 min-[520px]:grid-cols-4 gap-2.5 max-w-xl mx-auto text-center">
                                     {pillars.map(p => (
                                         <div key={p.label} className="border-2 border-red-800 rounded-xl overflow-hidden bg-amber-50/40">
                                             <div className="bg-red-800 text-white text-xs font-bold py-1.5">{p.label}（{p.tenGod}）</div>
@@ -1733,20 +1968,17 @@
                                 </div>
                             </div>
 
-                            {/* 五行生剋循環 SVG 主題大圖 + 行業卡片 */}
-                            <div className="bg-white rounded-2xl p-6 border border-amber-200 shadow-sm">
+                            <div className="bg-white rounded-2xl p-4 sm:p-6 border border-amber-200 shadow-sm">
                                 <div className="flex justify-between items-center border-b pb-3 mb-4">
-                                    <h2 className="text-lg font-extrabold text-gray-900">📈 五行生剋能量環與行業走勢大圖</h2>
+                                    <h2 className="text-base sm:text-lg font-extrabold text-gray-900">📈 五行生剋能量環與行業走勢大圖</h2>
                                     <PageJumpBadge page={[12, 13]} onJump={jumpToPrintedPage} />
                                 </div>
-                                <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
-                                    <div className="lg:col-span-5">
-                                        <FiveElementsCycleSvg />
-                                    </div>
-                                    <div className="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                <div className="grid grid-cols-1 min-[660px]:grid-cols-12 gap-5 items-center duo-book-grid">
+                                    <div className="min-[660px]:col-span-5"><FiveElementsCycleSvg /></div>
+                                    <div className="min-[660px]:col-span-7 grid grid-cols-1 min-[560px]:grid-cols-2 gap-3">
                                         {(jsonDb.macro?.fiveElementsIndustries?.elements || []).map(el => (
                                             <div key={el.element} className="border rounded-xl p-3.5 bg-gray-50 space-y-1.5">
-                                                <div className="text-base font-black text-red-900">【屬{el.element}行業】</div>
+                                                <div className="text-sm sm:text-base font-black text-red-900">【屬{el.element}行業】</div>
                                                 <div className="text-xs text-amber-900 font-bold">{(el.industries || []).join('、')}</div>
                                                 <p className="text-xs text-gray-700 leading-relaxed">{el.outlook_summary}</p>
                                             </div>
@@ -1760,7 +1992,7 @@
             };
 
             return (
-                <div className="flex flex-col h-screen overflow-hidden">
+                <div className="flex flex-col h-full overflow-hidden">
                     {showSmartPdfModal && (
                         <SmartJsonPdfModal
                             jsonDb={jsonDb} smartProfile={smartProfile} userDestiny={userDestiny} inputData={inputData}
@@ -1775,38 +2007,77 @@
                         />
                     )}
 
-                    <header className="bg-red-900 text-white h-14 px-4 flex items-center justify-between shadow-md shrink-0 z-30">
-                        <div className="flex items-center gap-3">
-                            <button onClick={() => setMobileDrawerOpen(!mobileDrawerOpen)} className="lg:hidden p-1.5 rounded bg-red-800">☰</button>
-                            <span className="font-extrabold text-base md:text-lg tracking-wide">麥玲玲運程智能系統</span>
-                            <span className="hidden md:inline-block text-xs bg-red-950 text-amber-300 px-2.5 py-0.5 rounded-full font-mono">
-                                {dbLoading ? '載入數據中...' : dbSourceLabel}
-                            </span>
+                    {/* 頂部導航列：適配 iOS 安全區與 iPhone Duo 382px 窄外屏 */}
+                    <header className="bg-red-900 text-white pt-safe shrink-0 z-30 shadow-md">
+                        <div className="h-13 min-h-[52px] px-safe flex items-center justify-between gap-2">
+                            <div className="flex items-center gap-2 min-w-0">
+                                {/* 在 <900px (外屏/一般手機/Duo直向) 顯示命盤抽屜開關 */}
+                                <button
+                                    onClick={() => setMobileDrawerOpen(!mobileDrawerOpen)}
+                                    className="min-[900px]:hidden px-2.5 py-1.5 rounded-lg bg-red-800 hover:bg-red-700 text-xs font-extrabold flex items-center gap-1 shrink-0"
+                                >
+                                    <span>☰</span>
+                                    <span className="hidden min-[400px]:inline">命盤</span>
+                                </button>
+                                <span className="font-extrabold text-sm sm:text-base truncate">麥玲玲運程智能系統</span>
+                                <span className="hidden min-[660px]:inline-block text-[11px] bg-red-950 text-amber-300 px-2.5 py-0.5 rounded-full font-mono shrink-0">
+                                    {dbLoading ? '載入中...' : dbSourceLabel}
+                                </span>
+                            </div>
+
+                            <div className="bg-red-950 p-1 rounded-xl flex text-xs font-bold shrink-0">
+                                <button onClick={() => setViewMode('smart')} className={`px-2.5 sm:px-3 py-1.5 rounded-lg transition ${viewMode === 'smart' ? 'bg-amber-400 text-red-950 shadow' : 'text-red-200'}`}>
+                                    ✨ 智能版
+                                </button>
+                                <button onClick={() => setViewMode('pdf')} className={`px-2.5 sm:px-3 py-1.5 rounded-lg transition ${viewMode === 'pdf' ? 'bg-amber-400 text-red-950 shadow' : 'text-red-200'}`}>
+                                    📖 原書PDF
+                                </button>
+                            </div>
                         </div>
-                        <div className="bg-red-950 p-1 rounded-xl flex text-xs font-bold">
-                            <button onClick={() => setViewMode('smart')} className={`px-3 py-1.5 rounded-lg transition ${viewMode === 'smart' ? 'bg-amber-400 text-red-950 shadow' : 'text-red-200 hover:text-white'}`}>
-                                ✨ 智能圖表儀表板
-                            </button>
-                            <button onClick={() => setViewMode('pdf')} className={`px-3 py-1.5 rounded-lg transition ${viewMode === 'pdf' ? 'bg-amber-400 text-red-950 shadow' : 'text-red-200 hover:text-white'}`}>
-                                📖 原版 PDF 電子書 {pdfDoc ? `(${pageNum}/${pageCount})` : ''}
-                            </button>
-                        </div>
+
+                        {/* 手機與 iPhone Duo 直向 (<900px) 專屬：一鍵快速切換命主與匯出膠囊列 */}
+                        {userDestiny && (
+                            <div className="min-[900px]:hidden bg-red-950/90 px-safe py-1.5 flex items-center justify-between gap-2 text-xs border-t border-red-800/60">
+                                <button onClick={() => setMobileDrawerOpen(true)} className="truncate font-bold text-amber-200 text-left">
+                                    👤 {userDestiny.name}｜肖{userDestiny.zodiac}｜{userDestiny.dayPillar}日 <span className="underline text-white/80 ml-1">修改</span>
+                                </button>
+                                <div className="flex items-center gap-1.5 shrink-0">
+                                    <button onClick={() => setShowSmartPdfModal(true)} className="px-2.5 py-1 rounded-lg bg-amber-400 text-red-950 font-black text-[11px]">
+                                        智能PDF
+                                    </button>
+                                    <button onClick={handleExportICS} className="px-2 py-1 rounded-lg bg-gray-800 text-white font-bold text-[11px]">
+                                        日曆
+                                    </button>
+                                </div>
+                            </div>
+                        )}
                     </header>
 
                     <div className="flex flex-1 overflow-hidden relative">
-                        <aside className={`w-80 bg-white border-r border-gray-200 flex flex-col h-full shrink-0 z-20 ${mobileDrawerOpen ? 'fixed inset-y-14 left-0 shadow-2xl' : 'hidden lg:flex'}`}>
-                            <div className="p-3 bg-red-50 border-b flex gap-2 justify-center">
-                                {['2026', '2027'].map(yr => (
-                                    <button key={yr} onClick={() => setSelectedYear(yr)} className={`px-4 py-1.5 rounded-full text-xs font-extrabold transition ${selectedYear === yr ? 'bg-red-800 text-white shadow' : 'bg-white text-red-800 border border-red-300'}`}>
-                                        {yr === '2027' ? '2027 羊年 (智能+PDF)' : '2026 馬年 (PDF)'}
-                                    </button>
-                                ))}
+                        {/* 手機抽屜半透明背景遮罩 */}
+                        {mobileDrawerOpen && (
+                            <div onClick={() => setMobileDrawerOpen(false)} className="min-[900px]:hidden fixed inset-0 bg-black/50 z-30 backdrop-blur-[1px]" />
+                        )}
+
+                        {/* 左側命盤設定欄：桌面與 iPhone Duo 橫向展開 (>=900px) 常駐顯示；直向與閉合外屏改為滑出式抽屜 */}
+                        <aside className={`w-[300px] max-w-[86vw] bg-white border-r border-gray-200 flex flex-col h-full shrink-0 z-40 transition-transform duration-200 ${
+                            mobileDrawerOpen ? 'fixed inset-y-0 left-0 shadow-2xl translate-x-0 pt-safe' : 'hidden min-[900px]:flex'
+                        }`}>
+                            <div className="p-3 bg-red-50 border-b flex items-center justify-between gap-2">
+                                <div className="flex gap-1.5">
+                                    {['2026', '2027'].map(yr => (
+                                        <button key={yr} onClick={() => setSelectedYear(yr)} className={`px-3 py-1.5 rounded-full text-xs font-extrabold transition ${selectedYear === yr ? 'bg-red-800 text-white shadow' : 'bg-white text-red-800 border border-red-300'}`}>
+                                            {yr === '2027' ? '2027 羊年' : '2026 馬年'}
+                                        </button>
+                                    ))}
+                                </div>
+                                <button onClick={() => setMobileDrawerOpen(false)} className="min-[900px]:hidden px-2.5 py-1 rounded-lg bg-white border text-gray-600 text-xs font-bold">✕ 關閉</button>
                             </div>
 
-                            <div className="p-4 border-b space-y-2.5 bg-white">
+                            <div className="p-3.5 border-b space-y-2.5 bg-white">
                                 <div className="flex gap-2">
-                                    <input type="text" placeholder="姓名" value={inputData.name} onChange={e => setInputData({...inputData, name: e.target.value})} className="flex-1 px-3 py-1.5 border rounded-lg text-sm bg-gray-50" />
-                                    <select value={inputData.gender} onChange={e => setInputData({...inputData, gender: e.target.value})} className="w-16 px-2 py-1.5 border rounded-lg text-sm bg-gray-50">
+                                    <input type="text" placeholder="姓名" value={inputData.name} onChange={e => setInputData({...inputData, name: e.target.value})} className="flex-1 px-3 py-1.5 border rounded-lg bg-gray-50 min-w-0" />
+                                    <select value={inputData.gender} onChange={e => setInputData({...inputData, gender: e.target.value})} className="w-16 px-2 py-1.5 border rounded-lg bg-gray-50">
                                         <option value="M">男</option>
                                         <option value="F">女</option>
                                     </select>
@@ -1819,38 +2090,37 @@
 
                                 {calendarType === 'solar' ? (
                                     <div className="grid grid-cols-3 gap-1.5">
-                                        <input type="number" value={inputData.year} onChange={e => { const nd = {...inputData, year: e.target.value}; setInputData(nd); syncCalendarDisplay(nd.year, nd.month, nd.day, 'solar'); }} className="p-1.5 border rounded-lg text-sm text-center bg-gray-50" />
-                                        <input type="number" value={inputData.month} onChange={e => { const nd = {...inputData, month: e.target.value}; setInputData(nd); syncCalendarDisplay(nd.year, nd.month, nd.day, 'solar'); }} className="p-1.5 border rounded-lg text-sm text-center bg-gray-50" />
-                                        <input type="number" value={inputData.day} onChange={e => { const nd = {...inputData, day: e.target.value}; setInputData(nd); syncCalendarDisplay(nd.year, nd.month, nd.day, 'solar'); }} className="p-1.5 border rounded-lg text-sm text-center bg-gray-50" />
+                                        <input type="number" value={inputData.year} onChange={e => { const nd = {...inputData, year: e.target.value}; setInputData(nd); syncCalendarDisplay(nd.year, nd.month, nd.day, 'solar'); }} className="p-1.5 border rounded-lg text-center bg-gray-50" />
+                                        <input type="number" value={inputData.month} onChange={e => { const nd = {...inputData, month: e.target.value}; setInputData(nd); syncCalendarDisplay(nd.year, nd.month, nd.day, 'solar'); }} className="p-1.5 border rounded-lg text-center bg-gray-50" />
+                                        <input type="number" value={inputData.day} onChange={e => { const nd = {...inputData, day: e.target.value}; setInputData(nd); syncCalendarDisplay(nd.year, nd.month, nd.day, 'solar'); }} className="p-1.5 border rounded-lg text-center bg-gray-50" />
                                     </div>
                                 ) : (
                                     <div className="grid grid-cols-3 gap-1.5">
-                                        <input type="number" value={lunarInput.year} onChange={e => { const nl = {...lunarInput, year: e.target.value}; setLunarInput(nl); syncCalendarDisplay(nl.year, nl.month, nl.day, 'lunar'); }} className="p-1.5 border rounded-lg text-sm text-center bg-gray-50" />
-                                        <input type="number" value={lunarInput.month} onChange={e => { const nl = {...lunarInput, month: e.target.value}; setLunarInput(nl); syncCalendarDisplay(nl.year, nl.month, nl.day, 'lunar'); }} className="p-1.5 border rounded-lg text-sm text-center bg-gray-50" />
-                                        <input type="number" value={lunarInput.day} onChange={e => { const nl = {...lunarInput, day: e.target.value}; setLunarInput(nl); syncCalendarDisplay(nl.year, nl.month, nl.day, 'lunar'); }} className="p-1.5 border rounded-lg text-sm text-center bg-gray-50" />
+                                        <input type="number" value={lunarInput.year} onChange={e => { const nl = {...lunarInput, year: e.target.value}; setLunarInput(nl); syncCalendarDisplay(nl.year, nl.month, nl.day, 'lunar'); }} className="p-1.5 border rounded-lg text-center bg-gray-50" />
+                                        <input type="number" value={lunarInput.month} onChange={e => { const nl = {...lunarInput, month: e.target.value}; setLunarInput(nl); syncCalendarDisplay(nl.year, nl.month, nl.day, 'lunar'); }} className="p-1.5 border rounded-lg text-center bg-gray-50" />
+                                        <input type="number" value={lunarInput.day} onChange={e => { const nl = {...lunarInput, day: e.target.value}; setLunarInput(nl); syncCalendarDisplay(nl.year, nl.month, nl.day, 'lunar'); }} className="p-1.5 border rounded-lg text-center bg-gray-50" />
                                     </div>
                                 )}
 
                                 <div className="text-[11px] text-center py-1 px-2 bg-amber-50 text-amber-900 rounded font-bold">{displayDateInfo}</div>
 
-                                <button onClick={() => { calculateDestiny(); setMobileDrawerOpen(false); }} className="w-full bg-red-800 hover:bg-red-900 text-white py-2 rounded-xl text-sm font-extrabold shadow transition">
+                                <button onClick={() => { calculateDestiny(); setMobileDrawerOpen(false); }} className="w-full bg-red-800 hover:bg-red-900 text-white py-2.5 rounded-xl text-sm font-extrabold shadow transition">
                                     🔍 立即排盤 / 更新圖表
                                 </button>
                             </div>
 
-                            {/* 雙軌 PDF 匯出與日曆區 */}
                             <div className="flex-1 overflow-y-auto p-3 space-y-2 bg-gray-50 scrollbar-hide">
                                 <button
-                                    onClick={() => setShowSmartPdfModal(true)}
+                                    onClick={() => { setShowSmartPdfModal(true); setMobileDrawerOpen(false); }}
                                     disabled={!jsonDb || selectedYear !== '2027'}
-                                    className="w-full bg-gradient-to-r from-amber-500 to-amber-600 hover:from-amber-600 hover:to-amber-700 text-white py-2.5 px-3 rounded-xl text-xs font-black shadow flex items-center justify-center gap-1.5 disabled:opacity-40"
+                                    className="w-full bg-gradient-to-r from-amber-500 to-amber-600 text-white py-2.5 px-3 rounded-xl text-xs font-black shadow flex items-center justify-center gap-1.5 disabled:opacity-40"
                                 >
-                                    ✨ 匯出智能圖表 PDF (免上傳原書)
+                                    ✨ 匯出智能圖表 PDF (免原書)
                                 </button>
-                                <button onClick={() => setShowOrigPdfModal(true)} className="w-full bg-red-700 hover:bg-red-800 text-white py-2 px-3 rounded-xl text-xs font-extrabold shadow flex items-center justify-center gap-1.5">
+                                <button onClick={() => { setShowOrigPdfModal(true); setMobileDrawerOpen(false); }} className="w-full bg-red-700 hover:bg-red-800 text-white py-2 px-3 rounded-xl text-xs font-extrabold shadow">
                                     📥 匯出原版截頁互動 PDF
                                 </button>
-                                <button onClick={handleExportICS} className="w-full bg-gray-800 hover:bg-black text-white py-2 px-3 rounded-xl text-xs font-extrabold shadow flex items-center justify-center gap-1.5">
+                                <button onClick={handleExportICS} className="w-full bg-gray-800 hover:bg-black text-white py-2 px-3 rounded-xl text-xs font-extrabold shadow">
                                     📅 匯出流月評級至日曆 (.ics)
                                 </button>
 
@@ -1866,7 +2136,7 @@
                                             { label: `九宮飛星與風水陣`, p: selectedYear === '2027' ? 379 : 376 },
                                             { label: `吉時吉日與每日通勝`, p: selectedYear === '2027' ? 413 : 422 }
                                         ].map((nav, i) => (
-                                            <button key={i} onClick={() => { jumpToPrintedPage(nav.p); setMobileDrawerOpen(false); }} className="w-full text-left px-3 py-1.5 rounded-lg text-xs font-medium text-gray-700 hover:bg-red-100 hover:text-red-900 flex justify-between items-center">
+                                            <button key={i} onClick={() => { jumpToPrintedPage(nav.p); setMobileDrawerOpen(false); }} className="w-full text-left px-3 py-2 rounded-lg text-xs font-medium text-gray-700 hover:bg-red-100 hover:text-red-900 flex justify-between items-center">
                                                 <span>{nav.label}</span>
                                                 <span className="font-mono text-[11px] bg-white px-1.5 py-0.5 rounded border">P.{nav.p}</span>
                                             </button>
@@ -1875,15 +2145,15 @@
                                 )}
                             </div>
 
-                            <div className="p-3 border-t bg-white space-y-2 shrink-0">
+                            <div className="p-3 border-t bg-white space-y-2 shrink-0 pb-safe">
                                 <label className="cursor-pointer block">
-                                    <span className="bg-amber-100 hover:bg-amber-200 text-amber-950 py-1.5 px-3 rounded-lg text-xs block w-full text-center font-extrabold border border-amber-300">
+                                    <span className="bg-amber-100 hover:bg-amber-200 text-amber-950 py-2 px-3 rounded-lg text-xs block w-full text-center font-extrabold border border-amber-300">
                                         📂 載入本地 JSON 資料夾
                                     </span>
                                     <input type="file" webkitdirectory="true" directory="true" multiple className="hidden" onChange={handleLocalFolderLoad} />
                                 </label>
                                 <label className="cursor-pointer block">
-                                    <span className="bg-gray-100 hover:bg-gray-200 text-gray-800 py-1.5 px-3 rounded-lg text-xs block w-full text-center font-bold border border-gray-300">
+                                    <span className="bg-gray-100 hover:bg-gray-200 text-gray-800 py-2 px-3 rounded-lg text-xs block w-full text-center font-bold border border-gray-300">
                                         {pdfDoc ? "✅ 已載入原版 PDF (更換)" : "📁 上傳原版 PDF 電子書"}
                                     </span>
                                     <input type="file" accept=".pdf" className="hidden" onChange={handlePdfUpload} />
@@ -1891,53 +2161,120 @@
                             </div>
                         </aside>
 
-                        <main className="flex-1 flex flex-col h-full overflow-hidden">
+                        {/* 右側主舞台 */}
+                        <main className="flex-1 flex flex-col h-full overflow-hidden min-w-0">
                             {viewMode === 'smart' ? (
                                 <>
-                                    <div className="bg-white border-b px-4 py-2 flex gap-2 overflow-x-auto shrink-0">
-                                        {[
-                                            { id: 'personal', label: '🎯 個人命盤與走勢大圖' },
-                                            { id: 'monthly', label: '📆 十二流月雙軌評級' },
-                                            { id: 'fengshui', label: '🧭 羅盤九宮飛星風水' },
-                                            { id: 'dates', label: '📅 智能擇日 & 354日通勝' },
-                                            { id: 'macro', label: '🌏 立春八字 & 五行生剋圖' }
-                                        ].map(tab => (
-                                            <button key={tab.id} onClick={() => setActiveTab(tab.id)} className={`px-4 py-2 rounded-xl text-xs md:text-sm font-extrabold whitespace-nowrap transition ${activeTab === tab.id ? 'bg-red-800 text-white shadow' : 'bg-gray-100 text-gray-700 hover:bg-gray-200'}`}>
-                                                {tab.label}
+                                    {/* 頂部橫向 Tab 列：在 >=640px (iPhone Duo 內屏直向/橫向 & 桌面) 顯示 */}
+                                    <div className="hidden min-[640px]:flex bg-white border-b px-4 py-2 gap-2 overflow-x-auto shrink-0 scrollbar-hide">
+                                        {TABS.map(tab => (
+                                            <button
+                                                key={tab.id}
+                                                onClick={() => setActiveTab(tab.id)}
+                                                className={`px-3.5 py-2 rounded-xl text-xs md:text-sm font-extrabold whitespace-nowrap transition ${
+                                                    activeTab === tab.id ? 'bg-red-800 text-white shadow' : 'bg-gray-100 text-gray-700 hover:bg-gray-200'
+                                                }`}
+                                            >
+                                                {tab.icon} {tab.label}
                                             </button>
                                         ))}
                                     </div>
-                                    <div className="flex-1 overflow-y-auto p-4 md:p-6">
-                                        <div className="max-w-6xl mx-auto pb-12">{renderSmartContent()}</div>
+
+                                    <div className="flex-1 overflow-y-auto px-safe py-3 sm:p-6">
+                                        <div className="max-w-6xl mx-auto pb-8">{renderSmartContent()}</div>
                                     </div>
+
+                                    {/* 底部原生 App 導航列：專為一般手機與 iPhone Duo 382px 外屏單手大拇指操作設計 */}
+                                    <nav className="min-[640px]:hidden bg-white border-t border-gray-200 pb-safe shrink-0 z-20 shadow-[0_-2px_10px_rgba(0,0,0,0.05)]">
+                                        <div className="grid grid-cols-6 px-1 pt-1">
+                                            {TABS.map(tab => {
+                                                const active = activeTab === tab.id;
+                                                return (
+                                                    <button
+                                                        key={tab.id}
+                                                        onClick={() => setActiveTab(tab.id)}
+                                                        className={`flex flex-col items-center justify-center py-1.5 rounded-lg transition ${
+                                                            active ? 'text-red-800 font-black bg-red-50' : 'text-gray-500 font-medium'
+                                                        }`}
+                                                    >
+                                                        <span className="text-base leading-none">{tab.icon}</span>
+                                                        <span className="text-[10.5px] mt-1">{tab.short}</span>
+                                                    </button>
+                                                );
+                                            })}
+                                        </div>
+                                    </nav>
                                 </>
                             ) : (
+                                /* 原版 PDF 閱讀器：支援自動適應手機寬度 + iPhone Duo 內屏雙頁書本對開模式 */
                                 <div className="flex-1 flex flex-col bg-[#525659] overflow-hidden">
-                                    <div className="bg-gray-900 text-white px-4 py-2 flex flex-wrap items-center justify-between gap-2 text-xs shrink-0">
-                                        <div className="flex items-center gap-2">
-                                            <button onClick={() => setPageNum(p => Math.max(1, p - 1))} disabled={!pdfDoc || pageNum <= 1} className="px-3 py-1 bg-gray-700 rounded disabled:opacity-30 font-bold">◀ 上一頁</button>
-                                            <span className="font-mono">PDF 第 {pageNum} / {pageCount || 0} 頁（原書約 P.{Math.max(1, pageNum - parseInt(pageOffset || 0))}）</span>
-                                            <button onClick={() => setPageNum(p => Math.min(pageCount, p + 1))} disabled={!pdfDoc || pageNum >= pageCount} className="px-3 py-1 bg-gray-700 rounded disabled:opacity-30 font-bold">下一頁 ▶</button>
+                                    <div className="bg-gray-900 text-white px-safe py-2 flex flex-wrap items-center justify-between gap-2 text-xs shrink-0">
+                                        <div className="flex items-center gap-1.5">
+                                            <button
+                                                onClick={() => setPageNum(p => Math.max(1, p - (pdfDualPage && vp.width >= 640 ? 2 : 1)))}
+                                                disabled={!pdfDoc || pageNum <= 1}
+                                                className="px-2.5 py-1.5 bg-gray-700 rounded-lg disabled:opacity-30 font-bold"
+                                            >
+                                                ◀
+                                            </button>
+                                            <span className="font-mono text-[11px] sm:text-xs">
+                                                {pageNum}{pdfDualPage && vp.width >= 640 && pageNum + 1 <= pageCount ? `-${pageNum + 1}` : ''} / {pageCount || 0}
+                                                <span className="hidden sm:inline text-amber-300 ml-1">（原書 P.{Math.max(1, pageNum - parseInt(pageOffset || 0))}）</span>
+                                            </span>
+                                            <button
+                                                onClick={() => setPageNum(p => Math.min(pageCount, p + (pdfDualPage && vp.width >= 640 ? 2 : 1)))}
+                                                disabled={!pdfDoc || pageNum >= pageCount}
+                                                className="px-2.5 py-1.5 bg-gray-700 rounded-lg disabled:opacity-30 font-bold"
+                                            >
+                                                ▶
+                                            </button>
                                         </div>
-                                        <div className="flex items-center gap-3">
-                                            <div className="flex items-center gap-1">
+
+                                        <div className="flex items-center gap-2">
+                                            {/* iPhone Duo 內屏 (>=640px) 專屬：一鍵切換「雙頁書本對開」 */}
+                                            {vp.width >= 640 && (
+                                                <button
+                                                    onClick={() => setPdfDualPage(d => !d)}
+                                                    className={`px-2.5 py-1 rounded-lg font-bold transition ${pdfDualPage ? 'bg-amber-400 text-red-950' : 'bg-gray-700 text-gray-200'}`}
+                                                >
+                                                    📖 {pdfDualPage ? '雙頁書本' : '單頁'}
+                                                </button>
+                                            )}
+                                            <button
+                                                onClick={() => setPdfAutoFit(f => !f)}
+                                                className={`px-2.5 py-1 rounded-lg font-bold ${pdfAutoFit ? 'bg-emerald-600 text-white' : 'bg-gray-700 text-gray-200'}`}
+                                            >
+                                                {pdfAutoFit ? '適應螢幕' : `${Math.round(scale * 100)}%`}
+                                            </button>
+                                            {!pdfAutoFit && (
+                                                <div className="flex items-center gap-1">
+                                                    <button onClick={() => setScale(s => Math.max(0.5, s - 0.2))} className="px-2 py-1 bg-gray-700 rounded">-</button>
+                                                    <button onClick={() => setScale(s => Math.min(2.5, s + 0.2))} className="px-2 py-1 bg-gray-700 rounded">+</button>
+                                                </div>
+                                            )}
+                                            <div className="hidden sm:flex items-center gap-1">
                                                 <span>校正:</span>
-                                                <input type="number" value={pageOffset} onChange={e => setPageOffset(e.target.value)} className="w-12 text-black text-center rounded px-1 py-0.5 font-bold" />
-                                            </div>
-                                            <div className="flex items-center gap-1">
-                                                <button onClick={() => setScale(s => Math.max(0.6, s - 0.2))} className="px-2 py-0.5 bg-gray-700 rounded">-</button>
-                                                <span>{Math.round(scale * 100)}%</span>
-                                                <button onClick={() => setScale(s => Math.min(2.5, s + 0.2))} className="px-2 py-0.5 bg-gray-700 rounded">+</button>
+                                                <input type="number" value={pageOffset} onChange={e => setPageOffset(e.target.value)} className="w-11 text-black text-center rounded px-1 py-0.5 font-bold" />
                                             </div>
                                         </div>
                                     </div>
-                                    <div className="flex-1 overflow-auto flex justify-center p-4 md:p-8">
+
+                                    <div ref={pdfContainerRef} className="flex-1 overflow-auto flex justify-center items-start p-3 sm:p-6 pb-safe">
                                         {pdfDoc ? (
-                                            <canvas ref={canvasRef} className="shadow-2xl bg-white max-w-full h-auto" />
+                                            <div className={`flex items-start justify-center ${pdfDualPage && vp.width >= 640 ? 'gap-4' : ''}`}>
+                                                <canvas ref={canvasLeftRef} className="shadow-2xl bg-white rounded-sm" />
+                                                {pdfDualPage && vp.width >= 640 && pageNum + 1 <= pageCount && (
+                                                    <canvas ref={canvasRightRef} className="shadow-2xl bg-white rounded-sm" />
+                                                )}
+                                            </div>
                                         ) : (
-                                            <div className="flex flex-col items-center justify-center text-gray-200 space-y-3">
+                                            <div className="flex flex-col items-center justify-center h-full text-gray-200 space-y-3 text-center px-4">
                                                 <div className="text-5xl">📄</div>
-                                                <div className="text-base font-bold">請從左下角上傳「{currentConfig.pdfName}」</div>
+                                                <div className="text-sm sm:text-base font-bold">尚未載入原版 PDF 電子書</div>
+                                                <label className="cursor-pointer px-5 py-2.5 rounded-xl bg-amber-400 text-red-950 font-black text-xs shadow-lg">
+                                                    📁 立即選取 PDF 檔案
+                                                    <input type="file" accept=".pdf" className="hidden" onChange={handlePdfUpload} />
+                                                </label>
                                             </div>
                                         )}
                                     </div>
