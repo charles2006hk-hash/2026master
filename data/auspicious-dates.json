@@ -1,0 +1,1309 @@
+{
+  "section": "羊年吉時吉日",
+  "printed_pages": [
+    413,
+    424
+  ],
+  "pdf_pages": [
+    419,
+    430
+  ],
+  "notes": [
+    "printed413（pdf419）為章節封面頁。",
+    "酬神次選續於printed415右欄；拜太歲次選續於printed417右欄，已歸入相應事項。"
+  ],
+  "items": [
+    {
+      "matter": "大掃除",
+      "summary": "年尾大掃除吉日，分首選與次選，列吉時及沖生肖。農曆十二月為羊年正月前一個月（丙午年臘月），西曆為2027年1月下旬至2月初。",
+      "dates": [
+        {
+          "solarDate": "2027-01-26",
+          "lunarDate": "農曆十二月十九",
+          "note": "首選；吉時：午時（早上十一時至下午一時）；沖生肖：豬",
+          "choice": "首選",
+          "luckyHours": [
+            "午時"
+          ],
+          "clashZodiac": "豬"
+        },
+        {
+          "solarDate": "2027-01-30",
+          "lunarDate": "農曆十二月廿三",
+          "note": "首選；吉時：巳時（早上九時至十一時）、午時（早上十一時至下午一時）；沖生肖：兔",
+          "choice": "首選",
+          "luckyHours": [
+            "巳時",
+            "午時"
+          ],
+          "clashZodiac": "兔"
+        },
+        {
+          "solarDate": "2027-02-01",
+          "lunarDate": "農曆十二月廿五",
+          "note": "次選；吉時：午時（早上十一時至下午一時）；沖生肖：蛇",
+          "choice": "次選",
+          "luckyHours": [
+            "午時"
+          ],
+          "clashZodiac": "蛇"
+        }
+      ],
+      "printed_pages": [
+        414,
+        414
+      ],
+      "pdf_pages": [
+        420,
+        420
+      ]
+    },
+    {
+      "matter": "酬神",
+      "summary": "年尾酬神吉日，分首選與次選，列吉時及沖生肖；首選在printed414，次選續於printed415右欄。",
+      "dates": [
+        {
+          "solarDate": "2027-01-29",
+          "lunarDate": "農曆十二月廿二",
+          "note": "首選；吉時：辰時（早上七時至九時）、巳時（早上九時至十一時）、午時（早上十一時至下午一時）；沖生肖：虎",
+          "choice": "首選",
+          "luckyHours": [
+            "辰時",
+            "巳時",
+            "午時"
+          ],
+          "clashZodiac": "虎"
+        },
+        {
+          "solarDate": "2027-01-30",
+          "lunarDate": "農曆十二月廿三",
+          "note": "首選；吉時：辰時（早上七時至九時）、巳時（早上九時至十一時）、午時（早上十一時至下午一時）；沖生肖：兔",
+          "choice": "首選",
+          "luckyHours": [
+            "辰時",
+            "巳時",
+            "午時"
+          ],
+          "clashZodiac": "兔"
+        },
+        {
+          "solarDate": "2027-01-24",
+          "lunarDate": "農曆十二月十七",
+          "note": "次選；吉時：辰時（早上七時至九時）、巳時（早上九時至十一時）、午時（早上十一時至下午一時）；沖生肖：雞",
+          "choice": "次選",
+          "luckyHours": [
+            "辰時",
+            "巳時",
+            "午時"
+          ],
+          "clashZodiac": "雞"
+        },
+        {
+          "solarDate": "2027-01-26",
+          "lunarDate": "農曆十二月十九",
+          "note": "次選；吉時：辰時（早上七時至九時）、午時（早上十一時至下午一時）；沖生肖：豬",
+          "choice": "次選",
+          "luckyHours": [
+            "辰時",
+            "午時"
+          ],
+          "clashZodiac": "豬"
+        }
+      ],
+      "printed_pages": [
+        414,
+        415
+      ],
+      "pdf_pages": [
+        420,
+        421
+      ]
+    },
+    {
+      "matter": "上頭炷香及拜神",
+      "summary": "年初一財神、貴神同在正西方，福門在正南方；財神掌管天下錢財，貴神象徵貴人扶持，福門代表納福迎祥，拜神時可向此兩方位誠心參拜，祈求全年家宅平安、大吉大利。原書未列沖生肖。",
+      "dates": [
+        {
+          "solarDate": "2027-02-06",
+          "lunarDate": "農曆正月初一",
+          "note": "吉時：子時（晚上十一時至凌晨一時）、寅時（凌晨三時至五時）、卯時（早上五時至七時）；財神及貴神方位：正西方；福門方位：正南方",
+          "luckyHours": [
+            "子時",
+            "寅時",
+            "卯時"
+          ]
+        }
+      ],
+      "printed_pages": [
+        415,
+        415
+      ],
+      "pdf_pages": [
+        421,
+        421
+      ]
+    },
+    {
+      "matter": "行大運",
+      "summary": "年初一行大運是迎接新一年開始，踏出家門後應先向有利方向走一圈，對整年運勢有提升作用；羊年年初一有利方向為正西方（財神及貴神）以及正南方（福門），可招財納福。原書未列沖生肖。",
+      "dates": [
+        {
+          "solarDate": "2027-02-06",
+          "lunarDate": "農曆正月初一",
+          "note": "吉時：卯時（早上五時至七時）、午時（早上十一時至下午一時）、未時（下午一時至三時）；有利方向：正西方（財神及貴神）、正南方（福門）",
+          "luckyHours": [
+            "卯時",
+            "午時",
+            "未時"
+          ]
+        }
+      ],
+      "printed_pages": [
+        415,
+        415
+      ],
+      "pdf_pages": [
+        421,
+        421
+      ]
+    },
+    {
+      "matter": "開年拜神",
+      "summary": "開年拜神吉日及吉時；原書未列沖生肖。",
+      "dates": [
+        {
+          "solarDate": "2027-02-07",
+          "lunarDate": "農曆正月初二",
+          "note": "吉時：寅時（凌晨三時至五時）、辰時（早上七時至九時）、巳時（早上九時至十一時）、午時（早上十一時至下午一時）、未時（下午一時至三時）",
+          "luckyHours": [
+            "寅時",
+            "辰時",
+            "巳時",
+            "午時",
+            "未時"
+          ]
+        }
+      ],
+      "printed_pages": [
+        416,
+        416
+      ],
+      "pdf_pages": [
+        422,
+        422
+      ]
+    },
+    {
+      "matter": "拜太歲",
+      "summary": "拜太歲吉日分首選與次選，列吉時及沖生肖；首選在printed416，次選續於printed417右欄。",
+      "dates": [
+        {
+          "solarDate": "2027-02-08",
+          "lunarDate": "農曆正月初三",
+          "note": "首選；吉時：巳時（早上九時至十一時）、午時（早上十一時至下午一時）、未時（下午一時至三時）；沖生肖：鼠",
+          "choice": "首選",
+          "luckyHours": [
+            "巳時",
+            "午時",
+            "未時"
+          ],
+          "clashZodiac": "鼠"
+        },
+        {
+          "solarDate": "2027-02-12",
+          "lunarDate": "農曆正月初七",
+          "note": "首選；吉時：巳時（早上九時至十一時）、午時（早上十一時至下午一時）、未時（下午一時至三時）；沖生肖：龍",
+          "choice": "首選",
+          "luckyHours": [
+            "巳時",
+            "午時",
+            "未時"
+          ],
+          "clashZodiac": "龍"
+        },
+        {
+          "solarDate": "2027-02-20",
+          "lunarDate": "農曆正月十五",
+          "note": "首選；吉時：辰時（早上七時至九時）、巳時（早上九時至十一時）、午時（早上十一時至下午一時）、未時（下午一時至三時）；沖生肖：鼠",
+          "choice": "首選",
+          "luckyHours": [
+            "辰時",
+            "巳時",
+            "午時",
+            "未時"
+          ],
+          "clashZodiac": "鼠"
+        },
+        {
+          "solarDate": "2027-02-17",
+          "lunarDate": "農曆正月十二",
+          "note": "次選；吉時：辰時（早上七時至九時）、巳時（早上九時至十一時）、午時（早上十一時至下午一時）、未時（下午一時至三時）；沖生肖：雞",
+          "choice": "次選",
+          "luckyHours": [
+            "辰時",
+            "巳時",
+            "午時",
+            "未時"
+          ],
+          "clashZodiac": "雞"
+        }
+      ],
+      "printed_pages": [
+        416,
+        417
+      ],
+      "pdf_pages": [
+        422,
+        423
+      ]
+    },
+    {
+      "matter": "開市",
+      "summary": "開市吉日分首選與次選，列吉時及沖生肖。",
+      "dates": [
+        {
+          "solarDate": "2027-02-12",
+          "lunarDate": "農曆正月初七",
+          "note": "首選；吉時：巳時（早上九時至十一時）、午時（早上十一時至下午一時）、未時（下午一時至三時）；沖生肖：龍",
+          "choice": "首選",
+          "luckyHours": [
+            "巳時",
+            "午時",
+            "未時"
+          ],
+          "clashZodiac": "龍"
+        },
+        {
+          "solarDate": "2027-02-14",
+          "lunarDate": "農曆正月初九",
+          "note": "首選；吉時：巳時（早上九時至十一時）、未時（下午一時至三時）；沖生肖：馬",
+          "choice": "首選",
+          "luckyHours": [
+            "巳時",
+            "未時"
+          ],
+          "clashZodiac": "馬"
+        },
+        {
+          "solarDate": "2027-02-17",
+          "lunarDate": "農曆正月十二",
+          "note": "首選；吉時：巳時（早上九時至十一時）、午時（早上十一時至下午一時）、未時（下午一時至三時）；沖生肖：雞",
+          "choice": "首選",
+          "luckyHours": [
+            "巳時",
+            "午時",
+            "未時"
+          ],
+          "clashZodiac": "雞"
+        },
+        {
+          "solarDate": "2027-02-11",
+          "lunarDate": "農曆正月初六",
+          "note": "次選；吉時：巳時（早上九時至十一時）、午時（早上十一時至下午一時）、未時（下午一時至三時）；沖生肖：兔",
+          "choice": "次選",
+          "luckyHours": [
+            "巳時",
+            "午時",
+            "未時"
+          ],
+          "clashZodiac": "兔"
+        }
+      ],
+      "printed_pages": [
+        417,
+        417
+      ],
+      "pdf_pages": [
+        423,
+        423
+      ]
+    },
+    {
+      "matter": "嫁娶吉日",
+      "summary": "按農曆月份（正月至十二月）逐月列嫁娶吉日，每日列西曆日期、星期及沖生肖；原書未列吉時。全年共98日，逐日事實見dates，每條附printed_page/pdf_page。",
+      "dates": [
+        {
+          "solarDate": "2027-02-08",
+          "lunarDate": "農曆正月初三",
+          "note": "星期一；沖生肖：鼠",
+          "weekday": "一",
+          "clashZodiac": "鼠",
+          "printed_page": 418,
+          "pdf_page": 424
+        },
+        {
+          "solarDate": "2027-02-17",
+          "lunarDate": "農曆正月十二",
+          "note": "星期三；沖生肖：雞",
+          "weekday": "三",
+          "clashZodiac": "雞",
+          "printed_page": 418,
+          "pdf_page": 424
+        },
+        {
+          "solarDate": "2027-02-20",
+          "lunarDate": "農曆正月十五",
+          "note": "星期六；沖生肖：鼠",
+          "weekday": "六",
+          "clashZodiac": "鼠",
+          "printed_page": 418,
+          "pdf_page": 424
+        },
+        {
+          "solarDate": "2027-02-21",
+          "lunarDate": "農曆正月十六",
+          "note": "星期日；沖生肖：牛",
+          "weekday": "日",
+          "clashZodiac": "牛",
+          "printed_page": 418,
+          "pdf_page": 424
+        },
+        {
+          "solarDate": "2027-02-26",
+          "lunarDate": "農曆正月廿一",
+          "note": "星期五；沖生肖：馬",
+          "weekday": "五",
+          "clashZodiac": "馬",
+          "printed_page": 418,
+          "pdf_page": 424
+        },
+        {
+          "solarDate": "2027-03-01",
+          "lunarDate": "農曆正月廿四",
+          "note": "星期一；沖生肖：雞",
+          "weekday": "一",
+          "clashZodiac": "雞",
+          "printed_page": 418,
+          "pdf_page": 424
+        },
+        {
+          "solarDate": "2027-03-04",
+          "lunarDate": "農曆正月廿七",
+          "note": "星期四；沖生肖：鼠",
+          "weekday": "四",
+          "clashZodiac": "鼠",
+          "printed_page": 418,
+          "pdf_page": 424
+        },
+        {
+          "solarDate": "2027-03-08",
+          "lunarDate": "農曆二月初一",
+          "note": "星期一；沖生肖：龍",
+          "weekday": "一",
+          "clashZodiac": "龍",
+          "printed_page": 418,
+          "pdf_page": 424
+        },
+        {
+          "solarDate": "2027-03-10",
+          "lunarDate": "農曆二月初三",
+          "note": "星期三；沖生肖：馬",
+          "weekday": "三",
+          "clashZodiac": "馬",
+          "printed_page": 418,
+          "pdf_page": 424
+        },
+        {
+          "solarDate": "2027-03-22",
+          "lunarDate": "農曆二月十五",
+          "note": "星期一；沖生肖：馬",
+          "weekday": "一",
+          "clashZodiac": "馬",
+          "printed_page": 418,
+          "pdf_page": 424
+        },
+        {
+          "solarDate": "2027-03-26",
+          "lunarDate": "農曆二月十九",
+          "note": "星期五；沖生肖：狗",
+          "weekday": "五",
+          "clashZodiac": "狗",
+          "printed_page": 418,
+          "pdf_page": 424
+        },
+        {
+          "solarDate": "2027-03-27",
+          "lunarDate": "農曆二月二十",
+          "note": "星期六；沖生肖：豬",
+          "weekday": "六",
+          "clashZodiac": "豬",
+          "printed_page": 418,
+          "pdf_page": 424
+        },
+        {
+          "solarDate": "2027-04-01",
+          "lunarDate": "農曆二月廿五",
+          "note": "星期四；沖生肖：龍",
+          "weekday": "四",
+          "clashZodiac": "龍",
+          "printed_page": 418,
+          "pdf_page": 424
+        },
+        {
+          "solarDate": "2027-04-08",
+          "lunarDate": "農曆三月初二",
+          "note": "星期四；沖生肖：豬",
+          "weekday": "四",
+          "clashZodiac": "豬",
+          "printed_page": 419,
+          "pdf_page": 425
+        },
+        {
+          "solarDate": "2027-04-18",
+          "lunarDate": "農曆三月十二",
+          "note": "星期日；沖生肖：雞",
+          "weekday": "日",
+          "clashZodiac": "雞",
+          "printed_page": 419,
+          "pdf_page": 425
+        },
+        {
+          "solarDate": "2027-04-24",
+          "lunarDate": "農曆三月十八",
+          "note": "星期六；沖生肖：兔",
+          "weekday": "六",
+          "clashZodiac": "兔",
+          "printed_page": 419,
+          "pdf_page": 425
+        },
+        {
+          "solarDate": "2027-04-27",
+          "lunarDate": "農曆三月廿一",
+          "note": "星期二；沖生肖：馬",
+          "weekday": "二",
+          "clashZodiac": "馬",
+          "printed_page": 419,
+          "pdf_page": 425
+        },
+        {
+          "solarDate": "2027-04-29",
+          "lunarDate": "農曆三月廿三",
+          "note": "星期四；沖生肖：猴",
+          "weekday": "四",
+          "clashZodiac": "猴",
+          "printed_page": 419,
+          "pdf_page": 425
+        },
+        {
+          "solarDate": "2027-04-30",
+          "lunarDate": "農曆三月廿四",
+          "note": "星期五；沖生肖：雞",
+          "weekday": "五",
+          "clashZodiac": "雞",
+          "printed_page": 419,
+          "pdf_page": 425
+        },
+        {
+          "solarDate": "2027-05-03",
+          "lunarDate": "農曆三月廿七",
+          "note": "星期一；沖生肖：鼠",
+          "weekday": "一",
+          "clashZodiac": "鼠",
+          "printed_page": 419,
+          "pdf_page": 425
+        },
+        {
+          "solarDate": "2027-05-06",
+          "lunarDate": "農曆四月初一",
+          "note": "星期四；沖生肖：兔",
+          "weekday": "四",
+          "clashZodiac": "兔",
+          "printed_page": 419,
+          "pdf_page": 425
+        },
+        {
+          "solarDate": "2027-05-09",
+          "lunarDate": "農曆四月初四",
+          "note": "星期日；沖生肖：馬",
+          "weekday": "日",
+          "clashZodiac": "馬",
+          "printed_page": 419,
+          "pdf_page": 425
+        },
+        {
+          "solarDate": "2027-05-11",
+          "lunarDate": "農曆四月初六",
+          "note": "星期二；沖生肖：猴",
+          "weekday": "二",
+          "clashZodiac": "猴",
+          "printed_page": 419,
+          "pdf_page": 425
+        },
+        {
+          "solarDate": "2027-05-12",
+          "lunarDate": "農曆四月初七",
+          "note": "星期三；沖生肖：雞",
+          "weekday": "三",
+          "clashZodiac": "雞",
+          "printed_page": 419,
+          "pdf_page": 425
+        },
+        {
+          "solarDate": "2027-05-15",
+          "lunarDate": "農曆四月初十",
+          "note": "星期六；沖生肖：鼠",
+          "weekday": "六",
+          "clashZodiac": "鼠",
+          "printed_page": 419,
+          "pdf_page": 425
+        },
+        {
+          "solarDate": "2027-05-17",
+          "lunarDate": "農曆四月十二",
+          "note": "星期一；沖生肖：虎",
+          "weekday": "一",
+          "clashZodiac": "虎",
+          "printed_page": 419,
+          "pdf_page": 425
+        },
+        {
+          "solarDate": "2027-05-18",
+          "lunarDate": "農曆四月十三",
+          "note": "星期二；沖生肖：兔",
+          "weekday": "二",
+          "clashZodiac": "兔",
+          "printed_page": 419,
+          "pdf_page": 425
+        },
+        {
+          "solarDate": "2027-05-19",
+          "lunarDate": "農曆四月十四",
+          "note": "星期三；沖生肖：龍",
+          "weekday": "三",
+          "clashZodiac": "龍",
+          "printed_page": 419,
+          "pdf_page": 425
+        },
+        {
+          "solarDate": "2027-05-21",
+          "lunarDate": "農曆四月十六",
+          "note": "星期五；沖生肖：馬",
+          "weekday": "五",
+          "clashZodiac": "馬",
+          "printed_page": 419,
+          "pdf_page": 425
+        },
+        {
+          "solarDate": "2027-05-26",
+          "lunarDate": "農曆四月廿一",
+          "note": "星期三；沖生肖：豬",
+          "weekday": "三",
+          "clashZodiac": "豬",
+          "printed_page": 419,
+          "pdf_page": 425
+        },
+        {
+          "solarDate": "2027-05-27",
+          "lunarDate": "農曆四月廿二",
+          "note": "星期四；沖生肖：鼠",
+          "weekday": "四",
+          "clashZodiac": "鼠",
+          "printed_page": 419,
+          "pdf_page": 425
+        },
+        {
+          "solarDate": "2027-05-30",
+          "lunarDate": "農曆四月廿五",
+          "note": "星期日；沖生肖：兔",
+          "weekday": "日",
+          "clashZodiac": "兔",
+          "printed_page": 419,
+          "pdf_page": 425
+        },
+        {
+          "solarDate": "2027-05-31",
+          "lunarDate": "農曆四月廿六",
+          "note": "星期一；沖生肖：龍",
+          "weekday": "一",
+          "clashZodiac": "龍",
+          "printed_page": 419,
+          "pdf_page": 425
+        },
+        {
+          "solarDate": "2027-06-05",
+          "lunarDate": "農曆五月初一",
+          "note": "星期六；沖生肖：雞",
+          "weekday": "六",
+          "clashZodiac": "雞",
+          "printed_page": 420,
+          "pdf_page": 426
+        },
+        {
+          "solarDate": "2027-06-06",
+          "lunarDate": "農曆五月初二",
+          "note": "星期日；沖生肖：狗",
+          "weekday": "日",
+          "clashZodiac": "狗",
+          "printed_page": 420,
+          "pdf_page": 426
+        },
+        {
+          "solarDate": "2027-06-12",
+          "lunarDate": "農曆五月初八",
+          "note": "星期六；沖生肖：龍",
+          "weekday": "六",
+          "clashZodiac": "龍",
+          "printed_page": 420,
+          "pdf_page": 426
+        },
+        {
+          "solarDate": "2027-06-16",
+          "lunarDate": "農曆五月十二",
+          "note": "星期三；沖生肖：猴",
+          "weekday": "三",
+          "clashZodiac": "猴",
+          "printed_page": 420,
+          "pdf_page": 426
+        },
+        {
+          "solarDate": "2027-06-24",
+          "lunarDate": "農曆五月二十",
+          "note": "星期四；沖生肖：龍",
+          "weekday": "四",
+          "clashZodiac": "龍",
+          "printed_page": 420,
+          "pdf_page": 426
+        },
+        {
+          "solarDate": "2027-06-28",
+          "lunarDate": "農曆五月廿四",
+          "note": "星期一；沖生肖：猴",
+          "weekday": "一",
+          "clashZodiac": "猴",
+          "printed_page": 420,
+          "pdf_page": 426
+        },
+        {
+          "solarDate": "2027-07-03",
+          "lunarDate": "農曆五月廿九",
+          "note": "星期六；沖生肖：牛",
+          "weekday": "六",
+          "clashZodiac": "牛",
+          "printed_page": 420,
+          "pdf_page": 426
+        },
+        {
+          "solarDate": "2027-07-04",
+          "lunarDate": "農曆六月初一",
+          "note": "星期日；沖生肖：虎",
+          "weekday": "日",
+          "clashZodiac": "虎",
+          "printed_page": 420,
+          "pdf_page": 426
+        },
+        {
+          "solarDate": "2027-07-06",
+          "lunarDate": "農曆六月初三",
+          "note": "星期二；沖生肖：龍",
+          "weekday": "二",
+          "clashZodiac": "龍",
+          "printed_page": 420,
+          "pdf_page": 426
+        },
+        {
+          "solarDate": "2027-07-11",
+          "lunarDate": "農曆六月初八",
+          "note": "星期日；沖生肖：雞",
+          "weekday": "日",
+          "clashZodiac": "雞",
+          "printed_page": 420,
+          "pdf_page": 426
+        },
+        {
+          "solarDate": "2027-07-15",
+          "lunarDate": "農曆六月十二",
+          "note": "星期四；沖生肖：牛",
+          "weekday": "四",
+          "clashZodiac": "牛",
+          "printed_page": 420,
+          "pdf_page": 426
+        },
+        {
+          "solarDate": "2027-07-18",
+          "lunarDate": "農曆六月十五",
+          "note": "星期日；沖生肖：龍",
+          "weekday": "日",
+          "clashZodiac": "龍",
+          "printed_page": 420,
+          "pdf_page": 426
+        },
+        {
+          "solarDate": "2027-07-23",
+          "lunarDate": "農曆六月二十",
+          "note": "星期五；沖生肖：雞",
+          "weekday": "五",
+          "clashZodiac": "雞",
+          "printed_page": 420,
+          "pdf_page": 426
+        },
+        {
+          "solarDate": "2027-07-24",
+          "lunarDate": "農曆六月廿一",
+          "note": "星期六；沖生肖：狗",
+          "weekday": "六",
+          "clashZodiac": "狗",
+          "printed_page": 420,
+          "pdf_page": 426
+        },
+        {
+          "solarDate": "2027-07-28",
+          "lunarDate": "農曆六月廿五",
+          "note": "星期三；沖生肖：虎",
+          "weekday": "三",
+          "clashZodiac": "虎",
+          "printed_page": 420,
+          "pdf_page": 426
+        },
+        {
+          "solarDate": "2027-07-29",
+          "lunarDate": "農曆六月廿六",
+          "note": "星期四；沖生肖：兔",
+          "weekday": "四",
+          "clashZodiac": "兔",
+          "printed_page": 420,
+          "pdf_page": 426
+        },
+        {
+          "solarDate": "2027-08-03",
+          "lunarDate": "農曆七月初二",
+          "note": "星期二；沖生肖：猴",
+          "weekday": "二",
+          "clashZodiac": "猴",
+          "printed_page": 421,
+          "pdf_page": 427
+        },
+        {
+          "solarDate": "2027-08-04",
+          "lunarDate": "農曆七月初三",
+          "note": "星期三；沖生肖：雞",
+          "weekday": "三",
+          "clashZodiac": "雞",
+          "printed_page": 421,
+          "pdf_page": 427
+        },
+        {
+          "solarDate": "2027-08-11",
+          "lunarDate": "農曆七月初十",
+          "note": "星期三；沖生肖：龍",
+          "weekday": "三",
+          "clashZodiac": "龍",
+          "printed_page": 421,
+          "pdf_page": 427
+        },
+        {
+          "solarDate": "2027-08-13",
+          "lunarDate": "農曆七月十二",
+          "note": "星期五；沖生肖：馬",
+          "weekday": "五",
+          "clashZodiac": "馬",
+          "printed_page": 421,
+          "pdf_page": 427
+        },
+        {
+          "solarDate": "2027-08-16",
+          "lunarDate": "農曆七月十五",
+          "note": "星期一；沖生肖：雞",
+          "weekday": "一",
+          "clashZodiac": "雞",
+          "printed_page": 421,
+          "pdf_page": 427
+        },
+        {
+          "solarDate": "2027-08-18",
+          "lunarDate": "農曆七月十七",
+          "note": "星期三；沖生肖：豬",
+          "weekday": "三",
+          "clashZodiac": "豬",
+          "printed_page": 421,
+          "pdf_page": 427
+        },
+        {
+          "solarDate": "2027-08-21",
+          "lunarDate": "農曆七月二十",
+          "note": "星期六；沖生肖：虎",
+          "weekday": "六",
+          "clashZodiac": "虎",
+          "printed_page": 421,
+          "pdf_page": 427
+        },
+        {
+          "solarDate": "2027-08-25",
+          "lunarDate": "農曆七月廿四",
+          "note": "星期三；沖生肖：馬",
+          "weekday": "三",
+          "clashZodiac": "馬",
+          "printed_page": 421,
+          "pdf_page": 427
+        },
+        {
+          "solarDate": "2027-08-31",
+          "lunarDate": "農曆七月三十",
+          "note": "星期二；沖生肖：鼠",
+          "weekday": "二",
+          "clashZodiac": "鼠",
+          "printed_page": 421,
+          "pdf_page": 427
+        },
+        {
+          "solarDate": "2027-09-02",
+          "lunarDate": "農曆八月初二",
+          "note": "星期四；沖生肖：虎",
+          "weekday": "四",
+          "clashZodiac": "虎",
+          "printed_page": 421,
+          "pdf_page": 427
+        },
+        {
+          "solarDate": "2027-09-06",
+          "lunarDate": "農曆八月初六",
+          "note": "星期一；沖生肖：馬",
+          "weekday": "一",
+          "clashZodiac": "馬",
+          "printed_page": 421,
+          "pdf_page": 427
+        },
+        {
+          "solarDate": "2027-09-10",
+          "lunarDate": "農曆八月初十",
+          "note": "星期五；沖生肖：狗",
+          "weekday": "五",
+          "clashZodiac": "狗",
+          "printed_page": 421,
+          "pdf_page": 427
+        },
+        {
+          "solarDate": "2027-09-11",
+          "lunarDate": "農曆八月十一",
+          "note": "星期六；沖生肖：豬",
+          "weekday": "六",
+          "clashZodiac": "豬",
+          "printed_page": 421,
+          "pdf_page": 427
+        },
+        {
+          "solarDate": "2027-09-12",
+          "lunarDate": "農曆八月十二",
+          "note": "星期日；沖生肖：鼠",
+          "weekday": "日",
+          "clashZodiac": "鼠",
+          "printed_page": 421,
+          "pdf_page": 427
+        },
+        {
+          "solarDate": "2027-09-13",
+          "lunarDate": "農曆八月十三",
+          "note": "星期一；沖生肖：牛",
+          "weekday": "一",
+          "clashZodiac": "牛",
+          "printed_page": 421,
+          "pdf_page": 427
+        },
+        {
+          "solarDate": "2027-09-24",
+          "lunarDate": "農曆八月廿四",
+          "note": "星期五；沖生肖：鼠",
+          "weekday": "五",
+          "clashZodiac": "鼠",
+          "printed_page": 421,
+          "pdf_page": 427
+        },
+        {
+          "solarDate": "2027-09-26",
+          "lunarDate": "農曆八月廿六",
+          "note": "星期日；沖生肖：虎",
+          "weekday": "日",
+          "clashZodiac": "虎",
+          "printed_page": 421,
+          "pdf_page": 427
+        },
+        {
+          "solarDate": "2027-09-28",
+          "lunarDate": "農曆八月廿八",
+          "note": "星期二；沖生肖：龍",
+          "weekday": "二",
+          "clashZodiac": "龍",
+          "printed_page": 421,
+          "pdf_page": 427
+        },
+        {
+          "solarDate": "2027-10-05",
+          "lunarDate": "農曆九月初六",
+          "note": "星期二；沖生肖：豬",
+          "weekday": "二",
+          "clashZodiac": "豬",
+          "printed_page": 422,
+          "pdf_page": 428
+        },
+        {
+          "solarDate": "2027-10-15",
+          "lunarDate": "農曆九月十六",
+          "note": "星期五；沖生肖：雞",
+          "weekday": "五",
+          "clashZodiac": "雞",
+          "printed_page": 422,
+          "pdf_page": 428
+        },
+        {
+          "solarDate": "2027-10-17",
+          "lunarDate": "農曆九月十八",
+          "note": "星期日；沖生肖：豬",
+          "weekday": "日",
+          "clashZodiac": "豬",
+          "printed_page": 422,
+          "pdf_page": 428
+        },
+        {
+          "solarDate": "2027-10-18",
+          "lunarDate": "農曆九月十九",
+          "note": "星期一；沖生肖：鼠",
+          "weekday": "一",
+          "clashZodiac": "鼠",
+          "printed_page": 422,
+          "pdf_page": 428
+        },
+        {
+          "solarDate": "2027-10-24",
+          "lunarDate": "農曆九月廿五",
+          "note": "星期日；沖生肖：馬",
+          "weekday": "日",
+          "clashZodiac": "馬",
+          "printed_page": 422,
+          "pdf_page": 428
+        },
+        {
+          "solarDate": "2027-10-27",
+          "lunarDate": "農曆九月廿八",
+          "note": "星期三；沖生肖：雞",
+          "weekday": "三",
+          "clashZodiac": "雞",
+          "printed_page": 422,
+          "pdf_page": 428
+        },
+        {
+          "solarDate": "2027-10-30",
+          "lunarDate": "農曆十月初二",
+          "note": "星期六；沖生肖：鼠",
+          "weekday": "六",
+          "clashZodiac": "鼠",
+          "printed_page": 422,
+          "pdf_page": 428
+        },
+        {
+          "solarDate": "2027-11-03",
+          "lunarDate": "農曆十月初六",
+          "note": "星期三；沖生肖：龍",
+          "weekday": "三",
+          "clashZodiac": "龍",
+          "printed_page": 422,
+          "pdf_page": 428
+        },
+        {
+          "solarDate": "2027-11-08",
+          "lunarDate": "農曆十月十一",
+          "note": "星期一；沖生肖：雞",
+          "weekday": "一",
+          "clashZodiac": "雞",
+          "printed_page": 422,
+          "pdf_page": 428
+        },
+        {
+          "solarDate": "2027-11-09",
+          "lunarDate": "農曆十月十二",
+          "note": "星期二；沖生肖：狗",
+          "weekday": "二",
+          "clashZodiac": "狗",
+          "printed_page": 422,
+          "pdf_page": 428
+        },
+        {
+          "solarDate": "2027-11-11",
+          "lunarDate": "農曆十月十四",
+          "note": "星期四；沖生肖：鼠",
+          "weekday": "四",
+          "clashZodiac": "鼠",
+          "printed_page": 422,
+          "pdf_page": 428
+        },
+        {
+          "solarDate": "2027-11-12",
+          "lunarDate": "農曆十月十五",
+          "note": "星期五；沖生肖：牛",
+          "weekday": "五",
+          "clashZodiac": "牛",
+          "printed_page": 422,
+          "pdf_page": 428
+        },
+        {
+          "solarDate": "2027-11-17",
+          "lunarDate": "農曆十月二十",
+          "note": "星期三；沖生肖：馬",
+          "weekday": "三",
+          "clashZodiac": "馬",
+          "printed_page": 422,
+          "pdf_page": 428
+        },
+        {
+          "solarDate": "2027-11-19",
+          "lunarDate": "農曆十月廿二",
+          "note": "星期五；沖生肖：猴",
+          "weekday": "五",
+          "clashZodiac": "猴",
+          "printed_page": 422,
+          "pdf_page": 428
+        },
+        {
+          "solarDate": "2027-11-20",
+          "lunarDate": "農曆十月廿三",
+          "note": "星期六；沖生肖：雞",
+          "weekday": "六",
+          "clashZodiac": "雞",
+          "printed_page": 422,
+          "pdf_page": 428
+        },
+        {
+          "solarDate": "2027-11-21",
+          "lunarDate": "農曆十月廿四",
+          "note": "星期日；沖生肖：狗",
+          "weekday": "日",
+          "clashZodiac": "狗",
+          "printed_page": 422,
+          "pdf_page": 428
+        },
+        {
+          "solarDate": "2027-11-26",
+          "lunarDate": "農曆十月廿九",
+          "note": "星期五；沖生肖：兔",
+          "weekday": "五",
+          "clashZodiac": "兔",
+          "printed_page": 422,
+          "pdf_page": 428
+        },
+        {
+          "solarDate": "2027-12-01",
+          "lunarDate": "農曆十一月初四",
+          "note": "星期三；沖生肖：猴",
+          "weekday": "三",
+          "clashZodiac": "猴",
+          "printed_page": 423,
+          "pdf_page": 429
+        },
+        {
+          "solarDate": "2027-12-02",
+          "lunarDate": "農曆十一月初五",
+          "note": "星期四；沖生肖：雞",
+          "weekday": "四",
+          "clashZodiac": "雞",
+          "printed_page": 423,
+          "pdf_page": 429
+        },
+        {
+          "solarDate": "2027-12-03",
+          "lunarDate": "農曆十一月初六",
+          "note": "星期五；沖生肖：狗",
+          "weekday": "五",
+          "clashZodiac": "狗",
+          "printed_page": 423,
+          "pdf_page": 429
+        },
+        {
+          "solarDate": "2027-12-15",
+          "lunarDate": "農曆十一月十八",
+          "note": "星期三；沖生肖：狗",
+          "weekday": "三",
+          "clashZodiac": "狗",
+          "printed_page": 423,
+          "pdf_page": 429
+        },
+        {
+          "solarDate": "2027-12-19",
+          "lunarDate": "農曆十一月廿二",
+          "note": "星期日；沖生肖：虎",
+          "weekday": "日",
+          "clashZodiac": "虎",
+          "printed_page": 423,
+          "pdf_page": 429
+        },
+        {
+          "solarDate": "2027-12-25",
+          "lunarDate": "農曆十一月廿八",
+          "note": "星期六；沖生肖：猴",
+          "weekday": "六",
+          "clashZodiac": "猴",
+          "printed_page": 423,
+          "pdf_page": 429
+        },
+        {
+          "solarDate": "2027-12-27",
+          "lunarDate": "農曆十一月三十",
+          "note": "星期一；沖生肖：狗",
+          "weekday": "一",
+          "clashZodiac": "狗",
+          "printed_page": 423,
+          "pdf_page": 429
+        },
+        {
+          "solarDate": "2027-12-31",
+          "lunarDate": "農曆十二月初四",
+          "note": "星期五；沖生肖：虎",
+          "weekday": "五",
+          "clashZodiac": "虎",
+          "printed_page": 423,
+          "pdf_page": 429
+        },
+        {
+          "solarDate": "2028-01-06",
+          "lunarDate": "農曆十二月初十",
+          "note": "星期四；沖生肖：猴",
+          "weekday": "四",
+          "clashZodiac": "猴",
+          "printed_page": 423,
+          "pdf_page": 429
+        },
+        {
+          "solarDate": "2028-01-09",
+          "lunarDate": "農曆十二月十三",
+          "note": "星期日；沖生肖：豬",
+          "weekday": "日",
+          "clashZodiac": "豬",
+          "printed_page": 423,
+          "pdf_page": 429
+        },
+        {
+          "solarDate": "2028-01-13",
+          "lunarDate": "農曆十二月十七",
+          "note": "星期四；沖生肖：兔",
+          "weekday": "四",
+          "clashZodiac": "兔",
+          "printed_page": 423,
+          "pdf_page": 429
+        },
+        {
+          "solarDate": "2028-01-19",
+          "lunarDate": "農曆十二月廿三",
+          "note": "星期三；沖生肖：雞",
+          "weekday": "三",
+          "clashZodiac": "雞",
+          "printed_page": 423,
+          "pdf_page": 429
+        },
+        {
+          "solarDate": "2028-01-21",
+          "lunarDate": "農曆十二月廿五",
+          "note": "星期五；沖生肖：豬",
+          "weekday": "五",
+          "clashZodiac": "豬",
+          "printed_page": 423,
+          "pdf_page": 429
+        },
+        {
+          "solarDate": "2028-01-25",
+          "lunarDate": "農曆十二月廿九",
+          "note": "星期二；沖生肖：兔",
+          "weekday": "二",
+          "clashZodiac": "兔",
+          "printed_page": 423,
+          "pdf_page": 429
+        }
+      ],
+      "printed_pages": [
+        418,
+        423
+      ],
+      "pdf_pages": [
+        424,
+        429
+      ]
+    },
+    {
+      "matter": "時辰對照表",
+      "render_type": "code",
+      "summary": "十二時辰與現代時間對照表，數據提取於hourTable，可用code重繪。",
+      "dates": [],
+      "hourTable": [
+        {
+          "hour": "子時",
+          "timeLabel": "晚上十一時至凌晨一時",
+          "time24h": "23:00-01:00"
+        },
+        {
+          "hour": "丑時",
+          "timeLabel": "凌晨一時至三時",
+          "time24h": "01:00-03:00"
+        },
+        {
+          "hour": "寅時",
+          "timeLabel": "凌晨三時至五時",
+          "time24h": "03:00-05:00"
+        },
+        {
+          "hour": "卯時",
+          "timeLabel": "早上五時至七時",
+          "time24h": "05:00-07:00"
+        },
+        {
+          "hour": "辰時",
+          "timeLabel": "早上七時至九時",
+          "time24h": "07:00-09:00"
+        },
+        {
+          "hour": "巳時",
+          "timeLabel": "早上九時至十一時",
+          "time24h": "09:00-11:00"
+        },
+        {
+          "hour": "午時",
+          "timeLabel": "早上十一時至下午一時",
+          "time24h": "11:00-13:00"
+        },
+        {
+          "hour": "未時",
+          "timeLabel": "下午一時至三時",
+          "time24h": "13:00-15:00"
+        },
+        {
+          "hour": "申時",
+          "timeLabel": "下午三時至五時",
+          "time24h": "15:00-17:00"
+        },
+        {
+          "hour": "酉時",
+          "timeLabel": "下午五時至晚上七時",
+          "time24h": "17:00-19:00"
+        },
+        {
+          "hour": "戌時",
+          "timeLabel": "晚上七時至九時",
+          "time24h": "19:00-21:00"
+        },
+        {
+          "hour": "亥時",
+          "timeLabel": "晚上九時至十一時",
+          "time24h": "21:00-23:00"
+        }
+      ],
+      "printed_pages": [
+        424,
+        424
+      ],
+      "pdf_pages": [
+        430,
+        430
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "asset_id": "auspicious-cover-sheep",
+      "printed_page": 413,
+      "pdf_page": 419,
+      "description": "章節封面：紅底「羊年吉時吉日」標題、燈籠梅花裝飾及右下角卡通羊插圖",
+      "bbox_normalized_approx": [
+        0.49,
+        0.67,
+        1.0,
+        0.93
+      ],
+      "status": "needs_crop_qa"
+    }
+  ]
+}

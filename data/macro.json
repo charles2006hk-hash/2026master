@@ -1,0 +1,544 @@
+{
+  "meta": {
+    "year": 2027,
+    "ganZhi": "丁未",
+    "zodiac": "羊",
+    "lichun": {
+      "datetime": "2027-02-04T09:47",
+      "printed_page": 4,
+      "pdf_page": 10,
+      "note": "原書明載西曆二月四日早上九時四十七分立春；農曆正月初一為西曆二月六日，生肖以立春為界。"
+    },
+    "taiSuiName": "繆丙",
+    "review_note": "大勢章（printed 1-14）未明載當年太歲名，待肖羊／犯太歲章核對，勿估。",
+    "printed_pages": [
+      1,
+      14
+    ],
+    "pdf_pages": [
+      7,
+      20
+    ],
+    "taiSuiName_source": "printed 28（犯太歲化解章）"
+  },
+  "lichunBazi": {
+    "render_type": "code",
+    "title": "丁未年立春八字",
+    "pillars": [
+      {
+        "label": "年柱",
+        "stem": "丁",
+        "stemElement": "火",
+        "branch": "未",
+        "branchElement": "土",
+        "tenGod": "傷官",
+        "hiddenStems": [
+          {
+            "stem": "乙",
+            "element": "木",
+            "tenGod": "劫財"
+          },
+          {
+            "stem": "己",
+            "element": "土",
+            "tenGod": "正財"
+          },
+          {
+            "stem": "丁",
+            "element": "火",
+            "tenGod": "傷官"
+          }
+        ]
+      },
+      {
+        "label": "月柱",
+        "stem": "壬",
+        "stemElement": "水",
+        "branch": "寅",
+        "branchElement": "木",
+        "tenGod": "偏印",
+        "hiddenStems": [
+          {
+            "stem": "甲",
+            "element": "木",
+            "tenGod": "比肩"
+          },
+          {
+            "stem": "丙",
+            "element": "火",
+            "tenGod": "食神"
+          },
+          {
+            "stem": "戊",
+            "element": "土",
+            "tenGod": "偏財"
+          }
+        ]
+      },
+      {
+        "label": "日柱",
+        "stem": "甲",
+        "stemElement": "木",
+        "branch": "寅",
+        "branchElement": "木",
+        "tenGod": "日元",
+        "hiddenStems": [
+          {
+            "stem": "甲",
+            "element": "木",
+            "tenGod": "比肩"
+          },
+          {
+            "stem": "丙",
+            "element": "火",
+            "tenGod": "食神"
+          },
+          {
+            "stem": "戊",
+            "element": "土",
+            "tenGod": "偏財"
+          }
+        ]
+      },
+      {
+        "label": "時柱",
+        "stem": "己",
+        "stemElement": "土",
+        "branch": "巳",
+        "branchElement": "火",
+        "tenGod": "正財",
+        "hiddenStems": [
+          {
+            "stem": "庚",
+            "element": "金",
+            "tenGod": "七殺"
+          },
+          {
+            "stem": "丙",
+            "element": "火",
+            "tenGod": "食神"
+          },
+          {
+            "stem": "戊",
+            "element": "土",
+            "tenGod": "偏財"
+          }
+        ]
+      }
+    ],
+    "monthlyGanZhi": [
+      {
+        "lunarMonth": 1,
+        "ganZhi": "壬寅",
+        "solarRange": "2027-02-04 ~ 2027-03-05"
+      },
+      {
+        "lunarMonth": 2,
+        "ganZhi": "癸卯",
+        "solarRange": "2027-03-06 ~ 2027-04-04"
+      },
+      {
+        "lunarMonth": 3,
+        "ganZhi": "甲辰",
+        "solarRange": "2027-04-05 ~ 2027-05-05"
+      },
+      {
+        "lunarMonth": 4,
+        "ganZhi": "乙巳",
+        "solarRange": "2027-05-06 ~ 2027-06-05"
+      },
+      {
+        "lunarMonth": 5,
+        "ganZhi": "丙午",
+        "solarRange": "2027-06-06 ~ 2027-07-06"
+      },
+      {
+        "lunarMonth": 6,
+        "ganZhi": "丁未",
+        "solarRange": "2027-07-07 ~ 2027-08-07"
+      },
+      {
+        "lunarMonth": 7,
+        "ganZhi": "戊申",
+        "solarRange": "2027-08-08 ~ 2027-09-07"
+      },
+      {
+        "lunarMonth": 8,
+        "ganZhi": "己酉",
+        "solarRange": "2027-09-08 ~ 2027-10-07"
+      },
+      {
+        "lunarMonth": 9,
+        "ganZhi": "庚戌",
+        "solarRange": "2027-10-08 ~ 2027-11-06"
+      },
+      {
+        "lunarMonth": 10,
+        "ganZhi": "辛亥",
+        "solarRange": "2027-11-07 ~ 2027-12-06"
+      },
+      {
+        "lunarMonth": 11,
+        "ganZhi": "壬子",
+        "solarRange": "2027-12-07 ~ 2028-01-05"
+      },
+      {
+        "lunarMonth": 12,
+        "ganZhi": "癸丑",
+        "solarRange": "2028-01-06 ~ 2028-02-03"
+      }
+    ],
+    "summary": "立春八字火、土、木俱旺，水弱而缺金；日元甲木得根，丁火傷官與己土正財同透，被解讀為有利創作表現、膽識構思與實質利潤，但木氣過旺亦主競爭激烈、易過度自我及分財。雙重寅巳刑與丁壬合、甲己合同現，書中提醒交通運輸、精神壓力與心臟眼睛健康。",
+    "printed_pages": [
+      2,
+      10
+    ],
+    "pdf_pages": [
+      8,
+      16
+    ]
+  },
+  "ninePalaceFlyingStars": {
+    "render_type": "code",
+    "title": "丁未年九宮飛星圖",
+    "orientation_note": "原圖南在上、北在下、東在左、西在右；grid 按原圖由上至下、左至右排列。",
+    "grid": [
+      [
+        {
+          "position": "東南",
+          "direction": "東南",
+          "palace": "巽宮",
+          "star": 8,
+          "starName": "八白貴人星",
+          "summary": "主長女；利長女輩接手家族業務、振興家業，東南地區發展可看高一線。"
+        },
+        {
+          "position": "正南",
+          "direction": "南",
+          "palace": "離宮",
+          "star": 4,
+          "starName": "四綠文昌星",
+          "summary": "主中女、四正方位中唯一主吉者；中年女性事業運佳，正南地區學術與科研成就易發光。"
+        },
+        {
+          "position": "西南",
+          "direction": "西南",
+          "palace": "坤宮",
+          "star": 6,
+          "starName": "六白武曲星",
+          "summary": "主母親，代表權力與地位；年長女性領導人有步步高陞之勢，西南一帶技術發展易有突破。"
+        }
+      ],
+      [
+        {
+          "position": "正東",
+          "direction": "東",
+          "palace": "震宮",
+          "star": 7,
+          "starName": "七赤破軍星",
+          "summary": "主長男，主凶；代表鬥爭、盜賊、官非，明爭暗鬥與權力倒退，日本、南韓為首的正東一帶易有內鬥及失財。"
+        },
+        {
+          "position": "中宮",
+          "direction": "中宮",
+          "palace": "中宮",
+          "star": 9,
+          "starName": "九紫星",
+          "summary": "當令吉星入中宮受困，正面力量受削弱、保護力與正財收入打折；火上加火，極端天氣、情緒波動與暴力失控風險上升。"
+        },
+        {
+          "position": "正西",
+          "direction": "西",
+          "palace": "兌宮",
+          "star": 2,
+          "starName": "二黑病星",
+          "summary": "主少女，主凶；知名年輕女性宜注意健康，西方社會多病毒傳播、示威衝突與口舌紛爭，娛樂圈及網紅健康亮紅燈。"
+        }
+      ],
+      [
+        {
+          "position": "東北",
+          "direction": "東北",
+          "palace": "艮宮",
+          "star": 3,
+          "starName": "三碧是非星",
+          "summary": "主少男；年輕男性有失運之象，慎防禍從口出，東北一帶局勢不穩、地緣關係緊張。"
+        },
+        {
+          "position": "正北",
+          "direction": "北",
+          "palace": "坎宮",
+          "star": 5,
+          "starName": "五黃災星",
+          "summary": "主中男，強大凶星；中年男性運勢不穩、易有情緒及健康問題，正北一帶如俄羅斯慎防重大天災人禍、地震旱災。"
+        },
+        {
+          "position": "西北",
+          "direction": "西北",
+          "palace": "乾宮",
+          "star": 1,
+          "starName": "一白桃花星",
+          "summary": "主父親；豪門望族或政商界年長男性較易受歡迎、有助擴展勢力，但亦可能出現桃色新聞、忘年戀或地下情曝光。"
+        }
+      ]
+    ],
+    "summary": "四正方位三凶一吉（東七赤、西二黑、北五黃主凶，南四綠主吉），書中指全球地運不穩、天災人禍潛伏；九紫當令吉星飛臨中宮受困，喜慶嫁娶添丁之象雖在，正面力量卻被削弱。",
+    "printed_pages": [
+      3,
+      11
+    ],
+    "pdf_pages": [
+      9,
+      17
+    ]
+  },
+  "macroSummary": {
+    "themes": [
+      {
+        "title": "立春定生肖與流月",
+        "summary": "丁未羊年由2027年2月4日09:47立春起計，早於2月6日正月初一；書中月份以節氣界線劃分，立春前後出生者須核對出生年立春與正月初一日期，以免誤判生肖與犯太歲。",
+        "printed_pages": [
+          4,
+          5
+        ],
+        "pdf_pages": [
+          10,
+          11
+        ]
+      },
+      {
+        "title": "赤馬紅羊與歷史前車",
+        "summary": "丙午、丁未合稱赤馬紅羊，書中引宋代柴望《丙丁龜鑑》及明代、1967、1847、1907等例子，指出此組年份歷來多動盪、戰事與金融危機，2027年挑戰有跡可循，宜早部署。",
+        "printed_pages": [
+          5,
+          6
+        ],
+        "pdf_pages": [
+          11,
+          12
+        ]
+      },
+      {
+        "title": "持續火旺、金融首當其衝",
+        "summary": "火能剋金，金代表金融業，故火旺之年金融業備受克制；同時火亦代表科技、人工智能、燃油、電訊與醫療，突破背後伴隨劇烈波動與激烈競爭，全球金融危機四伏。",
+        "printed_pages": [
+          6,
+          7
+        ],
+        "pdf_pages": [
+          12,
+          13
+        ]
+      },
+      {
+        "title": "丙午年波動為前車之鑑",
+        "summary": "書中以丙午年立秋後金銀價格劇烈波動、中東戰事牽動能源油價、韓股因人工智能與半導體熱潮多次熔斷為例，說明大上大落的能量會延續至丁未年。",
+        "printed_pages": [
+          7,
+          7
+        ],
+        "pdf_pages": [
+          13,
+          13
+        ]
+      },
+      {
+        "title": "加強防守、營商者謀定而後動",
+        "summary": "赤馬紅羊威力延續至丁未年，科技、金融及資源爭奪層面只要有外圍因素觸發便可極速蔓延；營商及投資者宜謹小慎微，勿因一時獲利過度擴張，防突發黑天鵝事件。",
+        "printed_pages": [
+          7,
+          8
+        ],
+        "pdf_pages": [
+          13,
+          14
+        ]
+      },
+      {
+        "title": "個人財政與危中有機",
+        "summary": "普羅大眾難免經濟壓力，宜整頓財政、多加儲蓄應付突發並保留入市子彈；丙午丁未後戊申、己酉金旺年金融趨穩，丁未年可視作黎明前考驗，火亦能照亮前路、帶來希望。",
+        "printed_pages": [
+          8,
+          8
+        ],
+        "pdf_pages": [
+          14,
+          14
+        ]
+      },
+      {
+        "title": "開局日子",
+        "summary": "以建除十二神看，2027年1月1日為定日、2月4日立春為建日、2月6日正月初一為滿日，三者皆屬吉日，象徵安定、建設開創與豐足，開局之象頗佳、逢凶化吉。",
+        "printed_pages": [
+          8,
+          8
+        ],
+        "pdf_pages": [
+          14,
+          14
+        ]
+      },
+      {
+        "title": "盲年與嫁娶生育",
+        "summary": "丁未年為盲年（整個農曆年不含立春節氣），加上十羊九不全與赤馬紅羊觀念，傳統認為不利農作及嫁娶；現代社會不必過於避忌，但無立春之年象徵缺乏生氣，經濟易不景氣，宜留意營商環境變化。",
+        "printed_pages": [
+          9,
+          9
+        ],
+        "pdf_pages": [
+          15,
+          15
+        ]
+      },
+      {
+        "title": "流年方位與天災防範",
+        "summary": "九紫入中宮受困兼火上加火，極端天氣、天災人禍、情緒與暴力失控風險上升；各國政府宜提防火山、地震、崩塌、火災爆炸、電力系統失靈，及乾旱水災交替對物流、水力與核電設施的影響。",
+        "printed_pages": [
+          10,
+          11
+        ],
+        "pdf_pages": [
+          16,
+          17
+        ]
+      },
+      {
+        "title": "經濟及行業走勢總論",
+        "summary": "財星透出令整體經濟發展有利、火屬業務自然受惠，惟木氣過強、比劫重重令競爭激烈，只有實力最強者可穩佔市場；小商家與大眾未必受惠，獲利時宜積穀防饑，投資慎防暴瀉、金融騙案與機構結業擠提。",
+        "printed_pages": [
+          12,
+          13
+        ],
+        "pdf_pages": [
+          18,
+          19
+        ]
+      }
+    ],
+    "summary": "2027丁未年延續丙午火旺之勢，屬赤馬紅羊的下半場：金融受火剋金而首當其衝，科技、能源、醫療等火屬領域有突破亦有劇烈波動；立春八字財星透出帶來商機，但競爭、黑天鵝與天災風險並存，書中主調是加強防守、謀定而後動、積穀防饑，同時把握危中之機。",
+    "printed_pages": [
+      1,
+      13
+    ],
+    "pdf_pages": [
+      7,
+      19
+    ]
+  },
+  "fiveElementsIndustries": {
+    "derived_from_prose": true,
+    "elements": [
+      {
+        "element": "金",
+        "industries": [
+          "金融業",
+          "金融股票",
+          "金銀價格",
+          "外匯",
+          "加密貨幣",
+          "債券"
+        ],
+        "outlook_summary": "流年無金又受火氣衝擊，金融股票市場動盪，金銀、外匯、加密貨幣及債券市場易受壓；至下半年金氣逐步加強後才有回穩之象。"
+      },
+      {
+        "element": "木",
+        "industries": [
+          "教育",
+          "建築",
+          "環保",
+          "農業"
+        ],
+        "outlook_summary": "木氣過旺，教育、建築、環保及農業雖有發展空間，但競爭異常激烈、汰弱留強；全球糧食供求失衡，容易一時供應過剩、一時嚴重失收。"
+      },
+      {
+        "element": "水",
+        "industries": [
+          "物流",
+          "旅遊業",
+          "零售業"
+        ],
+        "outlook_summary": "水弱之年，物流、旅遊及零售業有艱苦經營之象，對外往來減弱加上國際局勢不穩，宜集中推廣內銷及本地市場，反而更有生存空間。"
+      },
+      {
+        "element": "火",
+        "industries": [
+          "能源",
+          "醫療",
+          "電子",
+          "科技業",
+          "人工智能",
+          "電動車",
+          "生物醫藥",
+          "太空商業",
+          "燃油",
+          "電訊"
+        ],
+        "outlook_summary": "火氣持續旺盛，能源、醫療、電子、科技再有突破性發展，其中人工智能、電動車、生物醫藥及太空商業領域最受全球矚目。"
+      },
+      {
+        "element": "土",
+        "industries": [
+          "大型基建",
+          "地產行業"
+        ],
+        "outlook_summary": "土氣暢旺，大型基建及地產行業開始有起色、能有實質回報，踏入土重月份（農曆三月、六月、九月及十二月）可再看高一線。"
+      }
+    ],
+    "printed_pages": [
+      6,
+      13
+    ],
+    "pdf_pages": [
+      12,
+      19
+    ]
+  },
+  "assets": [
+    {
+      "asset_id": "macro-cover-sheep",
+      "printed_page": 1,
+      "pdf_page": 7,
+      "description": "章首頁：紅底「羊年世界大勢總論」標題與卡通羊插圖",
+      "bbox_normalized_approx": [
+        0.5,
+        0.68,
+        0.99,
+        0.93
+      ],
+      "status": "needs_crop_qa"
+    },
+    {
+      "asset_id": "macro-lichun-bazi-table",
+      "printed_page": 2,
+      "pdf_page": 8,
+      "description": "丁未年立春八字表及十二流月干支日期表（已以code提取）",
+      "bbox_normalized_approx": [
+        0.09,
+        0.08,
+        0.8,
+        0.97
+      ],
+      "status": "needs_crop_qa"
+    },
+    {
+      "asset_id": "macro-nine-palace-diagram",
+      "printed_page": 3,
+      "pdf_page": 9,
+      "description": "丁未年九宮飛星圖3x3粉紅格（已以code提取）",
+      "bbox_normalized_approx": [
+        0.11,
+        0.2,
+        0.84,
+        0.71
+      ],
+      "status": "needs_crop_qa"
+    }
+  ],
+  "notes": [
+    {
+      "note": "printed 14（pdf 20）為空白頁，無內容。",
+      "printed_page": 14,
+      "pdf_page": 20
+    }
+  ]
+}

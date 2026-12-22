@@ -1,0 +1,838 @@
+{
+  "goatDetailed": {
+    "slogan": "未羊：十二年一遇",
+    "luckyStars": [],
+    "unluckyStars": [],
+    "stars_note": "肖羊大解說（printed 15–22）未列吉星／凶星，吉凶星應見肖羊流年運程章（printed 46–55），故此處留空陣列，不作推測。",
+    "overview_summary": "2027年立春後進入丁未羊年，未為地支、羊為其代表生肖，相同地支每十二年重現。肖羊年柱共五種：己未（1919、1979）、辛未（1931、1991）、癸未（1943、2003）、乙未（1955、2015）、丁未（1967、2027），六十年一循環。本章主述羊的文化象徵、肖羊者性格、有利名字，以及2027年丁未年出生嬰孩的運勢概覽與親子關係，並非流年財運／事業分項預測。",
+    "aspects_summary": {
+      "wealth": "原章未作財運分項；僅從文化角度提及古代羊群象徵財力、富戶或強大部族以擁有大量羊群為榮。",
+      "career": "原章未作事業分項；性格上肖羊者合群、合作性強、安分守己，惟被動順從易在團體中被忽略，需較長時間爭取表現。",
+      "love": "原章未作感情分項；性格上孝順、低調、外柔內剛，重視和氣，惟有時壓抑真實想法。",
+      "health": "原章未作健康分項；僅在嬰孩出生月份特點中提及個別月份宜留意眼睛、腸胃消化或情緒等，見 babyBirthMonths。"
+    },
+    "strategy": [
+      {
+        "title": "未羊：十二年一遇",
+        "summary": "地支十二種與生肖對應，未的代表生肖為羊，故稱未羊；天干十種配地支十二種成六十組合，同一生肖可有五個不同年柱，運程計算亦各有差異。",
+        "printed_page": 16,
+        "pdf_page": 22
+      },
+      {
+        "title": "羊之文化象徵",
+        "summary": "羊在中國文化中形象溫馴美好，惟近代流傳「十羊九不全」令部分人避在羊年生育。原書指此說源於民間誤解：古語本為強調福氣的「十羊九福全」，後因諷刺肖羊的慈禧而被改成負面說法，另有「福」字口耳相傳誤作「弗」的考證說。肖羊者先天運勢不比其他生肖差，無須避免羊年生育。",
+        "printed_pages": [
+          16,
+          17
+        ],
+        "pdf_pages": [
+          22,
+          23
+        ]
+      },
+      {
+        "title": "羊與吉祥、美、善、義",
+        "summary": "羊為溫馴家畜，羊毛、羊肉、羊奶皆有實用價值，古為祭祀三牲之一，亦象徵財力；性情合群、不互相攻擊。古文「羊」「祥」互通，有「三羊開泰」之說；「美」「善」「義」等字亦與羊有關，羊因而代表道德規範、美好與祝福。",
+        "printed_page": 17,
+        "pdf_page": 23
+      },
+      {
+        "title": "基本特質：愛好和平、合作性強",
+        "summary": "肖羊者承傳合群天性，喜歡集體活動與跟隨固有模式，怕突如其來的衝擊，傾向少惹事、不挑戰權威；不少人聰明伶俐、對藝術性事物有天份，大多知足常樂、安分守己。",
+        "printed_page": 18,
+        "pdf_page": 24
+      },
+      {
+        "title": "優點：忍耐力強、胸襟廣闊",
+        "summary": "肖羊者有隱惡揚善精神，心胸寬大，能包容別人的過失與缺點；不喜轉換模式，但遇困阻時克難精神強，會默默做好眼前工作。孝順、尊重長輩、低調而外柔內剛，較少出言頂撞，常獲親友喜愛。",
+        "printed_page": 18,
+        "pdf_page": 24
+      },
+      {
+        "title": "缺點：聽天由命、隨波逐流",
+        "summary": "合群天性有時令肖羊者顯得懦弱、自主性不足，習慣壓抑真實想法，啞忍包庇可能令情況更糟；日常小問題影響不大，但涉及大是大非不應盲目順從。性格被動亦令其在團體中易被忽略，事業更上一層樓需花較長時間。",
+        "printed_page": 18,
+        "pdf_page": 24
+      },
+      {
+        "title": "建議：服從不等於盲從",
+        "summary": "肖羊者宜學習和而不同，適當時候勇敢提出主張，不要為和氣總勉強自己附和他人；亦要留意看法是否客觀公正，勿因愛屋及烏影響判斷；多愁善感時宜多和理性朋友相處，學習正面解決問題。",
+        "printed_page": 19,
+        "pdf_page": 25
+      },
+      {
+        "title": "肖羊者之有利名字",
+        "summary": "羊地支為未，改名宜用有利生肖配對：六合為馬（午），三合為豬（亥）及兔（卯），名字宜配相關字根。羊群受人蓄養照顧，取名亦宜用代表樹木、欄柵的「木」，或「洞口」「庭戶」相關字形，有保護之意；羊為素食動物，名字可用「草」或「五穀」等字形，代表一生易得溫飽。字例見 favorableNameExamples。",
+        "printed_page": 19,
+        "pdf_page": 25
+      },
+      {
+        "title": "二〇二七羊年出生之嬰孩運勢",
+        "summary": "由2027年立春（2月4日09:47）至翌年立春（2028年2月4日15:32）出生的嬰孩皆屬羊，年柱丁未。十二生肖地支屬性不同，相遇時或抗拒或相輔相成；父母宜避重就輕，按子女個性特質培育，家庭關係才更融洽。原章列出出生月份命格要點及與不同生肖父母的親子關係，見 parentCompatibility 與 babyBirthMonths。",
+        "printed_page": 20,
+        "pdf_page": 26
+      }
+    ],
+    "favorableNameExamples": {
+      "午馬之字例": [
+        "馳",
+        "駿",
+        "騰",
+        "騏"
+      ],
+      "亥豬之字例": [
+        "家",
+        "毅",
+        "豪",
+        "豫"
+      ],
+      "卯兔之字例": [
+        "印",
+        "仰",
+        "勉",
+        "逸"
+      ],
+      "木形之字例": [
+        "林",
+        "桂",
+        "彬",
+        "松"
+      ],
+      "洞庭之字例": [
+        "品",
+        "宜",
+        "守",
+        "廣"
+      ],
+      "草原之字例": [
+        "芳",
+        "茹",
+        "莉",
+        "華"
+      ],
+      "五穀之字例": [
+        "程",
+        "凱",
+        "豐",
+        "登"
+      ],
+      "review_note": "協調者2026-12-22對原圖覆核，字例（包括騏、豫、彬）正確",
+      "printed_page": 19,
+      "pdf_page": 25
+    },
+    "lichunRange": {
+      "start": "2027-02-04 09:47",
+      "end": "2028-02-04 15:32",
+      "printed_page": 20,
+      "pdf_page": 26
+    },
+    "parentCompatibility": [
+      {
+        "parentZodiac": "鼠",
+        "summary": "肖鼠頭腦靈活，易覺得肖羊子女太過刻板，和諧度一般，父母宜多加耐性。",
+        "printed_page": 20,
+        "pdf_page": 26
+      },
+      {
+        "parentZodiac": "牛",
+        "summary": "肖牛較固執，肖羊縱有不滿亦不敢表達，性格難免衝撞，宜聚少離多、多給彼此空間。",
+        "printed_page": 20,
+        "pdf_page": 26
+      },
+      {
+        "parentZodiac": "虎",
+        "summary": "肖虎喜歡獨立，肖羊偏愛群居，宜互相調節；父母不必太強迫子女獨立自主，順其性情發展較好。",
+        "printed_page": 20,
+        "pdf_page": 26
+      },
+      {
+        "parentZodiac": "兔",
+        "summary": "卯未相會，關係和諧、相處大多融洽；父母多加聆聽，親子間便能建立深厚感情。",
+        "printed_page": 20,
+        "pdf_page": 26
+      },
+      {
+        "parentZodiac": "龍",
+        "summary": "肖龍喜歡作主，肖羊樂於被領導且欣賞父母決策方向，主次分明、配合得宜。",
+        "printed_page": 20,
+        "pdf_page": 26
+      },
+      {
+        "parentZodiac": "蛇",
+        "summary": "蛇羊之間無沖無合，惟肖蛇性情較隱藏，肖羊子女易摸不透父母想法，宜多主動溝通交流。",
+        "printed_page": 20,
+        "pdf_page": 26
+      },
+      {
+        "parentZodiac": "馬",
+        "summary": "午未相合，肖羊願意跟從肖馬帶領，相處愉快；父母多加引導，子女便能發揮所長。",
+        "printed_page": 21,
+        "pdf_page": 27
+      },
+      {
+        "parentZodiac": "羊",
+        "summary": "雙方性情相近、喜歡共處，能互相幫忙扶持；惟同樣柔順，宜一起學習提升決斷力。",
+        "printed_page": 21,
+        "pdf_page": 27
+      },
+      {
+        "parentZodiac": "猴",
+        "summary": "肖猴靈活多變，肖羊樂於接受，關係傾向輕鬆愉快；父母宜留意管教分寸，不宜過於放任。",
+        "printed_page": 21,
+        "pdf_page": 27
+      },
+      {
+        "parentZodiac": "雞",
+        "summary": "肖雞言語上較挑剔、喜歡管束子女，溫馴的肖羊內心易覺厭煩，宜多以鼓勵代替責備。",
+        "printed_page": 21,
+        "pdf_page": 27
+      },
+      {
+        "parentZodiac": "狗",
+        "summary": "肖狗愛批評肖羊，卻是口硬心軟，看似不太親近、實質相處尚算融洽，關鍵在多加表達關心。",
+        "printed_page": 21,
+        "pdf_page": 27
+      },
+      {
+        "parentZodiac": "豬",
+        "summary": "豬羊屬會合關係，相親相愛、能互相體諒，生活配合度高，是相處最融洽的組合之一。",
+        "printed_page": 21,
+        "pdf_page": 27
+      }
+    ],
+    "babyBirthMonths_note": "月份以節氣起算之流月為準（printed 21）。",
+    "babyBirthMonths": [
+      {
+        "lunarMonth": 1,
+        "solarRange": "2027-02-04 ~ 2027-03-05",
+        "summary": "天干有丁壬相合之象，性格感性細膩，惟情緒較波動、易有焦慮傾向，父母宜多灌輸正面思想。",
+        "printed_page": 21,
+        "pdf_page": 27
+      },
+      {
+        "lunarMonth": 2,
+        "solarRange": "2027-03-06 ~ 2027-04-04",
+        "summary": "家庭關係尚算不俗，惟天干出現癸丁相沖，要特別提防眼疾或高度近視，日常多保護視力。",
+        "printed_page": 21,
+        "pdf_page": 27
+      },
+      {
+        "lunarMonth": 3,
+        "solarRange": "2027-04-05 ~ 2027-05-05",
+        "summary": "命格土多，性格敦厚老實、重視感情，惟健康方面宜留意腸胃及消化系統小毛病，飲食要多加節制。",
+        "printed_page": 21,
+        "pdf_page": 27
+      },
+      {
+        "lunarMonth": 4,
+        "solarRange": "2027-05-06 ~ 2027-06-05",
+        "summary": "命格火氣偏重，性格急進、行事爽快，惟易衝動，宜往較寒冷地方發展或定居，有助平衡命局。",
+        "printed_page": 21,
+        "pdf_page": 27
+      },
+      {
+        "lunarMonth": 5,
+        "solarRange": "2027-06-06 ~ 2027-07-06",
+        "summary": "火旺之象，性格進取、刻苦耐勞、意志堅定，惟脾氣易急躁，父母宜從小引導、加強情緒管理。",
+        "printed_page": 22,
+        "pdf_page": 28
+      },
+      {
+        "lunarMonth": 6,
+        "solarRange": "2027-07-07 ~ 2027-08-07",
+        "summary": "性格及能力有兩極化之象，個別專長非常突出，但也要注意平衡發展，父母宜因材施教。",
+        "printed_page": 22,
+        "pdf_page": 28
+      },
+      {
+        "lunarMonth": 7,
+        "solarRange": "2027-08-08 ~ 2027-09-07",
+        "summary": "流月得金氣之助，有助調節火的能量，屬思想型類別，惟較不擅表達內心想法，宜從小提升溝通及表達能力。",
+        "printed_page": 22,
+        "pdf_page": 28
+      },
+      {
+        "lunarMonth": 8,
+        "solarRange": "2027-09-08 ~ 2027-10-07",
+        "summary": "貴人及長輩運不俗，易得到扶持照顧，惟生性較固執、往往堅持己見，宜多學習接納不同意見、廣納雅言。",
+        "printed_page": 22,
+        "pdf_page": 28
+      },
+      {
+        "lunarMonth": 9,
+        "solarRange": "2027-10-08 ~ 2027-11-06",
+        "summary": "戌月遇上未年，有互刑之象，宜往外地發展或升學，不宜長期留守出生地，多走動反而有利個人成長。",
+        "printed_page": 22,
+        "pdf_page": 28
+      },
+      {
+        "lunarMonth": 10,
+        "solarRange": "2027-11-07 ~ 2027-12-06",
+        "summary": "命格頗平衡，人際關係理想、擅於表達自己，做事懂進退分寸，加上可得貴人扶助，先天福澤較深厚。",
+        "printed_page": 22,
+        "pdf_page": 28
+      },
+      {
+        "lunarMonth": 11,
+        "solarRange": "2027-12-07 ~ 2028-01-05",
+        "summary": "個性較矛盾，感情豐富、具藝術天份，惟較任性自我，父母宜多加耐心引導，培養其穩定情緒。",
+        "printed_page": 22,
+        "pdf_page": 28
+      },
+      {
+        "lunarMonth": 12,
+        "solarRange": "2028-01-06 ~ 2028-02-03",
+        "summary": "命格丑未相沖，運勢較不穩定、易有搬遷之象，適合離鄉別井發展，往外闖蕩反而有助開拓更廣闊前景。",
+        "printed_page": 22,
+        "pdf_page": 28
+      }
+    ],
+    "printed_pages": [
+      15,
+      22
+    ],
+    "pdf_pages": [
+      21,
+      28
+    ]
+  },
+  "taiSui": {
+    "taiSuiName": "繆丙",
+    "taiSuiName_note": "2027丁未年太歲為「繆丙」（printed 28，pdf 34）。",
+    "overview_summary": "犯太歲並非想像中嚴重，一般代表該年生活衝擊較大、情緒易起伏，不代表運勢一定走下坡，部分人可能愈變愈好，尤其常接觸人群或外勤工作者較易在犯太歲之年有所突破。踏入人生另一階段時變化在所難免、心理壓力較大，宜做足心理準備，以正面態度迎接變化。「犯太歲」只是坊間統稱，細分有幾類、影響有輕有重，不必過分擔憂。2027丁未年犯太歲者包括羊、牛、狗、鼠。",
+    "affectedZodiacs": [
+      {
+        "zodiac": "羊",
+        "relation": "犯本命年太歲",
+        "summary": "本命年生活會出現不少變化，好壞發展視乎個人命格；始終在本命年情緒起伏特別大，易胡思亂想、影響決策能力，務必注意情緒。凡本命年犯太歲者最適合舉辦喜事，包括結婚、添丁、創業、轉職或搬遷，有助化凶為吉。亦會影響健康運，輕則碰撞擦損、重則有血光之災，日常宜多加注意安全、避免高危活動，自己主動捐血或洗牙也有化解之用。",
+        "printed_page": 24,
+        "pdf_page": 30
+      },
+      {
+        "zodiac": "牛",
+        "relation": "沖太歲＋刑太歲",
+        "summary": "各種犯太歲類別中以沖太歲變化最大，尤其易涉及人生大事，如轉換工作、置業、搬遷、結婚或分離；感情關係最受影響，很多人在沖太歲之年正遇感情關口，有不進則退之象。已有伴侶而無結婚或生育計劃者易出現感情重大衝擊，宜在沖太歲之年主動訂婚、結婚、添丁或聚少離多，皆有助穩定關係；單身者易開展新感情，惟易來易去、較難穩定，宜抱觀望態度。本年同時有刑太歲之象，刑太歲易帶來生活困擾及人緣受損，本來影響不算嚴重，但同一年又刑又沖，更要加倍注意情緒及健康狀況。",
+        "printed_page": 24,
+        "pdf_page": 30
+      },
+      {
+        "zodiac": "狗",
+        "relation": "刑太歲＋破太歲",
+        "summary": "刑太歲主有輕微麻煩及是非，易影響人際關係及情緒，凡事低調為佳，以免是非纏身。破太歲有破壞之意，代表一些固有關係易遭破壞或與人反目；雖不至於十分嚴重，但運勢略為受挫，新一年宜加倍注意言行舉止，慎防禍從口出。",
+        "printed_page": 25,
+        "pdf_page": 31
+      },
+      {
+        "zodiac": "鼠",
+        "relation": "害太歲",
+        "summary": "害太歲主有陷害之意，影響相對較低，但害太歲之年始終易有小人作祟，謹記少說話、多做事，保持謙遜。",
+        "printed_page": 25,
+        "pdf_page": 31
+      }
+    ],
+    "remedies": [
+      {
+        "title": "一、沖喜",
+        "summary": "古人說太歲當頭坐、無喜必有禍，又說一喜擋三災；犯太歲者如能在同一年籌辦喜事，確可將壞影響減至最低。各種喜事中尤以結婚、生兒育女及置業最佳，但人生大事很難刻意製造，不妨透過其他喜慶事如上契、壽宴等沖喜；另外不時出席喜慶活動及多吃喜慶食品都可略為提升運勢，但犯太歲者碰上探病問喪便可免則免。",
+        "appliesTo": [
+          "羊",
+          "牛",
+          "狗",
+          "鼠"
+        ],
+        "printed_pages": [
+          25,
+          26
+        ],
+        "pdf_pages": [
+          31,
+          32
+        ]
+      },
+      {
+        "title": "二、小心部署計劃",
+        "summary": "犯太歲代表多變動，包括轉職、搬遷及較大的投資計劃（如從事生意可以是倒閉或擴張業務）等；雖然今年會多變動，但好壞仍是未知之數，決定前更應詳加考慮。",
+        "appliesTo": [
+          "羊",
+          "牛",
+          "狗",
+          "鼠"
+        ],
+        "printed_page": 25,
+        "pdf_page": 31
+      },
+      {
+        "title": "三、佩戴生肖飾物",
+        "summary": "傳統上犯太歲者都會佩戴生肖飾物來化煞。飾物質料方面，所有生肖皆可通用玉器，但春夏出世者也可同時選擇金銀物料，秋冬出世者則只適宜選用玉器。2027年配對：羊宜貼身佩戴馬形飾物；牛宜貼身佩戴蛇形及雞形飾物；狗宜貼身佩戴兔形飾物；鼠宜貼身佩戴猴形及龍形飾物。",
+        "appliesTo": [
+          "羊",
+          "牛",
+          "狗",
+          "鼠"
+        ],
+        "printed_page": 25,
+        "pdf_page": 31
+      },
+      {
+        "title": "如何選擇化太歲之生肖飾物",
+        "summary": "每年各玄學家所選的化太歲生肖飾物並非完全相同，因一般以六合或三合的生肖來計算，而每一生肖的有利拍檔都不止一個，故介紹或有出入。地支力量一般比天干強，飾物宜忌配搭即六合與三合：六合把十二生肖分成六組、每組互為對方貴人；三合分成四組、每組生肖特別包容欣賞對方；兩者比較以六合的互助力較大，玄學家一般取六合生肖作化煞。但六合每組只有兩個生肖，每年都有數個生肖觸犯太歲、本身已是自身難保，未必有力量幫助他人；如六合幫不上忙，應退一步從三合中選擇，剔除犯太歲的生肖；如三合中僅有一個生肖扶助、力量不足，宜在飾物組合上加入其他開運配飾，如百解或玉如意來加強助力。",
+        "appliesTo": [
+          "羊",
+          "牛",
+          "狗",
+          "鼠"
+        ],
+        "printed_pages": [
+          26,
+          27
+        ],
+        "pdf_pages": [
+          32,
+          33
+        ]
+      },
+      {
+        "title": "四、拜太歲（往大廟參拜）",
+        "summary": "拜太歲是常見化煞方法，可繁可簡但步驟不可缺少，一般分往大廟、往小廟、家中自行拜祭三類。香港很多寺廟供奉太歲，當中最大規模是荃灣圓玄學院。大廟步驟：先到廟外買一份太歲衣，在表格寫上自己名字、年齡及出生年月日（以知會太歲應保佑哪一位）；首先往六十太歲的統領上香，再往當年太歲上香（2027丁未年太歲為繆丙），再到自己出生年的所屬太歲上香（大廟設六十太歲一覽表），逐一向其餘太歲上香，最後將太歲衣化掉。",
+        "appliesTo": [
+          "羊",
+          "牛",
+          "狗",
+          "鼠"
+        ],
+        "printed_page": 28,
+        "pdf_page": 34
+      },
+      {
+        "title": "四、拜太歲（往小廟參拜）",
+        "summary": "小廟地方狹窄，很多時將六十位太歲放在一起，拜祭方式比大廟簡單：廟外購買壽金（小廟一般沒有正式太歲衣出售，通常用壽金代替）；壽金上寫上自己名字及出生年月日，壽金數目按自己歲數多少而定；向廟中太歲上香參拜；將準備好的壽金放到太歲像下（可請廟中工作人員代勞）；化掉其餘衣紙。",
+        "appliesTo": [
+          "羊",
+          "牛",
+          "狗",
+          "鼠"
+        ],
+        "printed_page": 28,
+        "pdf_page": 34
+      },
+      {
+        "title": "四、拜太歲（家中自行拜祭）",
+        "summary": "不論大廟小廟，新春前後總是人頭湧湧，如不想往廟宇參拜，亦可在家中自行拜太歲，俗稱拜當天：在紅紙上寫下該年太歲資料，以本年為例可寫「丁未年當年太歲之位」或「丁未年繆丙太歲位」；將紅紙放到家中大神（如觀音、關帝）旁邊，以六色果（六款生果）、煎堆及齋菜等供奉，再誠心參拜；最後將衣紙化掉。",
+        "appliesTo": [
+          "羊",
+          "牛",
+          "狗",
+          "鼠"
+        ],
+        "printed_page": 28,
+        "pdf_page": 34
+      },
+      {
+        "title": "拜太歲與還太歲",
+        "summary": "不論用哪種方法，只要誠心太歲便會保佑；最適合拜太歲的日子可參考另表（原書416頁），帶去供奉的物品不需有肉，只需簡單香燭及生果便可。拜太歲後切記於年尾還太歲，以酬謝神明一年來的庇佑；還太歲最適合時間為每年冬至前，即西曆12月22日至23日左右，方法跟一般還神步驟一樣，只需準備生果香燭便可。",
+        "appliesTo": [
+          "羊",
+          "牛",
+          "狗",
+          "鼠"
+        ],
+        "printed_page": 29,
+        "pdf_page": 35
+      },
+      {
+        "title": "人人適用趨吉避凶方法：化血光之災——捐血或放生",
+        "summary": "如自己並非流年犯太歲，但從運程預測得知來年運勢不佳，亦有其他方法趨吉避凶。如流年運勢特別容易受傷、甚至有血光之災，除了捐血，主動做全身檢查、洗牙或補牙等都算應劫；放生也是一種福德，可減低運勢負面衝擊，最好選擇那些快將成為刀下亡魂的家禽或海鮮，但必須留意放生的動物是否有充足覓食能力，亦要注意放生地點是否恰當，以免好心做壞事、有損福德。如流年易有血光之災，危險性活動切勿參加，也忌開快車，總之生活上更要事事小心謹慎，也要備有足夠醫療保障以求安心。",
+        "appliesTo": [
+          "所有生肖"
+        ],
+        "printed_page": 29,
+        "pdf_page": 35
+      },
+      {
+        "title": "人人適用趨吉避凶方法：化白事——施棺或贈醫施藥",
+        "summary": "如流年家宅運不穩、甚至有白事之象，宜透過施棺或贈醫施藥來穩定整體家宅運。施棺指幫助那些過身後無以為殮的貧苦大眾，除了捐助殮葬費外，亦可向死者家屬提供生活上的幫助；這種善舉是莫大功德，亦助人助己，可化解自己家中輕微白事。此外主動向其他病者贈醫施藥也是積福之舉，不妨直接捐款予非牟利醫療機構，用作資助其他貧苦大眾購買藥物或改善醫療設施，既可助人，亦對自身健康運及家宅運有所提升。",
+        "appliesTo": [
+          "所有生肖"
+        ],
+        "printed_page": 29,
+        "pdf_page": 35
+      },
+      {
+        "title": "開運飾物：百解、如意手繩或掛飾",
+        "summary": "流年犯太歲者可按表配對開運飾物；如不屬於犯太歲的一員，但仍想藉開運飾物提升整體運勢，亦可選擇百解或玉如意結的手繩或掛飾。百解是中國靈獸之一，玄學上有鎮宅化煞、招福納財之意；玉如意結則是傳統吉祥象徵，有生旺家宅、萬事如意之效用。百解及玉如意結的吉祥物適合人人使用，與其他開運飾物沒有相沖，長期貼身佩戴有助消災解困、四季如意、保佑出入平安。要注意凡屬流年開運或化太歲的飾物主要為該年化煞擋災，只適合作一年時間的應用，不宜年年佩戴同一吉祥物；丟棄前最好先用紅紙或利市封包好，以表達過往一年得到保佑的謝意；新一年的開運吉祥物也應妥善保存，如有損壞宜及早更換。2027年開運飾物配對：羊宜貼身佩戴馬形飾物；牛宜貼身佩戴蛇形及雞形飾物；狗宜貼身佩戴兔形飾物；鼠宜貼身佩戴猴形及龍形飾物；其他生肖宜百解手繩或掛飾。",
+        "appliesTo": [
+          "所有生肖"
+        ],
+        "printed_page": 30,
+        "pdf_page": 36
+      }
+    ],
+    "compatibilityTable": {
+      "render_type": "code",
+      "title": "二〇二七羊年化太歲之生肖飾物一覽表",
+      "note": "原書 printed 27（pdf 33）有此表。×＝今年不宜選擇，只作參考；因羊、牛、狗、鼠在羊年皆屬犯太歲，未有能力幫助他人，故表中凡涉此四肖者特別加上×。下表列出十二生肖的六合與三合配對，基本上年年適用；如果六合及三合可以任選，則以六合作首選。notRecommendedThisYear 為原書打×者。",
+      "columns": [
+        "所屬生肖",
+        "六合",
+        "三合"
+      ],
+      "rows": [
+        {
+          "zodiac": "鼠",
+          "relation": "害太歲",
+          "liuHe": {
+            "zodiac": "牛",
+            "notRecommendedThisYear": true
+          },
+          "sanHe": [
+            {
+              "zodiac": "猴",
+              "notRecommendedThisYear": false
+            },
+            {
+              "zodiac": "龍",
+              "notRecommendedThisYear": false
+            }
+          ]
+        },
+        {
+          "zodiac": "牛",
+          "relation": "沖太歲＋刑太歲",
+          "liuHe": {
+            "zodiac": "鼠",
+            "notRecommendedThisYear": true
+          },
+          "sanHe": [
+            {
+              "zodiac": "蛇",
+              "notRecommendedThisYear": false
+            },
+            {
+              "zodiac": "雞",
+              "notRecommendedThisYear": false
+            }
+          ]
+        },
+        {
+          "zodiac": "虎",
+          "liuHe": {
+            "zodiac": "豬",
+            "notRecommendedThisYear": false
+          },
+          "sanHe": [
+            {
+              "zodiac": "馬",
+              "notRecommendedThisYear": false
+            },
+            {
+              "zodiac": "狗",
+              "notRecommendedThisYear": true
+            }
+          ]
+        },
+        {
+          "zodiac": "兔",
+          "liuHe": {
+            "zodiac": "狗",
+            "notRecommendedThisYear": true
+          },
+          "sanHe": [
+            {
+              "zodiac": "豬",
+              "notRecommendedThisYear": false
+            },
+            {
+              "zodiac": "羊",
+              "notRecommendedThisYear": true
+            }
+          ]
+        },
+        {
+          "zodiac": "龍",
+          "liuHe": {
+            "zodiac": "雞",
+            "notRecommendedThisYear": false
+          },
+          "sanHe": [
+            {
+              "zodiac": "鼠",
+              "notRecommendedThisYear": true
+            },
+            {
+              "zodiac": "猴",
+              "notRecommendedThisYear": false
+            }
+          ]
+        },
+        {
+          "zodiac": "蛇",
+          "liuHe": {
+            "zodiac": "猴",
+            "notRecommendedThisYear": false
+          },
+          "sanHe": [
+            {
+              "zodiac": "牛",
+              "notRecommendedThisYear": true
+            },
+            {
+              "zodiac": "雞",
+              "notRecommendedThisYear": false
+            }
+          ]
+        },
+        {
+          "zodiac": "馬",
+          "liuHe": {
+            "zodiac": "羊",
+            "notRecommendedThisYear": true
+          },
+          "sanHe": [
+            {
+              "zodiac": "虎",
+              "notRecommendedThisYear": false
+            },
+            {
+              "zodiac": "狗",
+              "notRecommendedThisYear": true
+            }
+          ]
+        },
+        {
+          "zodiac": "羊",
+          "relation": "本命年",
+          "liuHe": {
+            "zodiac": "馬",
+            "notRecommendedThisYear": false
+          },
+          "sanHe": [
+            {
+              "zodiac": "豬",
+              "notRecommendedThisYear": false
+            },
+            {
+              "zodiac": "兔",
+              "notRecommendedThisYear": false
+            }
+          ]
+        },
+        {
+          "zodiac": "猴",
+          "liuHe": {
+            "zodiac": "蛇",
+            "notRecommendedThisYear": false
+          },
+          "sanHe": [
+            {
+              "zodiac": "鼠",
+              "notRecommendedThisYear": true
+            },
+            {
+              "zodiac": "龍",
+              "notRecommendedThisYear": false
+            }
+          ]
+        },
+        {
+          "zodiac": "雞",
+          "liuHe": {
+            "zodiac": "龍",
+            "notRecommendedThisYear": false
+          },
+          "sanHe": [
+            {
+              "zodiac": "牛",
+              "notRecommendedThisYear": true
+            },
+            {
+              "zodiac": "蛇",
+              "notRecommendedThisYear": false
+            }
+          ]
+        },
+        {
+          "zodiac": "狗",
+          "relation": "刑太歲＋破太歲",
+          "liuHe": {
+            "zodiac": "兔",
+            "notRecommendedThisYear": false
+          },
+          "sanHe": [
+            {
+              "zodiac": "馬",
+              "notRecommendedThisYear": false
+            },
+            {
+              "zodiac": "虎",
+              "notRecommendedThisYear": false
+            }
+          ]
+        },
+        {
+          "zodiac": "豬",
+          "liuHe": {
+            "zodiac": "虎",
+            "notRecommendedThisYear": false
+          },
+          "sanHe": [
+            {
+              "zodiac": "兔",
+              "notRecommendedThisYear": false
+            },
+            {
+              "zodiac": "羊",
+              "notRecommendedThisYear": true
+            }
+          ]
+        }
+      ],
+      "printed_page": 27,
+      "pdf_page": 33
+    },
+    "branchZodiacTable": {
+      "render_type": "code",
+      "title": "十二地支所代表的生肖",
+      "rows": [
+        {
+          "branch": "子",
+          "zodiac": "鼠"
+        },
+        {
+          "branch": "丑",
+          "zodiac": "牛"
+        },
+        {
+          "branch": "寅",
+          "zodiac": "虎"
+        },
+        {
+          "branch": "卯",
+          "zodiac": "兔"
+        },
+        {
+          "branch": "辰",
+          "zodiac": "龍"
+        },
+        {
+          "branch": "巳",
+          "zodiac": "蛇"
+        },
+        {
+          "branch": "午",
+          "zodiac": "馬"
+        },
+        {
+          "branch": "未",
+          "zodiac": "羊"
+        },
+        {
+          "branch": "申",
+          "zodiac": "猴"
+        },
+        {
+          "branch": "酉",
+          "zodiac": "雞"
+        },
+        {
+          "branch": "戌",
+          "zodiac": "狗"
+        },
+        {
+          "branch": "亥",
+          "zodiac": "豬"
+        }
+      ],
+      "stems": [
+        "甲",
+        "乙",
+        "丙",
+        "丁",
+        "戊",
+        "己",
+        "庚",
+        "辛",
+        "壬",
+        "癸"
+      ],
+      "branches": [
+        "子",
+        "丑",
+        "寅",
+        "卯",
+        "辰",
+        "巳",
+        "午",
+        "未",
+        "申",
+        "酉",
+        "戌",
+        "亥"
+      ],
+      "note": "原書 printed 26（pdf 32）另列十天干、十二地支框及此表；年份代號由十天干和十二地支配搭而成，共六十個組合，如2027年的丁未、2028年的戊申，其中的未及申便屬地支。",
+      "printed_page": 26,
+      "pdf_page": 32
+    },
+    "printed_pages": [
+      23,
+      30
+    ],
+    "pdf_pages": [
+      29,
+      36
+    ]
+  },
+  "assets": [
+    {
+      "asset_id": "tai-sui-goat-title-illustration",
+      "printed_page": 15,
+      "pdf_page": 21,
+      "description": "肖羊大解說章題頁：紅底白字標題，右下卡通羊吉祥物插圖",
+      "bbox_normalized_approx": [
+        0.49,
+        0.67,
+        0.99,
+        0.93
+      ],
+      "status": "needs_crop_qa"
+    },
+    {
+      "asset_id": "tai-sui-remedies-title-illustration",
+      "printed_page": 23,
+      "pdf_page": 29,
+      "description": "犯太歲化解錦囊章題頁：紅底白字標題，右下卡通羊吉祥物插圖",
+      "bbox_normalized_approx": [
+        0.49,
+        0.67,
+        0.99,
+        0.93
+      ],
+      "status": "needs_crop_qa"
+    },
+    {
+      "asset_id": "tai-sui-branch-zodiac-table",
+      "printed_page": 26,
+      "pdf_page": 32,
+      "description": "十二地支所代表的生肖表（粉紅底表格，數據已提取至 taiSui.branchZodiacTable，render_type code）",
+      "bbox_normalized_approx": [
+        0.36,
+        0.55,
+        0.57,
+        0.95
+      ],
+      "status": "needs_crop_qa"
+    },
+    {
+      "asset_id": "tai-sui-compatibility-table",
+      "printed_page": 27,
+      "pdf_page": 33,
+      "description": "二〇二七羊年化太歲之生肖飾物一覽表（六合／三合，×為今年不宜選擇；數據已提取至 taiSui.compatibilityTable，render_type code）",
+      "bbox_normalized_approx": [
+        0.23,
+        0.53,
+        0.82,
+        0.94
+      ],
+      "status": "needs_crop_qa"
+    }
+  ]
+}

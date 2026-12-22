@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "title": "麥玲玲2027羊年運程",
+    "author": "麥玲玲",
+    "year": 2027,
+    "ganZhi": "丁未",
+    "zodiac": "羊",
+    "taiSuiName": "繆丙",
+    "lichun": "2027-02-04T09:47",
+    "printedPages": 449,
+    "pdfPages": 457,
+    "pageOffset": "pdf_page = printed_page + 6",
+    "contentMode": "original_summaries_and_structured_facts",
+    "contentModeNote": "授權未確認：正文為原創摘要，未收錄原書全文；標題、日期、干支、星名、方位、宜忌等事實按原書記錄。"
+  },
+  "modules": [
+    {
+      "file": "macro.json",
+      "title": "大勢",
+      "printed_pages": "1-14"
+    },
+    {
+      "file": "tai-sui.json",
+      "title": "肖羊大解說＋犯太歲化解",
+      "printed_pages": "15-30"
+    },
+    {
+      "file": "zodiac-strategies.json",
+      "title": "十二生肖開運攻略",
+      "printed_pages": "31-44"
+    },
+    {
+      "file": "zodiacs/*.json",
+      "title": "十二生肖運程",
+      "printed_pages": "45-166",
+      "count": 12
+    },
+    {
+      "file": "day-pillars.json",
+      "title": "出生日流年／六十日柱",
+      "printed_pages": "167-378",
+      "count": 60,
+      "note": "出生日對照表（172-257）不逐行抄，改干支計算方法＋抽樣核對"
+    },
+    {
+      "file": "feng-shui.json",
+      "title": "羊年行好運風水佈局",
+      "printed_pages": "379-402"
+    },
+    {
+      "file": "customs.json",
+      "title": "過年習俗知識",
+      "printed_pages": "403-412"
+    },
+    {
+      "file": "auspicious-dates.json",
+      "title": "羊年吉時吉日",
+      "printed_pages": "413-424"
+    },
+    {
+      "file": "tongsheng/YYYY-MM.json",
+      "title": "每日通勝",
+      "printed_pages": "425-449",
+      "range": "2027-02-06..2028-01-25",
+      "count": 354
+    },
+    {
+      "file": "assets.json",
+      "title": "插圖清單",
+      "count": 53
+    }
+  ],
+  "completeness": {
+    "zodiacs": 12,
+    "dayPillars": 60,
+    "tongshengDays": 354,
+    "needsReviewCount": 0,
+    "validationErrors": []
+  }
+}
